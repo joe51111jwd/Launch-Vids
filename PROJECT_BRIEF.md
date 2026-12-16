@@ -1,7 +1,7 @@
 # Apple Glass • launch film
 
 Status: LOCKED
-Version: 1
+Version: 2
 Locked on: 2026-12-15
 Locked by: James
 
@@ -17,7 +17,7 @@ Viewers see the product and five finishes at normal playback speed. Editors can 
 
 1. Build one camera into a thin, translucent frost frame. Keep the lenses clear and the internal hardware visible through both temple interiors. Include a chip assembly, flex traces, speaker and contacts.
 2. Animate the opening, optical assembly, reflective mark, hardware, hinge and color line-up. Use accelerating moves, short decelerations and tactile accents aligned to music.
-3. Fan five finishes apart, return to one frosted pair, land on a dry studio surface, square up to camera and finish with the name.
+3. Seat the optical stack in the camera opening in a continuous view, with a slight recoil. Simplify the camera path to the five-color fan and deepen the red. Return to one floating pair, orbit to a head-on view and finish with the name. No floor contact.
 4. Use Blender Cycles at 6144 × 3456, 50 frames per second. Deliver the film, original music, sound effects, editable Blender scenes and the production sources in Launch-Vids.
 5. Publish the project publicly on a branch and make its large exports available as release assets. Keep credentials, private notes, reference media and personal machine details outside this repository.
 
@@ -34,8 +34,13 @@ Viewers see the product and five finishes at normal playback speed. Editors can 
 | --- | --- | --- |
 | Is the shape a production specification? | It is an original concept. Reference films inform materials and timing only. | Resolved |
 | How many lenses are recording cameras? | One camera on the front. The opposite mark is a narrow indicator. | Resolved |
-| Which finish and landing? | Five frosted variants and a dry landing replace the early water treatment. | Resolved |
+| Which finish and landing? | Five frosted variants. The final single pair remains airborne under CR-001. | Resolved |
 | Does the project stay editable? | Keep version 1 fixed and record requested changes separately. Preserve editable files and stems. | Resolved |
 | Can the film be made public? | The owner approved public publication of the creative work. | Resolved |
 
-The owner explicitly approved version 1. Later revisions follow [BRIEF_CHANGES.md](BRIEF_CHANGES.md).
+## Version history
+
+| Version | Date | Direction |
+| --- | --- | --- |
+| 1 | 2026-12-15 | Owner locked the original film brief. The first text is retained at commit 3c971a6. |
+| 2 | 2026-12-15 | [CR-001](BRIEF_CHANGES.md) records the owner’s explicit airborne revision. |

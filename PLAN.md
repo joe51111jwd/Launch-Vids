@@ -1,6 +1,6 @@
 # Apple Glass production plan
 
-The [locked brief](PROJECT_BRIEF.md) defines version 1. Each milestone has a corresponding card on [the board](BOARD.md).
+The [locked brief](PROJECT_BRIEF.md) defines version 2 under CR-001. Each milestone has a corresponding card on [the board](BOARD.md).
 
 ## M0 • Establish the production folder
 
@@ -9,7 +9,7 @@ The [locked brief](PROJECT_BRIEF.md) defines version 1. Each milestone has a cor
 
 ## M1 • Deliver an editable film
 
-- [ ] T-002. Commit the model, shot animation, audio synthesis and build inputs. Verify tests and lint, review the inside arm and the five finishes.
+- [ ] T-002. Commit the model, continuous lens insertion and airborne shot animation, audio synthesis and build inputs. Verify tests and lint, review the inside arm and the five finishes.
 - [ ] T-003. Render and audit 1,104 frames, verify all eleven Blender files, sound and picture masters. Retain a lightweight playback copy.
 
 ## M2 • Publish and hand off

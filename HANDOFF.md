@@ -1,6 +1,6 @@
 # Apple Glass handoff
 
-The owner approved a public release and locked the [version 1 brief](PROJECT_BRIEF.md). One campaign lives in `Apple-Glass/`. The render currently runs separately from the repository. No open chat threads.
+The owner approved a public release and locked the [film brief](PROJECT_BRIEF.md). The owner then requested CR-001. One campaign lives in `Apple-Glass/`. The render currently runs separately from the repository. No open chat threads.
 
 ## Resume
 

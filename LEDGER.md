@@ -49,3 +49,13 @@ Append-only session log. This is the project's memory.
 - Problems: The starting checkout contained templates only. The production in progress is being imported from its working directory.
 - Brief conflicts or change requests: Resolved in the version 1 conflict check. Future direction follows BRIEF_CHANGES.
 - Next step: Transfer the portable production sources and verify the inboard hardware, shot motion and audio.
+
+### Entry 003
+- Date: 2026-12-15
+- Agent: Codex
+- Goal: Apply the owner’s picture notes after the first lock.
+- What changed: Recorded the directed revision as CR-001 and kept the original scope accessible at 3c971a6. Updated the shot plan and T-002.
+- Decisions (and why): The reveal will remain airborne. The imager and socket need to share the same three-dimensional space through the snap.
+- Problems: The first preview cut from the optical stack to an already assembled front.
+- Brief conflicts or change requests: CR-001 from the owner replaces the landing direction.
+- Next step: Check the actual transition through contact, then the airborne orbit.

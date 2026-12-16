@@ -102,6 +102,7 @@ Before you say "done", "finished", or "complete", all of these are true:
 
 ### T-002
 
+- [ ] Verify the CR-001 changes to the insertion, transition, red finish, airborne orbit and tactile cues.
 - [ ] Include portable geometry, shader and animation sources plus title assets.
 - [ ] Include the music, effects, full mix and reproducible build steps.
 - [ ] Test dimensions, hardware depth, motion paths, timing and audio. Check the photographic result.

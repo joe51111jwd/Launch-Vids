@@ -25,14 +25,15 @@ Kanban board. The work queue for every agent.
 
 ## Next
 
-- T-002 | P1 | unassigned | CHECKLIST.md#t-002 | Package editable film sources, audio and look development (M1)
 - T-003 | P1 | unassigned | CHECKLIST.md#t-003 | Verify 6K film, smaller copies and Blender scenes (M1)
 - T-004 | P1 | unassigned | CHECKLIST.md#t-004 | Publish, verify and hand off the project (M2)
 
 ## In Progress
 
-- T-001 | P1 | Codex | CHECKLIST.md#t-001 | Document the approved concept and the production folder (M0)
+- T-002 | P1 | Codex | CHECKLIST.md#t-002 | Build the continuous snap and floating orbit, package editable film and sound under CR-001 (M1)
 
 ## Blocked
 
 ## Done
+
+- T-001 | P1 | Codex | CHECKLIST.md#t-001 | Document the approved concept and the production folder (M0) | 3c971a6, 2026-12-15

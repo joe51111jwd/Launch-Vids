@@ -19,3 +19,7 @@ Working record for the film team. Only the public creative direction is included
 
 - “put all of the work in the launch vids repo pls” and “you can push it all publicly to the repo.” Keep very large files on the release.
 - “lock it but i will need to make edits but i will say so” — version 1 is locked. New direction can be recorded in [BRIEF_CHANGES.md](../../BRIEF_CHANGES.md).
+
+## Revision after lock • CR-001
+
+The owner requested “the lens basically should compress onto a cavity on the actual glasses themselves” with a small recoil. Keep the existing fan-out, calm the approach and deepen the red. “For the movement don't have them sit on something. Just have the camera move around.” This supersedes the landing. The speaker angle was described as optional. The frosted electronics photo was preferred.
