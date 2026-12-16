@@ -1,3 +1,11 @@
+# KLIK-04 / House Keys
+
+A fictional keychain drum machine with a voice of its own. This branch contains two animated previews and the source files for the final GPU render.
+
+[72-second launch film](KLIK/previs/Launch.mp4) · [24-second teaser](KLIK/previs/Teaser.mp4) · [Storyboard and script](KLIK/plan/House-Keys.pdf) · [Production guide](KLIK/README.md)
+
+---
+
 # Agent framework
 
 Keystone docs and rules for AI agents working in any repo. Use this as a GitHub template when you start a new project, or install it into an existing repo with the script below.

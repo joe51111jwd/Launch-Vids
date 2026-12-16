@@ -40,6 +40,7 @@ Kanban board. The work queue for every agent.
 -->
 
 ## Done
+- T-003 | P1 | Codex | CHECKLIST.md#t-003 | Preserve the existing KLIK-04 production kit on `maybe` (M0) | commit 94c5655, 2026-12-16
 <!-- Format:
 - T-0NN | P1 | owner | ref | title (M1) | PR #12 or commit abc1234, YYYY-MM-DD
 -->

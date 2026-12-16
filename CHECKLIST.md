@@ -115,3 +115,11 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [ ] C-001 first concrete step
 - [ ] C-002 second concrete step
 -->
+
+### T-003
+
+Save the existing KLIK-04 package on the requested branch as part of M0.
+
+- [x] C-003 Start `maybe` from the current `main` commit.
+- [x] C-004 Import the 62 files under `KLIK/` and compare the Git blobs with the source archive.
+- [x] C-005 Decode both preview movies and check the project links and handoff.
