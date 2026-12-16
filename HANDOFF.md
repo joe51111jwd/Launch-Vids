@@ -1,6 +1,6 @@
 # Apple Glass handoff
 
-The owner approved a public release and locked the [film brief](PROJECT_BRIEF.md). The owner then requested CR-001. One campaign lives in `Apple-Glass/`. The first 6K assembly has been rendered and transferred. The revised 34.56-second edit has passed its motion review. T-003 covers the high-resolution render and checks. No open chat threads.
+The owner approved a public release and locked the [film brief](PROJECT_BRIEF.md). The owner then requested CR-001. One campaign lives in `Apple-Glass/`. The first 6K assembly has been rendered and transferred. The new 34.56-second preview includes the speaker and ending revisions. It has passed the technical motion checks. T-003 covers the high-resolution render and checks. No open chat threads.
 
 ## Resume
 
@@ -13,4 +13,4 @@ The public release will live at [Launch-Vids releases](https://github.com/joe511
 
 ## Recent conversations
 
-The [film review](docs/conversations/2026-12-15-codex-apple-glass.md) records the owner's precise logo note. The 12-second point is a cut inside the metal. D-006 supersedes the original matching dissolve in D-005. Do not publish the editor's private track or the listening version.
+The [film review](docs/conversations/2026-12-15-codex-apple-glass.md) covers the owner's feedback. D-007 and D-008 replace the entire inlay experiment with a 7.2-second camera track. D-009 ends on the front face of the glasses. Keep the listening version and its music out of the public production.

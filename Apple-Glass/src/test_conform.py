@@ -7,7 +7,7 @@ import pytest
 from conform import BOUNDS, SECTIONS, Conform
 from longform import END, TAKES
 from plates import PROOF_W, RANGES, inverse, unpack
-from supers import LINES, iridescence, line_at, title, white_out
+from supers import LINES, iridescence, line_at, title
 
 
 def test_sources_exist_on_exactly_the_required_render_ranges(tmp_path: Path) -> None:
@@ -30,7 +30,7 @@ def test_sources_exist_on_exactly_the_required_render_ranges(tmp_path: Path) -> 
 
 def test_handles_never_jump_to_an_unrelated_frame(tmp_path: Path) -> None:
     job = Conform(tmp_path, True)
-    for start, end in [(214, 252), (780, 792), (936, 946), (1440, 1458)]:
+    for start, end in [(214, 252)]:
         weights = [job.plan(i)[2] for i in range(start, end)]
         assert weights[0] < 0.015 and weights[-1] > 0.985
         assert min(np.diff(weights)) > 0
@@ -55,14 +55,16 @@ def test_no_generated_titles_hide_the_seating_or_hinge() -> None:
     assert ramp.min() > 0 and ramp.max() < 0.9
 
 
-def test_exit_uses_card_ground_before_type_appears() -> None:
-    dark = np.full((45, 80, 3), 44, np.uint8)
-    white = (248, 249, 250)
-    assert np.all(white_out(dark.copy(), 1631, white) == white)
-    assert (
-        np.max(np.abs(white_out(dark.copy(), 1632, white).astype(float) - white)) <= 4
-    )
-    assert np.array_equal(white_out(dark.copy(), 1646, white), dark)
+def test_no_product_frame_is_mixed_with_a_second_angle(tmp_path: Path) -> None:
+    job = Conform(tmp_path, False)
+    for f in range(1728):
+        image, other, weight = job.plan(f)
+        if 214 <= f < 252:
+            assert image == job.path(213, "new") and other == job.path(252, "new")
+        else:
+            assert other is None and weight == 0
+    assert job.plan(1631)[0] == job.path(1584, "new")
+    assert job.plan(1632)[0] == job.path(1008, "old")
 
 
 def test_conform_never_writes_back_into_the_negative(tmp_path: Path) -> None:

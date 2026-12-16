@@ -89,22 +89,3 @@ def title(picture: np.ndarray, frame: int, line: Super) -> None:
     peak = np.iinfo(picture.dtype).max
     color = iridescence(h, w, progress, line.name == "tints") * peak
     region[:] = np.rint(region * (1 - a) + color * a).astype(picture.dtype)
-
-
-def white_out(picture: np.ndarray, frame: int, ground: tuple) -> np.ndarray:
-    """Send a diffused strip across the last hero frame and bring up the title."""
-    if frame < 1613 or frame >= 1646:
-        return picture
-    w = picture.shape[1]
-    if frame < 1632:
-        position = np.linspace(0, 1, w, dtype="f4")
-        u = ((frame - 1613 - 6 * position) / 12).clip(0, 1)
-        a = u**3 * (10 - 15 * u + 6 * u**2)
-    else:
-        a = np.full(w, 1 - soft(frame, 1630, 1646), "f4")
-    a = a[None, :, None]
-    blank = np.array(ground, dtype="f4") * a
-    for start in range(0, len(picture), 192):
-        band = picture[start : start + 192]
-        band[:] = np.rint(band * (1 - a) + blank).astype(band.dtype)
-    return picture

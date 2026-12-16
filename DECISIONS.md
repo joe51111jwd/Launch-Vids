@@ -66,3 +66,22 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: The owner could see two sets of details during the matched logo transition.
 - Decision: Test a physical occlusion at the polished inlay before printing the new chip view. Preserve the music and the rest of the approved movement.
 - Why: A single surface should be visible at a time, even when stepping through the sequence frame by frame.
+
+### D-007 • Move around the actual frame
+- Date: 2026-12-16
+- Status: Accepted
+- Context: The owner wants a continuous product view and rejected the inlay-to-insignia device itself.
+- Decision: A single camera travels over the physical control on the top of the temple and into the space between the arms. Keep the exterior mark off the optical axis as the camera rises. Keep the rest of the film at its established timecodes.
+- Why: The long edge, button, hinge and flex traces establish which side the viewer is seeing. The inside hardware is visible as part of the same frame. This supersedes D-006.
+
+### D-008 • Track the driver
+- Status: Accepted
+- Context: The owner still perceived a cut at the speaker after D-007.
+- Decision: Extend the single camera in 03_Tracking from frame 576 to frame 935. Guide the eye down the flex cable and keep the driver in place as the hinge turns. Change the lights in the 3D set. Shorten the shutter to 0.18944 of a frame and stop down for the details.
+- Why: The old pan crossed almost the whole module before the viewer could read it. The old transition also combined views of the hinge at different angles. One camera can now show both details in the same shot.
+
+### D-009 • Finish the word with the product
+- Status: Accepted
+- Context: The owner asked for a stronger ending after the five finishes.
+- Decision: Let the last part of the fan complete the orbit into the front view. Keep the rest of the camera move axial. Pull back to reveal an L and a K built in the same scene. The rims form the two O shapes. End on the product name.
+- Why: LOOK picks up the invitation in the first frame. The actual shape of the glasses carries the thought. A final sound cue separates the hero from the signature at frame 1632.

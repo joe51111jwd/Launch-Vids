@@ -5,7 +5,7 @@ from math import cos, exp, radians, sin
 
 import numpy as np
 
-from chroma import Arc, color_camera, variant
+from chroma import color_camera, variant
 from insertion import approach, installation
 from motion import (
     HINGE,
@@ -14,7 +14,6 @@ from motion import (
     centered,
     element,
     interpolate,
-    match_profile,
     opal,
     orbit,
     out,
@@ -22,7 +21,6 @@ from motion import (
     rotation,
     soft,
     sound,
-    suspended,
     turn_camera,
     unfold,
 )
@@ -31,8 +29,7 @@ RATE = 50
 BEAT = 24
 END = 72 * BEAT
 LOCK = 20 * BEAT
-CHIP = np.array([65.803, 27.182, 13.17])
-MIRROR = np.array([72.639, 26.393, 13.264])
+CONTROL = (69.6765, 39.017, 19.234)
 DIAL = np.array([66.5, 73.0, 12.37])
 HINGE_PT = np.array(HINGE)
 CARRIER = Pose((0, -75, 0), (0, -90, 0))
@@ -54,41 +51,32 @@ class Take:
 TAKES = (
     Take("01_Descent", 65, 214, 9),
     Take("02_Elements", 252, 400, 1),
-    Take("03_Inscription", 600, 720, 4),
-    Take("04_Release", 780, 946, 5),
-    Take("05_Palette", TINT_FRAME, TINT_END, 8),
-    Take("06_Clear", 1440, 1458, 8),
-    Take("07_Mirror", 576, 600, 3),
+    Take("03_Tracking", 576, 936, 4),
+    Take("04_Palette", TINT_FRAME, TINT_END, 8),
+    Take("05_Look", 1440, 1585, 9),
 )
 
 
 def source_frame(f: int) -> int | None:
     if not 0 <= f < END:
         raise ValueError("Frame outside extended cut")
-    if f < TAKES[0].first:
-        return TAKES[0].first
-    if TAKES[0].stop <= f < TAKES[1].first:
-        return TAKES[0].stop - 1
     if 400 <= f < 576:
         return f - 295
-    if 720 <= f < 792:
-        return f - 384
     if 936 <= f < TINT_FRAME:
         return f - 528
-    if TINT_END <= f < END:
+    if TINT_END <= f < 1440 or 1632 <= f < END:
         return f - 624
     return None
 
 
-def overlap(f: int) -> float:
-    """Weight for the second light in the three physically matched exposure handles."""
-    if 780 <= f < 792:
-        return soft(f, 779, 792)
-    if 936 <= f < 946:
-        return soft(f, 935, 946)
-    if 1440 <= f < 1458:
-        return soft(f, 1439, 1458)
-    return 0
+def negative(f: int) -> int:
+    if f < 65:
+        return 65
+    if 214 <= f < 252:
+        return 213
+    if 1585 <= f < 1632:
+        return 1584
+    return f
 
 
 def camera_mix(a: Camera, b: Camera, w: float, optical: bool = False) -> Camera:
@@ -198,40 +186,50 @@ def optic_motion(f: float) -> tuple[Camera, dict]:
     return cam, poses
 
 
-def normal_basis(dx: float, dz: float, sign: float) -> np.ndarray:
-    x = np.array((dx, 1, dz)) * sign
-    x /= np.linalg.norm(x)
-    y = np.array((-1, dx, 0)) * sign
-    y /= np.linalg.norm(y)
-    return np.array((x, y, np.cross(x, y))).T
+def temple(f: float) -> Camera:
+    """A single orbit over the metal control, from the outside into the open frame."""
+    outside = opal(min((f - 295) / 2, 155))
+    inside = sound((f - 384) / 2)
+    inside = replace(inside, az=inside.az + 360)
+    cap = Camera(CONTROL, 35.6, 138.0, 177.71, 86.24, 0, 1.52, 0.0)
+    upper = camera_mix(outside, cap, soft(f, 581, 639))
+    level = camera_mix(upper, inside, soft(f, 645, 711))
+    aim = interpolate(outside.aim, CONTROL, soft(f, 577, 620))
+    aim = interpolate(aim, (66.02, 31.35, 13.49), soft(f, 651, 693))
+    aim = interpolate(aim, inside.aim, soft(f, 692, 719))
+    yaw = outside.az + (cap.az - outside.az) * soft(f, 594, 643)
+    yaw += (inside.az - cap.az) * soft(f, 647, 705)
+    rise = soft(f, 583, 643) * (1 - soft(f, 643, 705))
+    span = level.width + 3.7 * rise
+    return replace(level, aim=aim, az=yaw, width=span)
 
 
-def registered(cam: Camera) -> Camera:
-    """Transfer the eyeline between the two real die-cut marks."""
-    outer = normal_basis(0.062, -0.023, 1)
-    inner = normal_basis(0.042535, -0.02575, -1)
-    rot = inner @ outer.T
-    aligned = turn_camera(cam, rot, (0, 0, 0))
-    scale = 0.433
-    aim = CHIP + scale * rot @ (np.array(cam.aim) - MIRROR)
-    return replace(
-        aligned,
-        aim=tuple(aim),
-        distance=cam.distance * scale,
-        width=cam.width * scale,
-        pupil=0.37,
-        focus=0.06,
+def driver(f: float) -> Camera:
+    """Read the flex traces on the way to the driver, without the old whip pan."""
+    run = soft(f, 694, 779)
+    ease = soft(f, 723, 792)
+    tilt = soft(f, 697, 815)
+    y = 31.35 + 42.23 * run - 0.63 * soft(f, 770, 805)
+    aim = (65.99 + 0.51 * run, y, 13.49 - 1.12 * run)
+    return Camera(
+        aim,
+        31.9 + 6.25 * run - 21.88 * ease,
+        197 + 18 * run - 13 * ease,
+        -79.4 - 18.42 * tilt,
+        7.3 - 2.53 * run + 4.45 * ease,
+        -13.4 + 4.94 * run,
+        0.38 - 0.185 * run,
+        0.27 - 0.22 * run,
     )
 
 
-def inscription(f: float) -> Camera:
-    # The post-exposure section follows the die edges, never a mirrored photograph.
-    ref = min(158.5, (f - 295) * 0.5) + 1.75 * (1 - exp(-max(0, f - 612) / 3.5))
-    start = registered(opal(ref))
-    detail = Camera((65.89, 27.81, 13.32), 14.2, 99.1, -86.42, 3.7, -4.3, 0.605, 0.14)
-    close = camera_mix(start, detail, soft(f, 609, 658), True)
-    far = sound(max(158.0, (f - 384) * 0.5))
-    return camera_mix(close, far, soft(f, 643, 720), True)
+def track(f: float) -> Camera:
+    if f >= 704:
+        return driver(f)
+    cap = temple(f)
+    new = driver(f)
+    cap = replace(cap, az=cap.az - 360)
+    return camera_mix(cap, new, soft(f, 677, 704))
 
 
 def arm_camera(cam: Camera, angle: float) -> Camera:
@@ -243,32 +241,47 @@ def projected_dial(fold: float) -> np.ndarray:
     return rotation((0, 0, fold)) @ (DIAL - HINGE_PT) + HINGE_PT
 
 
-def release(f: float, hull: np.ndarray) -> tuple[Camera, Pose, float]:
-    """The eyeline stays on the speaker as the lens pulls up and over the brow."""
-    f0 = (f - 384) * 0.5
+def pull_back(f: float, hull: np.ndarray, fold: float) -> Camera:
     tail = (f - 528) * 0.5
-    fold = 62.5 * (1 - soft(tail, 205.2, 228.0))
-    source = arm_camera(sound(min(206.5, f0)), fold)
-    zoom = soft(f, 797, 921)
-    lift = soft(f, 796, 862)
+    source = arm_camera(track(f), fold)
+    zoom = soft(f, 789, 921)
+    lift = soft(f, 805, 869)
     spin = soft(f, 826, 923)
     follow = soft(f, 848, 930)
-    aim = projected_dial(fold)
     grazing = Camera(
-        tuple(aim),
-        19.08 + 51 * zoom,
-        223 + 137 * zoom,
-        -32.1 + 57 * spin,
-        8.92 + 24.1 * lift,
-        -7.85 + 0.86 * spin,
-        0.42 + 0.47 * zoom,
-        -0.63,
+        tuple(projected_dial(fold)),
+        16.27 + 54 * zoom,
+        202 + 158 * zoom,
+        -35.32 + 60.32 * spin,
+        9.22 + 23.8 * lift,
+        -8.46 + 1.46 * spin,
+        0.23 + 0.11 * zoom,
+        -0.04 - 0.53 * zoom,
     )
-    pan = camera_mix(source, grazing, soft(f, 795, 824))
+    pan = camera_mix(source, grazing, soft(f, 789, 817))
     target = unfold(max(196.0, tail), hull)
-    cam = camera_mix(pan, target, follow)
-    oriented, body = match_profile(cam)
-    return oriented, body, fold
+    return camera_mix(pan, target, follow)
+
+
+def release(f: float, hull: np.ndarray) -> tuple[Camera, Pose, float]:
+    """Keep the camera and product on a single rig, with the driver as its pivot."""
+    if f <= 739:
+        cam = track(f)
+        focus = soft(f, 576, 608)
+        return (
+            replace(cam, pupil=cam.pupil * (1 - focus) + min(0.265, cam.pupil) * focus),
+            Pose(),
+            0.0,
+        )
+    fold = 62.5 * soft(f, 750, 789)
+    move = soft(f, 761, 866)
+    undo = rotation((0, 0, -fold))
+    shift = (HINGE_PT - undo @ HINGE_PT) * (1 - move) + (0, 0, 75 * move)
+    body = Pose(tuple(shift), (-90.0 * move, 0.0, 90.0 * move - fold * (1 - move)))
+    cam = pull_back(f, hull, fold)
+    sharp = 1 - soft(f, 903, 933)
+    cam = replace(cam, pupil=cam.pupil * (1 - sharp) + min(0.265, cam.pupil) * sharp)
+    return turn_camera(cam, rotation(body.rotate), body.shift), body, fold
 
 
 def fan_time(f: float) -> float:
@@ -296,39 +309,20 @@ def palette(f: float) -> tuple[Camera, list]:
     return cam, [variant(local, k) for k in range(5)]
 
 
-def clear(f: float, hull: np.ndarray) -> tuple[Camera, list[Arc]]:
-    """Keep the four receding filters in perspective as the front pair turns."""
-    frame = (f - 624) / 2
-    if frame < 408:
-        return color_camera(frame), [variant(frame, k) for k in range(5)]
-    cam, opal_pose = suspended(frame, hull)
-    arcs = []
-    for k in range(5):
-        arc = variant(408, k)
-        origin = cam.position + arc.scale * (np.array(opal_pose.shift) - cam.position)
-        arcs.append(replace(arc, origin=origin))
-    return cam, arcs
-
-
-def inlay(f: float, outer: bool) -> Camera:
-    """Cross the temple on the frame where metal covers the sensor."""
-    ref = (f - 295) / 2
-    cam = opal(ref) if outer else inscription(f)
-    rate = ramp(f, 576, 600) if outer else 1 - ramp(f, 600, 632)
-    scale = 1 if outer else 0.433
-    body = MIRROR if outer else CHIP
-    direction = 1 if outer else -1
-    aim = body + scale * np.array((0, -0.244 * direction, -0.561))
-    travel = 0.40 * rate**2.7 + 0.60 * soft(rate, 0.17, 1.115)
-    center = soft(rate, 0, 0.94)
-    throat = 2.855 if outer else 3.142
-    width = cam.width * (throat * scale / cam.width) ** travel
-    distance = cam.distance * (17 * scale / cam.distance) ** travel
+def look(f: float) -> tuple[Camera, float]:
+    """Hold the face dead square. One axial draw back reveals the full word."""
+    beat = soft(f, 1440, 1488)
+    reveal = soft(f, 1485, 1536)
+    arrive = soft(f, 1480, 1534)
+    cam = color_camera(408)
     return replace(
         cam,
-        aim=interpolate(cam.aim, tuple(aim), center),
-        width=width,
-        distance=distance,
-        focus=cam.focus * (1 - center),
-        pupil=cam.pupil * (1 - center) + 0.081 * scale * center,
-    )
+        width=194 - 8 * beat + 126 * reveal + 2.0 * soft(f, 1529, 1584),
+        distance=2130 + 177 * reveal,
+        pupil=0.192,
+        focus=-10 - 56 * arrive,
+    ), -0.16 * soft(f, 1440, 1512)
+
+
+def letters(f: float) -> float:
+    return 82.2 + 37.6 * (1 - soft(f, 1481, 1536))

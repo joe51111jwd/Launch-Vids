@@ -1,35 +1,33 @@
-import json
+import itertools
 from pathlib import Path
 
 import numpy as np
 import pytest
-from shapely.geometry import Polygon, box
 
 from chroma import color_camera
 from insertion import approach, installation
 from longform import (
     BEAT,
-    CHIP,
+    CARRIER,
+    CONTROL,
     END,
     HINGE_PT,
     LOCK,
-    MIRROR,
     RATE,
     TAKES,
     TINT_END,
     TINT_FRAME,
     arm_camera,
-    clear,
     descent,
     fan_time,
-    inlay,
-    inscription,
+    letters,
+    look,
+    negative,
     optic_motion,
-    overlap,
     palette,
-    registered,
     release,
     source_frame,
+    temple,
 )
 from motion import evaluate, opal, rotation, sound
 
@@ -43,11 +41,11 @@ def test_every_frame_has_a_source_and_handles() -> None:
     assert source_frame(1632) == 1008
     for f in range(END):
         original = source_frame(f)
-        footage = [take for take in TAKES if take.contains(f)]
-        assert len(footage) + int(original is not None) == 1 + int(0 < overlap(f) < 1)
+        footage = [take for take in TAKES if take.contains(negative(f))]
+        assert len(footage) + int(original is not None) == 1
         if original is not None:
             assert 0 <= original < 1104
-    assert source_frame(791) == 407 and source_frame(792) is None
+    assert source_frame(791) is None and source_frame(792) is None
     assert source_frame(935) is None and source_frame(936) == 408
     for edge in (-1, END):
         with pytest.raises(ValueError):
@@ -78,28 +76,61 @@ def test_crystal_travels_into_unbroken_original_stack() -> None:
             assert np.allclose(p.rotate, old[k].rotate)
 
 
-def test_chip_registration_and_circuit_exit() -> None:
-    for f in range(588, 612):
-        outer = opal((f - 295) / 2)
-        inner = registered(outer)
-        assert np.allclose(outer.project(MIRROR), inner.project(CHIP), atol=1e-8)
-    assert np.allclose(inscription(720).position, sound(168).position)
+def test_track_orders_outside_control_and_inside_without_any_cut() -> None:
+    first, last = opal(140.5), sound(168)
+    assert np.allclose(temple(576).position, first.position)
+    assert np.allclose(temple(720).position, last.position)
+    assert np.allclose(temple(643).aim, CONTROL)
+    assert (
+        temple(576).position[0]
+        > 100
+        > temple(643).position[0]
+        > 60
+        > temple(720).position[0]
+    )
+    assert sum(take.contains(600) for take in TAKES) == 1
+    for f in range(576, 720):
+        assert source_frame(f) is None
+        cam = temple(f)
+        assert cam.width > 23
+        assert cam.distance >= 90
+        assert abs(cam.az - temple(f + 1).az) < 4
 
 
-def test_release_keeps_folded_driver_registered_at_both_ends() -> None:
+def test_tracking_is_one_exposure_per_frame_with_no_picture_mix() -> None:
+    for f in range(576, 936):
+        assert source_frame(f) is None and TAKES[2].contains(f)
+    assert not TAKES[2].contains(936)
+
+
+def test_release_keeps_driver_registered_over_the_entire_fold() -> None:
+    from longform import driver
+
     points = np.array([[66.5, 73, 12.37], [66.1, 80.96, 14.55], [66.1, 80.96, 9.96]])
-    for f in [780, 785, 791, 936, 942, 945]:
+    for f in [750, 756, 768, 778, 785, 789, 932, 935, 936]:
         cam, body, angle = release(f, HULL)
         arm = (points - HINGE_PT) @ rotation((0, 0, angle)).T + HINGE_PT
         actual = cam.project(body.apply(arm))
-        if f < 792:
-            macro = sound((f - 384) / 2)
+        if f <= 789:
+            macro = driver(f)
             expected = macro.project(points)
             assert np.allclose(arm_camera(macro, angle).project(arm), expected)
         else:
             last, actors = evaluate(5, (f - 528) / 2, HULL)
             expected = last.project(actors[0].apply(arm))
         assert np.max(np.abs(actual - expected)) < 1e-7
+
+
+def test_driver_can_be_followed_across_the_detail_pass() -> None:
+    from longform import driver
+
+    samples = [driver(f) for f in range(704, 790)]
+    assert (
+        max(abs(b.aim[1] - a.aim[1]) / a.width for a, b in itertools.pairwise(samples))
+        < 0.035
+    )
+    assert max(c.pupil for c in samples) < 0.39
+    assert all(release(f, HULL)[0].pupil < 0.27 for f in range(608, 904))
 
 
 def test_color_pause_advances_smoothly_and_rejoins_the_fan() -> None:
@@ -128,31 +159,26 @@ def test_sapphire_stays_inside_safe_area_through_the_roll() -> None:
         assert np.max(abs(edge)) < 0.431
 
 
-def test_all_five_filters_share_projection_during_final_light_transition() -> None:
-    for frame in [1440, 1443, 1452, 1457]:
-        cam, arcs = clear(frame, HULL)
-        previous, rigs = evaluate(9, (frame - 624) / 2, HULL)
-        hull = HULL[::30]
-        projection = previous.project(rigs[0].apply(hull))
-        for arc in arcs:
-            projected = cam.project(arc.scale * (hull @ arc.basis.T) + arc.origin)
-            assert np.allclose(projected, projection, atol=1e-8)
+def test_look_reveals_letters_on_axis_after_the_fan() -> None:
+    start, angle = look(1440)
+    previous, rigs = evaluate(9, 408, HULL)
+    assert angle == 0
+    assert np.allclose(
+        start.project(CARRIER.apply(HULL)), previous.project(rigs[0].apply(HULL))
+    )
+    for f in range(1440, 1585):
+        cam, angle = look(f)
+        assert cam.roll == pytest.approx(90, abs=1e-7) and cam.az == cam.el == 0
+        assert -0.17 <= angle <= 0
+        assert letters(f) >= 82 and letters(f + 1) <= letters(f)
+    last, _ = look(1584)
+    assert letters(1480) > start.width / 2
+    assert 0.36 < (letters(1536) + 38) / last.width < 0.42
+    assert (last.width - start.width) > 112
+    assert negative(1631) == 1584
 
 
-def test_occlusion_switch_is_fully_inside_both_physical_marks() -> None:
-    vertices = np.memmap(ROOT / "build/verts.bin", "<f4", mode="r").reshape(-1, 8)
-    parts = json.loads((ROOT / "build/model.json").read_text())["parts"]
-    sensor = box(-0.5, -0.5, 0.5, 0.5)
-    for f, name in [(599, "R  Polished inlay"), (600, "R  Etched insignia")]:
-        _, _, _, start, count, *_ = max(
-            (row for row in parts if row[0] == name), key=lambda row: row[4]
-        )
-        camera = inlay(f, f == 599)
-        edge = Polygon(
-            camera.project(vertices[start : start + count, :3]) * [1, 16 / 9]
-        )
-        assert edge.contains(sensor)
-        assert overlap(f) == 0
-    assert all(overlap(f) == 0 and source_frame(f) is None for f in range(576, 720))
-    assert inlay(576, True).width == pytest.approx(opal(140.5).width)
-    assert inlay(632, False).width == pytest.approx(inscription(632).width)
+def test_only_stationary_hero_and_empty_backgrounds_are_held() -> None:
+    for f in range(END):
+        if f != negative(f):
+            assert f < 65 or 214 <= f < 252 or 1585 <= f < 1632

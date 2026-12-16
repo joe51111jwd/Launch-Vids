@@ -81,3 +81,14 @@ Append-only session log. This is the project's memory.
 - Checks: 45 pytest checks, Ruff and formatting passed. The 1152 × 648 review decoded and had 1,728 consecutive timestamps exactly 20 ms apart. The revised logo clip was checked separately with sound. The master is still rendering.
 - Brief conflicts or change requests: The owner requested a change at the logo within the current brief. No brief edit.
 - Next step: Verify the master conform, read back the Blender camera files and inspect the exports on T-003.
+
+### Entry 006
+- Date: 2026-12-16
+- Agent: Codex
+- Goal: Address the owner's speaker, focus and final-shot notes during T-003.
+- What changed: Frames 576–935 are a single 3D take. The metal control leads into the flex cable. The speaker stays in view as the camera backs away. The square-on closing shot reveals LOOK with two physical letterforms. The public score and foley mark the new beats.
+- Decisions (and why): D-007, D-008 and D-009. Preserve physical continuity at the speaker and give the front view a reason to hold.
+- Problems: The previous proof still included the folded speaker transition. The new camera tracks the actual hinge transform. A separate light flag removes the gold reflection from the final camera glass.
+- Checks: The local source passed 51 tests, Ruff and formatting. The motion proof decoded all 1,728 pictures. The 480-frame speaker inspection had no isolated jumps. The last wordmark begins at 32.64 seconds.
+- Brief conflicts or change requests: The turn into the front view now completes as the colors converge. The requested ending preserves the product name and locked format.
+- Next step: Complete the 6K master and verify all five new scenes, the timing assembly and the publication assets.

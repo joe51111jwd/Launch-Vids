@@ -1,9 +1,8 @@
-"""Conform two Cycles timelines, three exposure bridges and the animated titles."""
+"""Conform two Cycles timelines, a clean background under the optical title and the animated titles."""
 
 import argparse
 import os
 from dataclasses import dataclass
-from functools import cached_property
 from pathlib import Path
 
 import cv2
@@ -11,11 +10,11 @@ import numpy as np
 
 from delivery import ROOT
 from light_match import exposure_mix
-from longform import END, overlap, source_frame
+from longform import END, negative, source_frame
 from motion import soft
 from plates import PROOF_W
 from quality import read_frame
-from supers import line_at, title, white_out
+from supers import line_at, title
 
 BOUNDS = (
     0,
@@ -24,14 +23,14 @@ BOUNDS = (
     576,
     720,
     780,
-    946,
+    936,
     1104,
     1272,
     1404,
     1440,
-    1458,
-    1613,
-    1646,
+    1500,
+    1585,
+    1632,
     END,
 )
 SECTIONS = range(1, len(BOUNDS))
@@ -52,24 +51,11 @@ class Conform:
 
     def plan(self, f: int) -> tuple[Path, Path | None, float]:
         source = source_frame(f)
-        if f < 65:
-            return self.path(65, "new"), None, 0
         if 214 <= f < 252:
             return self.path(213, "new"), self.path(252, "new"), soft(f, 214, 251)
-        incoming = self.path(f, "new")
         if source is None:
-            return incoming, None, 0
-        original = self.path(source, "old")
-        if not overlap(f):
-            return original, None, 0
-        if f >= 936:
-            return incoming, original, overlap(f)
-        return original, incoming, overlap(f)
-
-    @cached_property
-    def white(self) -> tuple:
-        card = read_frame(self.path(1008, "old"))
-        return tuple(np.median(card[0:32, 0:32], axis=(0, 1)))
+            return self.path(negative(f), "new"), None, 0
+        return self.path(source, "old"), None, 0
 
     def composite(
         self, f: int, dest: Path, first: Path, second: Path | None, weight: float
@@ -84,8 +70,6 @@ class Conform:
             data = exposure_mix(data, read_frame(second), weight)
         if line := line_at(f):
             title(data, f, line)
-        if 1613 <= f < 1646:
-            white_out(data, f, self.white)
         tmp = dest.with_stem(f"mix_{f:04}")
         if not cv2.imwrite(str(tmp), data, [cv2.IMWRITE_PNG_COMPRESSION, 2]):
             raise OSError(f"Could not write {dest}")
@@ -97,7 +81,7 @@ class Conform:
         for item in (a, b):
             if item is not None and not item.is_file():
                 raise FileNotFoundError(item)
-        effect = b is not None or line_at(f) or 1613 <= f < 1646
+        effect = b is not None or line_at(f)
         if not effect:
             if dest.exists() and dest.samefile(a):
                 return

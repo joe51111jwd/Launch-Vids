@@ -19,7 +19,7 @@ from delivery import (
     mux,
     tag_video,
 )
-from longform import END, overlap, source_frame
+from longform import END, source_frame
 from plates import PROOF_W
 from supers import line_at
 
@@ -43,7 +43,7 @@ def source_start(s: int) -> int | None:
         return None
     for i in range(count):
         f = start + i
-        if source_frame(f) != first + i or overlap(f) or line_at(f) or 1613 <= f < 1646:
+        if source_frame(f) != first + i or line_at(f):
             return None
     return first
 

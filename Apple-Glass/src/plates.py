@@ -5,8 +5,9 @@ from pathlib import Path
 
 from delivery import RATE, ROOT, TARGETS, audit, execute
 
-RANGES = ((105, 281), (336, 408), (408, 744), (780, 1104))
-HANDLES = ((396, 408), (408, 418), (816, 834), (989, 1022))
+RANGES = ((105, 281), (408, 744), (780, 816), (1008, 1104))
+# All unchanged shots can pass directly through from the original ProRes file.
+HANDLES = ()
 PROOF_W = 1152
 
 

@@ -116,9 +116,14 @@ Before you say "done", "finished", or "complete", all of these are true:
 ### T-003
 
 - [x] Check the 1,104-frame assembly and 11 original Cycles scenes.
-- [ ] Inspect the 1,728-frame edit, 757 new Cycles exposures, seven new scenes and all edit points.
-- [ ] Verify direct pass-through of the 835 untouched ProRes frames and both stem sums.
+- [x] Apply D-007 to the temple pass. Check that it uses a single product and one camera path over the top edge.
+- [x] Inspect the speaker track in motion and confirm that the driver stays registered in one exposure as the hinge turns.
+- [x] Review the square-on finish and its two beats at 30.72 and 32.64 seconds.
+- [ ] Inspect the 1,728-frame master, 934 new Cycles exposures, five new scenes and all edit points.
+- [ ] Open an editable timing assembly with the film on one track and original music and sound design on separate tracks. Verify its relative links and cue markers.
+- [ ] Verify direct pass-through of the 644 untouched ProRes frames and both stem sums.
 - [ ] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
+- [ ] Stage large masters privately on the draft release and compare part sizes and SHA-256 to local files before publishing.
 
 ### T-004
 

@@ -41,7 +41,7 @@ def test_print_section_numbers_match_used_handles_and_clean_runs(
                     assert frame in new
     assert observed == incoming
     assert printed == list(range(END))
-    assert copied == 835
+    assert copied == 644
     with pytest.raises(ValueError):
         section(15)
 
@@ -61,4 +61,4 @@ def test_cut_is_musically_integral() -> None:
     assert LOCK / RATE == 9.6
     assert END / RATE == pytest.approx(34.56)
     assert 600 / (60 * RATE / 125) == 25
-    assert len({i for take in TAKES for i in range(take.first, take.stop)}) == 757
+    assert len({i for take in TAKES for i in range(take.first, take.stop)}) == 934

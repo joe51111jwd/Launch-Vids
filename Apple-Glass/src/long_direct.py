@@ -14,16 +14,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import assembly
 import studio
 from assembly import BASE, SCALE, product
+from bookend import final_lights, finish_look
 from chroma import FAN_ORDER
 from direct import gpu, photography, pose_items, quality, shoot
 from finishes import fleet
 from longform import (
+    CARRIER,
     TAKES,
     Take,
-    clear,
     descent,
     fan_time,
-    inlay,
+    look,
     optic_motion,
     palette,
     release,
@@ -60,24 +61,104 @@ def five(sets: list, poses: list, at: float) -> None:
 
 
 def frame_plan(take: Take, f: int, hull: np.ndarray) -> tuple:
+    if take.name == "05_Look":
+        c, angle = look(f)
+        actor = face(CARRIER, angle)
+        actor[2] = Pose((-HINGE[0], *HINGE[1:]), (0, 0, -angle))
+        return c, actor, 408
     if take.lighting == 9:
         c, body = descent(f, hull)
         return c, face(body), 305 + 0.47 * (f - 47)
     if take.lighting == 1:
         c, poses = optic_motion(f)
         return c, poses, (f - 295) * 0.5 if f >= 364 else 3.5 + (f - 252) * 31 / 112
-    if take.lighting == 3:
-        return inlay(f, True), face(Pose()), (f - 295) / 2 + 6.0 * soft(f, 592, 601)
     if take.lighting == 4:
-        return inlay(f, False), face(Pose()), 167 + 0.023 * (f - 674)
-    if take.lighting == 5:
         c, body, fold = release(f, hull)
-        return c, face(body, fold), (f - 528) * 0.5
-    if take.name == "06_Clear":
-        c, poses = clear(f, hull)
-        return c, poses, min((f - 624) * 0.5, 408)
+        clock = (f - 384) * 0.5 - 72 * soft(f, 795, 907)
+        return c, face(body, fold), clock
     c, poses = palette(f)
     return c, poses, fan_time(f)
+
+
+def control_lights() -> tuple:
+    close = bpy.data.collections["05   Light stage"]
+    lamps = assembly.collection("06   Exterior highlights")
+    door = studio.area(
+        lamps, "Door", (145, 84, 61), (69, 34, 14), 26, 137, 3.82, studio.WHITE, 20
+    )
+    edge = studio.scrims(lamps, 3)
+    studio.balance(5)
+    wide = assembly.collection("07   Gallery")
+    studio.gallery(wide)
+    sweepers = studio.scrims(wide, 8)
+    for obj in wide.objects:
+        if obj.type == "LIGHT":
+            obj.visible_transmission = False
+    return door, edge, fixtures(close), fixtures(wide), sweepers
+
+
+def fixtures(group: object) -> list:
+    result = []
+    omit = {
+        "Head",
+        "Edge reflection",
+        "Broken silk",
+        "Porcelain diffusion",
+        "Prism",
+        "Blade",
+    }
+    for obj in group.objects:
+        if obj.name in omit:
+            continue
+        result.append(
+            (obj, obj.data.energy if obj.type == "LIGHT" else tuple(obj.scale))
+        )
+    return result
+
+
+def set_bank(items: list, factor: float, key: float) -> None:
+    for item, value in items:
+        if item.type == "LIGHT":
+            keyed(item.data, "energy", value * factor, key)
+        else:
+            keyed(item, "scale", tuple(v * max(factor, 0.00001) for v in value), key)
+
+
+def gallery_light(close: list, wide: list, strength: float, key: float) -> None:
+    set_bank(close, 1 - strength, key)
+    set_bank(wide, strength, key)
+    background = bpy.context.scene.world.node_tree.nodes["Background"].inputs[
+        "Strength"
+    ]
+    keyed(background, "default_value", 0.33 + 0.053 * strength, key)
+    for name in ("Porcelain rim", "Satin arm", "Obsidian acetate"):
+        nodes = bpy.data.materials[name].node_tree.nodes
+        color = nodes["Principled BSDF"].inputs["Base Color"]
+        tint = 1 - 0.21 * strength
+        keyed(color, "default_value", (0.945 * tint, 0.953 * tint, 0.98 * tint, 1), key)
+
+
+def pass_over(lamps: tuple, cards: tuple, f: float, key: float) -> None:
+    """Light the entire arm and hinge on one physical stage."""
+    door, outer, close, wide, sweepers = lamps
+    sweep(outer, 3, (f - 295) * 0.5, key_time=key)
+    sweep(sweepers, 5, (f - 528) * 0.5, key_time=key)
+    turn = soft(f, 608, 676)
+    spread = soft(f, 786, 871)
+    on = turn * (1 - spread)
+    for light, power in [
+        (door, 3.82 * (1 - turn)),
+        (bpy.data.objects["Head"], 10.5 * on),
+        (bpy.data.objects["Edge reflection"], 2.37 * on),
+    ]:
+        keyed(light.data, "energy", power, key)
+    scale = max(0.00001, on)
+    for item in (*cards, bpy.data.objects["Broken silk"]):
+        keyed(item, "scale", (scale, scale, 1), key)
+    leave = max(0.00001, 1 - turn)
+    keyed(outer[0], "scale", (0.712 * leave, 0.483 * leave, 1), key)
+    keyed(outer[1], "scale", (leave, leave, 1), key)
+    gallery_light(close, wide, spread, key)
 
 
 def animate(take: Take) -> None:
@@ -85,35 +166,34 @@ def animate(take: Take) -> None:
     rigs, mats = product(optics, optics)
     sets = fleet(rigs, mats) if take.lighting == 8 else []
     original = studio.PEARL
-    if take.lighting == 9:
+    if take.name == "01_Descent":
         studio.PEARL = BACKDROP
     cam, bg, cards = studio.setup(take.lighting)
     studio.PEARL = original
-    hull = np.load(BASE / "build/stand.npy") if take.lighting in (5, 8, 9) else None
+    prop = final_lights(mats) if take.name == "05_Look" else None
+    lamps = control_lights() if take.lighting == 4 else None
+    hull = np.load(BASE / "build/stand.npy") if take.lighting in (4, 8, 9) else None
     for f in range(take.first - 1, take.stop + 1):
         key = f / 2
         c, poses, reference = frame_plan(take, f, hull)
         photograph(cam, c, key, bg, reference)
         sweep(cards, take.lighting, reference, key_time=key)
-        if take.lighting == 3:
-            metal = mats[1].node_tree.nodes["Principled BSDF"]
-            metal.inputs["Emission Color"].default_value = (0.932, 0.958, 1.0, 1.0)
-            keyed(
-                metal.inputs["Emission Strength"],
-                "default_value",
-                0.103 * soft(f, 590, 600),
-                key,
-            )
+        if prop:
+            finish_look(prop, f, key)
+        if lamps:
+            pass_over(lamps, cards, f, key)
         if sets:
             five(sets, poses, key)
         else:
             pose_items(poses, rigs, key)
-        if take.lighting == 5:
+        if lamps:
             # Open the near clip as the eye clears the front brow of the folded pair.
-            near = (c.distance - 13.0) * SCALE * (1 - soft(f, 836, 870))
-            keyed(cam.data, "clip_start", max(0.0001, near), key)
-        if take.lighting == 4:
-            near = (c.distance - 18.0) * SCALE * (1 - soft(f, 678, 705))
+            near = (
+                (c.distance - 13.0)
+                * SCALE
+                * soft(f, 735, 756)
+                * (1 - soft(f, 836, 870))
+            )
             keyed(cam.data, "clip_start", max(0.0001, near), key)
 
 
@@ -128,6 +208,8 @@ def prepare(args: argparse.Namespace, take: Take) -> object:
     gpu(scene, args.only_scene)
     quality(scene, args, take.lighting)
     photography(scene, args, take.lighting)
+    if take.lighting == 4:
+        scene.render.motion_blur_shutter = args.shutter * 0.37
     # Reusing the acceleration structure can drop a temple on overlapping rigs.
     scene.render.use_persistent_data = take.lighting != 8
     scene.frame_start = take.first + 1
@@ -152,7 +234,7 @@ def prepare(args: argparse.Namespace, take: Take) -> object:
 
 def arguments() -> argparse.Namespace:
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--takes", default="1,2,7,3,4,5,6")
+    cli.add_argument("--takes", default="1,2,3,4,5")
     cli.add_argument("--frames", default="")
     cli.add_argument("--width", type=int, default=6144)
     cli.add_argument("--samples", type=int, default=384)
