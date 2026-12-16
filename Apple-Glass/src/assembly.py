@@ -6,6 +6,7 @@ import bpy
 import numpy as np
 from mathutils import Vector
 
+from button import crown_parts
 from finish import SCALE, build
 
 BASE = Path(__file__).resolve().parents[1]
@@ -81,7 +82,9 @@ REMOVABLE = {
 }
 
 
-def product(optics: bool = False, installation: bool = False) -> tuple:
+def product(
+    optics: bool = False, installation: bool = False, *, detail: bool = False
+) -> tuple:
     root = BASE / "build"
     materials, chunks = geometry(root / "optics" if optics else root)
     if optics and not installation:
@@ -111,6 +114,12 @@ def product(optics: bool = False, installation: bool = False) -> tuple:
         for i in (1, 2):
             rigs[i].parent = rigs[0]
     for (group, idx, name), lst in chunks.items():
+        if detail and name.removeprefix("R  ").removeprefix("L  ") in {
+            "Cap",
+            "Camera control",
+            "Control seat",
+        }:
+            lst = crown_parts(lst)
         geo = mesh_from_parts(lst, name, m[idx], pivots.get(group, (0, 0, 0)))
         item = place(casing if idx in (0, 8, 20, 28, 32) or optics else core, name, geo)
         item.parent = rigs[group]

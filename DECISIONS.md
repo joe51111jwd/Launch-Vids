@@ -85,3 +85,9 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: The owner asked for a stronger ending after the five finishes.
 - Decision: Let the last part of the fan complete the orbit into the front view. Keep the rest of the camera move axial. Pull back to reveal an L and a K built in the same scene. The rims form the two O shapes. End on the product name.
 - Why: LOOK picks up the invitation in the first frame. The actual shape of the glasses carries the thought. A final sound cue separates the hero from the signature at frame 1632.
+
+### D-010 • Preserve the approved motion
+- Status: Accepted
+- Context: The owner approved the LOOK review for full-quality rendering.
+- Decision: Preserve every timing cue and the geometry of the two letters. Repair the fine seam revealed in the macro control by rebuilding its beveled end loops with a single apex at each end. Keep the original model tables for the first assembly.
+- Why: At 6K the original cap had almost coincident vertices. At the overhead angle they produced a dark, two-pixel center line. The replacement shares the perimeter between the metal face and its rounded wall.

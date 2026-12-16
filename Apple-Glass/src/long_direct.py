@@ -163,7 +163,7 @@ def pass_over(lamps: tuple, cards: tuple, f: float, key: float) -> None:
 
 def animate(take: Take) -> None:
     optics = take.lighting == 1
-    rigs, mats = product(optics, optics)
+    rigs, mats = product(optics, optics, detail=take.lighting == 4)
     sets = fleet(rigs, mats) if take.lighting == 8 else []
     original = studio.PEARL
     if take.name == "01_Descent":
