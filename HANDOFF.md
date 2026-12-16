@@ -3,61 +3,52 @@
 Read this when you come back. Rewrite it fully at the end of every session. Keep it under one screen where possible. Facts only, no history (history lives in `LEDGER.md`).
 
 ## Current status
-<!-- FILL: one paragraph. What works, what is half done, what is broken. Name the active milestone from PLAN.md and the card in progress from BOARD.md. -->
+Branch `cursor/feature-launch-video-docs-04f8` (based on `main`) adds the draft startup feature launch video documentation under `docs/feature-launch-videos/` (card `T-006`, M0, PR open for review against `main`). The 8 draft files match `video-creation-docs.tar.gz` byte-for-byte with all relative links verified. Individual film branches (`codex/apple-glass` for Apple Glass, `maybe` for KLIK) were not modified. `PROJECT_BRIEF.md` on `main` remains in `Status: DRAFT`.
 
 ## What's next (ordered)
-<!-- FILL: numbered list, most important first. Reference board card IDs. -->
-1. <!-- FILL -->
+1. Review and merge the PR for `cursor/feature-launch-video-docs-04f8` into `main` so every branch can pull `docs/feature-launch-videos/`.
+2. When `main` gets a Launch Vids or docs section in `README.md`, add a link to `docs/feature-launch-videos/README.md`.
+3. Complete `T-001` (first-run bootstrap and project brief lock on `main`) when James is ready.
 
 ## Key facts
 
-**Brief status:** <!-- FILL: DRAFT or LOCKED, version -->
+**Brief status:** DRAFT, version 0
 
-**Stack:** <!-- FILL: languages, frameworks, hosting, database -->
+**Stack:** Markdown documentation and agent framework scripts on `main` (film production branches use Blender, Remotion, Python, and FFmpeg on their own branches).
 
 **Commands**
 | Task | Command |
 | --- | --- |
-| Install | <!-- FILL --> |
-| Run locally | <!-- FILL --> |
-| Test | <!-- FILL --> |
-| Lint / format | <!-- FILL --> |
-| Build | <!-- FILL --> |
-| Deploy | <!-- FILL --> |
+| Check git status | `git status` |
+| Verify docs links | Run a relative-link check over `docs/feature-launch-videos/**/*.md` |
 
 **Environment variables (names only, never values)**
 | Name | Purpose | Where it is set |
 | --- | --- | --- |
-| <!-- FILL --> | | |
+| none | No runtime env vars required on `main` | n/a |
 
 **URLs**
 | What | URL |
 | --- | --- |
-| Repo | <!-- FILL --> |
-| Production | <!-- FILL --> |
-| Staging / preview | <!-- FILL --> |
-| Dashboard / docs | <!-- FILL --> |
+| Repo | `https://github.com/joe51111jwd/Launch-Vids` |
+| Feature launch video docs | `docs/feature-launch-videos/README.md` |
 
 ## Open chat threads
-Point the next agent at anything still open in `CHAT.md`. Keep this list short and current. If there are no open threads, write `none`.
-
-- Open threads: see the Open threads index in `CHAT.md` (or `none`)
-- <!-- FILL: M-NNNN to @agent: one-line summary. Delete this line if none. -->
+- Open threads: none (example `M-0001` resolved in `M-0002`).
 
 ## Recent conversations
-Point the next agent at the latest chats with James. Keep to the 3 most recent. The full index is `CONVERSATIONS.md`. If James has not talked to an agent in this repo yet, write `none`.
-
-- <!-- FILL: YYYY-MM-DD, agent: topic, link to docs/conversations/ file. Delete this line if none. -->
+- 2026-12-16, Cursor agent: Feature launch video docs, [docs/conversations/2026-12-16-cursor-feature-launch-video-docs.md](docs/conversations/2026-12-16-cursor-feature-launch-video-docs.md)
 
 ## Open questions
-<!-- FILL: things only the human can answer. Each with who needs to answer and what is blocked on it. Also list any unresolved conflict with the brief. -->
-- [ ] <!-- FILL -->
+- [ ] James to confirm the working name "Feature Premiere" (proposal in `docs/feature-launch-videos/02-feature-premiere.md`) and approve drafts before any public post or DM is sent.
+- [ ] James to run first-run bootstrap if `PROJECT_BRIEF.md` on `main` should be locked.
 
 ## Gotchas and landmines
-<!-- FILL: things that bit you or will bite the next agent. Flaky tests, odd build steps, files not to touch, data that must not be deleted. -->
-- <!-- FILL -->
+- Do not modify `codex/apple-glass` (Apple Glass film) or `maybe` (KLIK film) when making shared docs changes on `main`.
+- `README.md` on `main` currently holds only the agent framework template (no Launch Vids or docs section). Sibling branches prepend their own headings to `README.md`, so edit `README.md` on `main` carefully to avoid merge conflicts.
+- Nothing in `docs/feature-launch-videos/` has been posted or sent; James approves all public posts and founder DMs.
 
 ## Last updated
-- By: <!-- FILL: agent name and tool -->
-- Date: <!-- FILL: YYYY-MM-DD HH:MM timezone -->
-- Last commit: <!-- FILL: short SHA -->
+- By: Cursor agent
+- Date: 2026-12-16 16:05 EST
+- Last commit: 3ed7883

@@ -29,3 +29,4 @@ Rule of thumb: if James said it or pointed at it, it goes in a conversation entr
 ## Entries (newest first)
 
 <!-- Add new lines directly below this comment. -->
+- 2026-12-16 | Cursor agent | Feature launch video docs | [entry](docs/conversations/2026-12-16-cursor-feature-launch-video-docs.md)
