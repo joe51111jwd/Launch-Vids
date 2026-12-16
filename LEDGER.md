@@ -39,3 +39,13 @@ Append-only session log. This is the project's memory.
   - none
 - Brief conflicts or change requests: none
 - Next step: run the first-run bootstrap in AGENTS.md and lock the brief with the user.
+
+### Entry 002
+- Date: 2026-12-15
+- Agent: Codex
+- Goal: Set up the public Apple Glass project under the approved version 1 scope.
+- What changed: Resolved the framework sample, recorded creative decisions, locked the project brief on explicit approval and seeded film milestones, cards and handoff.
+- Decisions (and why): Isolate the production in Apple-Glass and keep large deliverables on the release so a source checkout is usable.
+- Problems: The starting checkout contained templates only. The production in progress is being imported from its working directory.
+- Brief conflicts or change requests: Resolved in the version 1 conflict check. Future direction follows BRIEF_CHANGES.
+- Next step: Transfer the portable production sources and verify the inboard hardware, shot motion and audio.

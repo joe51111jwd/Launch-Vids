@@ -29,3 +29,12 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Why: Docs in git survive any tool or session. Locking the brief prevents drift.
 - Alternatives rejected: relying on chat history or tool memory.
 - Consequences: every session must update the docs. CI enforces it.
+
+### D-002 • Preserve editable 3D, picture and sound separately
+- Date: 2026-12-15
+- Status: Accepted
+- Context: The owner expects to revise the film after the first public version.
+- Decision: Store native Cycles scenes and code in the project. Keep a picture master, portable playback copies and two additive stems. Package large deliverables on the release.
+- Why: Each shot can be relit or retimed independently. Dropping both stems into an edit at zero recovers the mix.
+- Alternatives rejected: A single flattened video would make further lighting and music changes expensive.
+- Consequences: Check frame ranges, audio length, packed assets and hashes before handoff.

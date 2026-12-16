@@ -38,27 +38,12 @@ Do these every session, not once.
 - [ ] `HANDOFF.md` lists the entry under "Recent conversations".
 
 ## 1. Project setup
-Done once, early. Fill what applies.
 
-**Repo hygiene**
-- [ ] Brief is `Status: LOCKED` with conflict check resolved
-- [ ] `PLAN.md` and `BOARD.md` seeded from the brief
-- [ ] `main` is protected: PR required, CI must pass
-- [ ] Labels exist: `skip-ledger`, `brief-change-approved`
-- [ ] `.gitignore` covers deps, build output, env files, OS and editor junk
-- [ ] `.env.example` lists every env var by name with no real values
-- [ ] `README.md` explains what it is, how to install, run, test, deploy
-- [ ] `LICENSE` chosen (or marked private)
-
-**Tooling**
-- [ ] Package manager and runtime version pinned (`.nvmrc`, `.python-version`, lockfile committed)
-- [ ] Linter and formatter configured, with one command to run both
-- [ ] Test runner configured, with at least one passing test
-- [ ] Type checking on, if the language supports it
-- [ ] CI runs lint, tests, and build on every PR
-- [ ] `agent-docs-check` workflow is passing
-- [ ] Secrets live in the host's secret store, not in the repo
-- [ ] `HANDOFF.md` key facts filled in (commands, env var names, URLs)
+- [x] Lock the project brief after explicit approval and document the scope in PLAN and BOARD.
+- [x] Work on a review branch. No local environment, access material, caches or logs enter the film folder.
+- [x] Record environment names and production commands in HANDOFF.
+- [x] Use Blender 4.5.17, Python 3.12, Ruff, pytest and FFmpeg. The render requires NVIDIA OptiX.
+- [ ] Confirm CI when the PR exists. Repository protection, labels and licensing changes are outside this film import.
 
 ## 2. Per-task loop
 Copy this under "Task checklists" for each board card, or follow it in your head and tick the card's items.
@@ -109,9 +94,27 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [ ] Rollback steps known and written in `HANDOFF.md`
 
 ## 5. Task checklists
-<!-- Agents: add one subsection per board card here. Format:
 
-### T-001: card title (milestone M1)
-- [ ] C-001 first concrete step
-- [ ] C-002 second concrete step
--->
+### T-001
+
+- [x] Check references, scope, editability, publication approval and conflicts.
+- [x] Lock version 1 on the owner's instruction, seed cards and document the handoff.
+
+### T-002
+
+- [ ] Include portable geometry, shader and animation sources plus title assets.
+- [ ] Include the music, effects, full mix and reproducible build steps.
+- [ ] Test dimensions, hardware depth, motion paths, timing and audio. Check the photographic result.
+
+### T-003
+
+- [ ] Check 1,104 frames, 11 Cycles scenes and the picture edit.
+- [ ] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
+
+### T-004
+
+- [ ] Inspect the allowlist and public branch, PR and CI.
+- [ ] Publish the masters and source package, check release assets and checksums.
+- [ ] Provide a compact briefing, archive the review stages and update handoff.
+
+The session and release lists above cover the full production. Film exports replace app deployment. No database, infrastructure migration, new service secrets or license changes are part of this project.

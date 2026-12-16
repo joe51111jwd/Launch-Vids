@@ -1,69 +1,41 @@
-# PROJECT BRIEF
+# Apple Glass • launch film
 
-The single source of truth for this project. It must be clear, specific, and free of contradictions. Once LOCKED it does not change except through `BRIEF_CHANGES.md`.
+Status: LOCKED
+Version: 1
+Locked on: 2026-12-15
+Locked by: James
 
-## Status
+## Goal
 
-Status: DRAFT
-Version: 0
-Locked on: <!-- FILL: YYYY-MM-DD, set only when locking -->
-Locked by: <!-- FILL: human name, set only when locking -->
+Create an independent 16:9 concept film for Apple Glass. The film must carry from a close-up of the optics to a front-facing pair and a product title without narration. Keep the production editable for later revisions.
 
-> Agents: only edit this file while `Status: DRAFT`. When it says `Status: LOCKED`, do not touch it. Use `BRIEF_CHANGES.md`. If anything else conflicts with this brief, the brief wins: stop and flag it.
+## Audience
 
-## 1. Goal
-<!-- FILL: one or two sentences. What exists when this project succeeds that does not exist now? -->
+Viewers see the product and five finishes at normal playback speed. Editors can reopen the product shots, separate music from sound effects and replace shots.
 
-## 2. Users
-<!-- FILL: who uses it, and what they are trying to get done. Be concrete (role, context), not "everyone". -->
+## Scope
 
-## 3. Scope
+1. Build one camera into a thin, translucent frost frame. Keep the lenses clear and the internal hardware visible through both temple interiors. Include a chip assembly, flex traces, speaker and contacts.
+2. Animate the opening, optical assembly, reflective mark, hardware, hinge and color line-up. Use accelerating moves, short decelerations and tactile accents aligned to music.
+3. Fan five finishes apart, return to one frosted pair, land on a dry studio surface, square up to camera and finish with the name.
+4. Use Blender Cycles at 6144 × 3456, 50 frames per second. Deliver the film, original music, sound effects, editable Blender scenes and the production sources in Launch-Vids.
+5. Publish the project publicly on a branch and make its large exports available as release assets. Keep credentials, private notes, reference media and personal machine details outside this repository.
 
-**In scope**
-- <!-- FILL: concrete, testable capability -->
+## Acceptance
 
-**Out of scope (explicitly not doing)**
-- <!-- FILL: things someone might assume are included but are not -->
+- A through-lens view shows the inside hardware. A moving macro shows the chip and the speaker.
+- All five pairs are visible together. The final shot presents one pair head-on before the title.
+- The 6K film has an uninterrupted 50 fps timeline, two audio channels and no decode errors. Source scenes open in Blender with their necessary assets.
+- A smaller review export and the source package can be checked independently of the render machine.
 
-## 4. Stack
-<!-- FILL: one choice per layer, no alternatives. Language, framework, database, hosting, auth, key services. -->
+## Conflict check
 
-| Layer | Choice | Reason |
+| Question | Resolution | State |
 | --- | --- | --- |
-| <!-- FILL --> | | |
+| Is the shape a production specification? | It is an original concept. Reference films inform materials and timing only. | Resolved |
+| How many lenses are recording cameras? | One camera on the front. The opposite mark is a narrow indicator. | Resolved |
+| Which finish and landing? | Five frosted variants and a dry landing replace the early water treatment. | Resolved |
+| Does the project stay editable? | Keep version 1 fixed and record requested changes separately. Preserve editable files and stems. | Resolved |
+| Can the film be made public? | The owner approved public publication of the creative work. | Resolved |
 
-## 5. Constraints
-<!-- FILL: budget, deadline, performance numbers, compliance, browsers or devices, things that must not change, existing systems to integrate with. Use numbers. -->
-- <!-- FILL -->
-
-## 6. Success criteria and definition of done
-<!-- FILL: each criterion must be measurable. "Page loads in under 2s on 4G" not "fast". Each should map to at least one milestone in PLAN.md. -->
-- [ ] <!-- FILL -->
-
-## 7. Glossary
-<!-- FILL: define every term that could mean two things. -->
-
-## 8. Conflict check
-
-Required before locking. List every ambiguity, gap, and contradiction found in this brief and in the user's inputs, then resolve each one with the user. No open items may remain at lock time.
-
-| # | Issue found | Resolution | Resolved with, on |
-| --- | --- | --- | --- |
-| 1 | <!-- FILL --> | | |
-
-Checks to run:
-- [ ] Every term is defined or obvious
-- [ ] No two items in scope contradict each other
-- [ ] No scope item contradicts a constraint or the stack
-- [ ] Every success criterion is measurable
-- [ ] Every in-scope item is covered by a success criterion
-- [ ] Nothing is both in and out of scope
-- [ ] One choice per stack layer
-- [ ] README and other docs agree with this brief
-- [ ] The user has explicitly approved locking
-
-## 9. Version history
-
-| Version | Date | Change | Approved by |
-| --- | --- | --- | --- |
-| 1 | <!-- FILL --> | Initial lock | <!-- FILL --> |
+The owner explicitly approved version 1. Later revisions follow [BRIEF_CHANGES.md](BRIEF_CHANGES.md).

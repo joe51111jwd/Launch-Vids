@@ -1,63 +1,12 @@
-# HANDOFF
+# Apple Glass handoff
 
-Read this when you come back. Rewrite it fully at the end of every session. Keep it under one screen where possible. Facts only, no history (history lives in `LEDGER.md`).
+The owner approved a public release and locked the [version 1 brief](PROJECT_BRIEF.md). One campaign lives in `Apple-Glass/`. The render currently runs separately from the repository. No open chat threads.
 
-## Current status
-<!-- FILL: one paragraph. What works, what is half done, what is broken. Name the active milestone from PLAN.md and the card in progress from BOARD.md. -->
+## Resume
 
-## What's next (ordered)
-<!-- FILL: numbered list, most important first. Reference board card IDs. -->
-1. <!-- FILL -->
+1. Check [BOARD.md](BOARD.md), [CHAT.md](CHAT.md) and the [review decisions](docs/conversations/2026-12-15-codex-apple-glass.md). The active task is assembling a portable production folder.
+2. Use Python 3.12 for the geometry and audio, Blender 4.5.17 LTS for scene creation and rendering, and FFmpeg for exports. Work inside `Apple-Glass/`. The optional environment variables are `BLENDER` for the executable and `PASS_NAME` for the sequence name.
+3. Use `python -m pytest -q src`, `ruff check src` and `ruff format --check src`. The optical stack, full product and support hull are built by `src/optics.py`, `src/model.py` and `src/preflight.py`. The rendering entry point is `bash render.sh`.
+4. Preserve the current branch and original masters. For a revision, use the approved change process and a separate export path.
 
-## Key facts
-
-**Brief status:** <!-- FILL: DRAFT or LOCKED, version -->
-
-**Stack:** <!-- FILL: languages, frameworks, hosting, database -->
-
-**Commands**
-| Task | Command |
-| --- | --- |
-| Install | <!-- FILL --> |
-| Run locally | <!-- FILL --> |
-| Test | <!-- FILL --> |
-| Lint / format | <!-- FILL --> |
-| Build | <!-- FILL --> |
-| Deploy | <!-- FILL --> |
-
-**Environment variables (names only, never values)**
-| Name | Purpose | Where it is set |
-| --- | --- | --- |
-| <!-- FILL --> | | |
-
-**URLs**
-| What | URL |
-| --- | --- |
-| Repo | <!-- FILL --> |
-| Production | <!-- FILL --> |
-| Staging / preview | <!-- FILL --> |
-| Dashboard / docs | <!-- FILL --> |
-
-## Open chat threads
-Point the next agent at anything still open in `CHAT.md`. Keep this list short and current. If there are no open threads, write `none`.
-
-- Open threads: see the Open threads index in `CHAT.md` (or `none`)
-- <!-- FILL: M-NNNN to @agent: one-line summary. Delete this line if none. -->
-
-## Recent conversations
-Point the next agent at the latest chats with James. Keep to the 3 most recent. The full index is `CONVERSATIONS.md`. If James has not talked to an agent in this repo yet, write `none`.
-
-- <!-- FILL: YYYY-MM-DD, agent: topic, link to docs/conversations/ file. Delete this line if none. -->
-
-## Open questions
-<!-- FILL: things only the human can answer. Each with who needs to answer and what is blocked on it. Also list any unresolved conflict with the brief. -->
-- [ ] <!-- FILL -->
-
-## Gotchas and landmines
-<!-- FILL: things that bit you or will bite the next agent. Flaky tests, odd build steps, files not to touch, data that must not be deleted. -->
-- <!-- FILL -->
-
-## Last updated
-- By: <!-- FILL: agent name and tool -->
-- Date: <!-- FILL: YYYY-MM-DD HH:MM timezone -->
-- Last commit: <!-- FILL: short SHA -->
+The public release will live at [Launch-Vids releases](https://github.com/joe51111jwd/Launch-Vids/releases). No private infrastructure or accounts are needed to inspect the production files. Roll back by checking out a known project commit into a separate directory and opening that version's scene.
