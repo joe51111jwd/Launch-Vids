@@ -115,3 +115,10 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [ ] C-001 first concrete step
 - [ ] C-002 second concrete step
 -->
+
+### T-006: Add feature launch video docs under docs/feature-launch-videos/ (milestone M0)
+- [x] C-001 Created branch `cursor/feature-launch-video-docs-04f8` off `main` without touching `codex/apple-glass` or `maybe`.
+- [x] C-002 Extracted all 8 draft files from `video-creation-docs.tar.gz` into `docs/feature-launch-videos/` with original filenames, relative links, and verbatim content.
+- [x] C-003 Verified SHA-256 parity against the extracted archive and confirmed 0 broken relative links or heading anchors.
+- [x] C-004 Checked repo `README.md` on `main` (contains only the agent framework template with no docs or Launch Vids section, so left unchanged).
+- [x] C-005 Updated `CHAT.md`, `BOARD.md`, `CHECKLIST.md`, `CONVERSATIONS.md`, `docs/conversations/`, `LEDGER.md`, and `HANDOFF.md`.

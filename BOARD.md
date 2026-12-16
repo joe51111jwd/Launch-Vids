@@ -40,6 +40,7 @@ Kanban board. The work queue for every agent.
 -->
 
 ## Done
+- T-006 | P1 | Cursor agent | CHECKLIST.md#t-006 | Add feature launch video docs under docs/feature-launch-videos/ (M0) | commit 3ed7883, 2026-12-16
 <!-- Format:
 - T-0NN | P1 | owner | ref | title (M1) | PR #12 or commit abc1234, YYYY-MM-DD
 -->
