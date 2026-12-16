@@ -91,3 +91,9 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: The owner approved the LOOK review for full-quality rendering.
 - Decision: Preserve every timing cue and the geometry of the two letters. Repair the fine seam revealed in the macro control by rebuilding its beveled end loops with a single apex at each end. Keep the original model tables for the first assembly.
 - Why: At 6K the original cap had almost coincident vertices. At the overhead angle they produced a dark, two-pixel center line. The replacement shares the perimeter between the metal face and its rounded wall.
+
+### D-011 • Preserve the editing master during delivery
+- Status: Accepted
+- Context: Each ProRes master exceeds the size limit for a single release asset.
+- Decision: Store consecutive byte ranges and SHA-256 checksums for each range and the complete movie. Provide a standard-library Python tool that verifies each part before it publishes the movie to a new file.
+- Why: A second video encoding would change the image. The original file can be recovered exactly on any editing workstation with enough free space.

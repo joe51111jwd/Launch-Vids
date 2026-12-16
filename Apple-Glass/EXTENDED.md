@@ -23,6 +23,18 @@ This version runs 34.56 seconds. Its 1,728 frames at 50 fps cover 72 beats at 12
 | 30.72 | 1536 | The glasses darken to graphite. Two metal letters and the rims spell LOOK. |
 | 32.64 | 1632 | A clean cut to the Glass wordmark resolves the music. |
 
+## Download the editing master
+
+Open the [release files](https://github.com/joe51111jwd/Launch-Vids/releases/tag/apple-glass-1). The three MP4s play individually. For the large master, save all numbered parts of `Apple-Glass-Extended-6K-ProRes-4444-XQ.mov`, `SHA256SUMS.txt` and `reassemble.py` in one folder. Open a terminal in that folder. Allow space for both the parts and the assembled movie. Run Python 3.10 or later.
+
+```bash
+python3 reassemble.py
+```
+
+The tool checks each part and the complete movie against SHA-256. It leaves the parts intact. Add `--check` to verify the parts without writing a movie. Move the verified movie to `extended/masters/` to open the full-resolution timeline.
+
+To rebuild the extended film from the original optics and hinge footage, also download the numbered parts of `Apple-Glass-6K-ProRes-4444-XQ.mov` and run `python3 reassemble.py --short`. Put that movie in `masters/`. Neither set of parts is needed to watch the included 1080p movie or scrub the lightweight edit.
+
 ## Where to edit
 
 Open `extended/Edit.blend` in Blender 4.5.17 LTS. Use Home in the sequencer to fit the timeline. Picture is on track 3. Sound design and music are on tracks 2 and 1. Keep `extended/masters/` and `extended/mix/` alongside the file. The relative paths make the project portable. This timeline uses the 1080p print to keep edits light. Regenerate the 6K version after installing the XQ master in the same masters folder.

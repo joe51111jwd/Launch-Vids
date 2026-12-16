@@ -119,6 +119,8 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] Apply D-007 to the temple pass. Check that it uses a single product and one camera path over the top edge.
 - [x] Inspect the speaker track in motion and confirm that the driver stays registered in one exposure as the hinge turns.
 - [x] Review the square-on finish and its two beats at 30.72 and 32.64 seconds.
+- [x] Check the control at 100% and repair the two-pixel cap seam in `src/button.py`. Verify the 6K type and apex geometry.
+- [ ] Test `src/reassemble.py` against SHA-256 records for both ProRes downloads. Check for missing and corrupt segments and preserve any existing master.
 - [ ] Inspect the 1,728-frame master, 934 new Cycles exposures, five new scenes and all edit points.
 - [ ] Open an editable timing assembly with the film on one track and original music and sound design on separate tracks. Verify its relative links and cue markers.
 - [ ] Verify direct pass-through of the 644 untouched ProRes frames and both stem sums.
