@@ -260,6 +260,14 @@ def join(root: Path, t: Target, out: Path) -> Path:
     script.write_text("".join(clips))
     out.mkdir(parents=True, exist_ok=True)
     dest = out / f"Apple-Glass-{t.name}.{t.ext}"
+    return mux(
+        script, root / "mix/Full Mix.wav", dest, t, FRAMES, "Apple Glass • In Focus"
+    )
+
+
+def mux(
+    script: Path, track: Path, dest: Path, t: Target, frames: int, title: str
+) -> Path:
     tmp = dest.with_stem(f"{dest.stem}.partial")
     audio = ["-c:a", "pcm_s24le"] if t.ext == "mov" else ["-c:a", "aac", "-b:a", "320k"]
     video_tag = ["-tag:v", "hvc1"] if t.codec == "hevc" else []
@@ -272,7 +280,7 @@ def join(root: Path, t: Target, out: Path) -> Path:
             "-i",
             str(script),
             "-i",
-            str(root / "mix/Full Mix.wav"),
+            str(track),
             "-map",
             "0:v:0",
             "-map",
@@ -283,7 +291,7 @@ def join(root: Path, t: Target, out: Path) -> Path:
             *audio,
             *tag_video(),
             "-metadata",
-            "title=Apple Glass • In Focus",
+            f"title={title}",
             "-map_metadata",
             "-1",
             "-movflags",
@@ -291,7 +299,7 @@ def join(root: Path, t: Target, out: Path) -> Path:
             str(tmp),
         ]
     )
-    result = audit(tmp, t)
+    result = audit(tmp, t, frames)
     tmp.replace(dest)
     print(
         f"{dest.name} · {dest.stat().st_size:,} bytes · {result[0]['nb_frames']} frames",

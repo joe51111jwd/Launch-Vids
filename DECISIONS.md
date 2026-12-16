@@ -59,3 +59,10 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: The outside face and inside of the processor are physically different surfaces. The speaker sits on an arm that starts folded in the next view.
 - Decision: Align both marks in projection and dissolve the lighting for 24 frames. Track the speaker around its hinge before pulling back to see the rim. Start with the whole frame in flight and make space for the finishes.
 - Why: The viewer can follow one detail through the changes of scale. Five new camera moves add 26 beats at 125 BPM. The prior negative stays intact.
+
+### D-006 • Replace the two-logo dissolve from D-005
+- Date: 2026-12-16
+- Status: Accepted
+- Context: The owner could see two sets of details during the matched logo transition.
+- Decision: Test a physical occlusion at the polished inlay before printing the new chip view. Preserve the music and the rest of the approved movement.
+- Why: A single surface should be visible at a time, even when stepping through the sequence frame by frame.

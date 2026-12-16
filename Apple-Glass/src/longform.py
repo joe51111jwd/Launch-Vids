@@ -5,7 +5,7 @@ from math import cos, exp, radians, sin
 
 import numpy as np
 
-from chroma import color_camera, variant
+from chroma import Arc, color_camera, variant
 from insertion import approach, installation
 from motion import (
     HINGE,
@@ -22,6 +22,7 @@ from motion import (
     rotation,
     soft,
     sound,
+    suspended,
     turn_camera,
     unfold,
 )
@@ -53,9 +54,11 @@ class Take:
 TAKES = (
     Take("01_Descent", 65, 214, 9),
     Take("02_Elements", 252, 400, 1),
-    Take("03_Inscription", 588, 720, 4),
+    Take("03_Inscription", 600, 720, 4),
     Take("04_Release", 780, 946, 5),
     Take("05_Palette", TINT_FRAME, TINT_END, 8),
+    Take("06_Clear", 1440, 1458, 8),
+    Take("07_Mirror", 576, 600, 3),
 )
 
 
@@ -66,7 +69,7 @@ def source_frame(f: int) -> int | None:
         return TAKES[0].first
     if TAKES[0].stop <= f < TAKES[1].first:
         return TAKES[0].stop - 1
-    if 400 <= f < 612:
+    if 400 <= f < 576:
         return f - 295
     if 720 <= f < 792:
         return f - 384
@@ -79,12 +82,12 @@ def source_frame(f: int) -> int | None:
 
 def overlap(f: int) -> float:
     """Weight for the second light in the three physically matched exposure handles."""
-    if 588 <= f < 612:
-        return soft(f, 587, 612)
     if 780 <= f < 792:
         return soft(f, 779, 792)
     if 936 <= f < 946:
         return soft(f, 935, 946)
+    if 1440 <= f < 1458:
+        return soft(f, 1439, 1458)
     return 0
 
 
@@ -291,3 +294,41 @@ def palette(f: float) -> tuple[Camera, list]:
     room = soft(f, 1272, 1312) * (1 - soft(f, 1365, 1404))
     cam = vertical(replace(cam, width=cam.width + 94 * room), 0.079 * room)
     return cam, [variant(local, k) for k in range(5)]
+
+
+def clear(f: float, hull: np.ndarray) -> tuple[Camera, list[Arc]]:
+    """Keep the four receding filters in perspective as the front pair turns."""
+    frame = (f - 624) / 2
+    if frame < 408:
+        return color_camera(frame), [variant(frame, k) for k in range(5)]
+    cam, opal_pose = suspended(frame, hull)
+    arcs = []
+    for k in range(5):
+        arc = variant(408, k)
+        origin = cam.position + arc.scale * (np.array(opal_pose.shift) - cam.position)
+        arcs.append(replace(arc, origin=origin))
+    return cam, arcs
+
+
+def inlay(f: float, outer: bool) -> Camera:
+    """Cross the temple on the frame where metal covers the sensor."""
+    ref = (f - 295) / 2
+    cam = opal(ref) if outer else inscription(f)
+    rate = ramp(f, 576, 600) if outer else 1 - ramp(f, 600, 632)
+    scale = 1 if outer else 0.433
+    body = MIRROR if outer else CHIP
+    direction = 1 if outer else -1
+    aim = body + scale * np.array((0, -0.244 * direction, -0.561))
+    travel = 0.40 * rate**2.7 + 0.60 * soft(rate, 0.17, 1.115)
+    center = soft(rate, 0, 0.94)
+    throat = 2.855 if outer else 3.142
+    width = cam.width * (throat * scale / cam.width) ** travel
+    distance = cam.distance * (17 * scale / cam.distance) ** travel
+    return replace(
+        cam,
+        aim=interpolate(cam.aim, tuple(aim), center),
+        width=width,
+        distance=distance,
+        focus=cam.focus * (1 - center),
+        pupil=cam.pupil * (1 - center) + 0.081 * scale * center,
+    )

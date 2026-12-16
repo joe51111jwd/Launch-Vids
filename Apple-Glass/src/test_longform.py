@@ -1,7 +1,9 @@
+import json
 from pathlib import Path
 
 import numpy as np
 import pytest
+from shapely.geometry import Polygon, box
 
 from chroma import color_camera
 from insertion import approach, installation
@@ -17,8 +19,10 @@ from longform import (
     TINT_END,
     TINT_FRAME,
     arm_camera,
+    clear,
     descent,
     fan_time,
+    inlay,
     inscription,
     optic_motion,
     overlap,
@@ -122,3 +126,33 @@ def test_sapphire_stays_inside_safe_area_through_the_roll() -> None:
         cam, parts = optic_motion(f)
         edge = cam.project(parts[10].apply(rim)) * [1, 16 / 9]
         assert np.max(abs(edge)) < 0.431
+
+
+def test_all_five_filters_share_projection_during_final_light_transition() -> None:
+    for frame in [1440, 1443, 1452, 1457]:
+        cam, arcs = clear(frame, HULL)
+        previous, rigs = evaluate(9, (frame - 624) / 2, HULL)
+        hull = HULL[::30]
+        projection = previous.project(rigs[0].apply(hull))
+        for arc in arcs:
+            projected = cam.project(arc.scale * (hull @ arc.basis.T) + arc.origin)
+            assert np.allclose(projected, projection, atol=1e-8)
+
+
+def test_occlusion_switch_is_fully_inside_both_physical_marks() -> None:
+    vertices = np.memmap(ROOT / "build/verts.bin", "<f4", mode="r").reshape(-1, 8)
+    parts = json.loads((ROOT / "build/model.json").read_text())["parts"]
+    sensor = box(-0.5, -0.5, 0.5, 0.5)
+    for f, name in [(599, "R  Polished inlay"), (600, "R  Etched insignia")]:
+        _, _, _, start, count, *_ = max(
+            (row for row in parts if row[0] == name), key=lambda row: row[4]
+        )
+        camera = inlay(f, f == 599)
+        edge = Polygon(
+            camera.project(vertices[start : start + count, :3]) * [1, 16 / 9]
+        )
+        assert edge.contains(sensor)
+        assert overlap(f) == 0
+    assert all(overlap(f) == 0 and source_frame(f) is None for f in range(576, 720))
+    assert inlay(576, True).width == pytest.approx(opal(140.5).width)
+    assert inlay(632, False).width == pytest.approx(inscription(632).width)

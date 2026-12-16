@@ -20,9 +20,10 @@ from finishes import fleet
 from longform import (
     TAKES,
     Take,
+    clear,
     descent,
     fan_time,
-    inscription,
+    inlay,
     optic_motion,
     palette,
     release,
@@ -65,11 +66,16 @@ def frame_plan(take: Take, f: int, hull: np.ndarray) -> tuple:
     if take.lighting == 1:
         c, poses = optic_motion(f)
         return c, poses, (f - 295) * 0.5 if f >= 364 else 3.5 + (f - 252) * 31 / 112
+    if take.lighting == 3:
+        return inlay(f, True), face(Pose()), (f - 295) / 2 + 6.0 * soft(f, 592, 601)
     if take.lighting == 4:
-        return inscription(f), face(Pose()), 167 + 0.023 * (f - 674)
+        return inlay(f, False), face(Pose()), 167 + 0.023 * (f - 674)
     if take.lighting == 5:
         c, body, fold = release(f, hull)
         return c, face(body, fold), (f - 528) * 0.5
+    if take.name == "06_Clear":
+        c, poses = clear(f, hull)
+        return c, poses, min((f - 624) * 0.5, 408)
     c, poses = palette(f)
     return c, poses, fan_time(f)
 
@@ -83,12 +89,21 @@ def animate(take: Take) -> None:
         studio.PEARL = BACKDROP
     cam, bg, cards = studio.setup(take.lighting)
     studio.PEARL = original
-    hull = np.load(BASE / "build/stand.npy") if take.lighting in (5, 9) else None
+    hull = np.load(BASE / "build/stand.npy") if take.lighting in (5, 8, 9) else None
     for f in range(take.first - 1, take.stop + 1):
         key = f / 2
         c, poses, reference = frame_plan(take, f, hull)
         photograph(cam, c, key, bg, reference)
         sweep(cards, take.lighting, reference, key_time=key)
+        if take.lighting == 3:
+            metal = mats[1].node_tree.nodes["Principled BSDF"]
+            metal.inputs["Emission Color"].default_value = (0.932, 0.958, 1.0, 1.0)
+            keyed(
+                metal.inputs["Emission Strength"],
+                "default_value",
+                0.103 * soft(f, 590, 600),
+                key,
+            )
         if sets:
             five(sets, poses, key)
         else:
@@ -113,6 +128,8 @@ def prepare(args: argparse.Namespace, take: Take) -> object:
     gpu(scene, args.only_scene)
     quality(scene, args, take.lighting)
     photography(scene, args, take.lighting)
+    # Reusing the acceleration structure can drop a temple on overlapping rigs.
+    scene.render.use_persistent_data = take.lighting != 8
     scene.frame_start = take.first + 1
     scene.frame_end = take.stop
     scene.timeline_markers.new(take.name, frame=take.first + 1)
@@ -135,7 +152,7 @@ def prepare(args: argparse.Namespace, take: Take) -> object:
 
 def arguments() -> argparse.Namespace:
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--takes", default="1,2,3,4,5")
+    cli.add_argument("--takes", default="1,2,7,3,4,5,6")
     cli.add_argument("--frames", default="")
     cli.add_argument("--width", type=int, default=6144)
     cli.add_argument("--samples", type=int, default=384)

@@ -70,3 +70,14 @@ Append-only session log. This is the project's memory.
 - Checks: 27 passed with python -m pytest -q src in Apple-Glass. Ruff check and format check passed. The 11 scenes opened in Blender, and FFmpeg decoded all four masters.
 - Brief conflicts or change requests: The owner requested a longer edit within version 2.
 - Next step: T-005, then recheck the exports and publish the handoff.
+
+### Entry 005
+- Date: 2026-12-16
+- Agent: Codex
+- Goal: Keep the original product and repair the changes in viewpoint within the approved timeline.
+- What changed: The new edit lasts 34.56 seconds. Seven supplementary Cycles setups cover the floating entrance, isolated sapphire, reflective mark, die, speaker, longer lineup and the transmission at the end. The public score and tactile cues follow a 125 BPM clock.
+- Decisions (and why): D-005 and D-006. A cut inside the metal replaces the initial logo dissolve. The grip of the folded speaker stays in the same position while the camera moves around it.
+- Problems: A small color shift appeared when the transparent frames merged. Rebuilding the scene data for overlapping models and carrying the colored glass through the orbit fixed the transient in the proof.
+- Checks: 45 pytest checks, Ruff and formatting passed. The 1152 × 648 review decoded and had 1,728 consecutive timestamps exactly 20 ms apart. The revised logo clip was checked separately with sound. The master is still rendering.
+- Brief conflicts or change requests: The owner requested a change at the logo within the current brief. No brief edit.
+- Next step: Verify the master conform, read back the Blender camera files and inspect the exports on T-003.

@@ -110,12 +110,14 @@ Before you say "done", "finished", or "complete", all of these are true:
 ### T-005
 
 - [x] Inspect the 22.08-second cut without sound and locate visual discontinuities.
-- [ ] Create and review the extended edit and sound cues.
-- [ ] Record any remaining limits of the revision.
+- [x] Create and review the extended edit and sound cues.
+- [x] Record any remaining limits of the revision.
 
 ### T-003
 
-- [ ] Check 1,104 frames, 11 Cycles scenes and the picture edit.
+- [x] Check the 1,104-frame assembly and 11 original Cycles scenes.
+- [ ] Inspect the 1,728-frame edit, 757 new Cycles exposures, seven new scenes and all edit points.
+- [ ] Verify direct pass-through of the 835 untouched ProRes frames and both stem sums.
 - [ ] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
 
 ### T-004

@@ -9,7 +9,7 @@ import numpy as np
 import soundfile as sf
 from scipy import signal
 
-from delivery import TARGETS, Target, audit, execute, tag_video
+from delivery import FRAMES, TARGETS, Target, audit, execute, tag_video
 from insertion import CONTACT
 from mix import finish, load_stem
 from motion import FPS
@@ -116,9 +116,17 @@ def mix_track(path: Path) -> Path:
 
 def layback(t: Target, directory: Path, audio: Path) -> Path:
     source = ROOT / "masters" / f"Apple-Glass-{t.name}.{t.ext}"
-    audit(source, t)
-    directory.mkdir(exist_ok=True, parents=True)
     target = directory / f"Apple-Glass-Glue-{t.name}.{t.ext}"
+    return replace_audio(source, target, t, audio, FRAMES)
+
+
+def replace_audio(
+    source: Path, target: Path, t: Target, audio: Path, frames: int
+) -> Path:
+    if source.resolve() == target.resolve():
+        raise ValueError("Choose a separate output for the listening version")
+    audit(source, t, frames)
+    target.parent.mkdir(exist_ok=True, parents=True)
     tmp = target.with_stem(f"{target.stem}.partial")
     codec = ["-c:a", "pcm_s24le"] if t.ext == "mov" else ["-c:a", "aac", "-b:a", "320k"]
     execute(
@@ -146,7 +154,7 @@ def layback(t: Target, directory: Path, audio: Path) -> Path:
             str(tmp),
         ]
     )
-    audit(tmp, t)
+    audit(tmp, t, frames)
     tmp.replace(target)
     print(target.name, target.stat().st_size)
     return target
