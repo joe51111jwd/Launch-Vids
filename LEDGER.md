@@ -92,3 +92,14 @@ Append-only session log. This is the project's memory.
 - Checks: The local source passed 51 tests, Ruff and formatting. The motion proof decoded all 1,728 pictures. The 480-frame speaker inspection had no isolated jumps. The last wordmark begins at 32.64 seconds.
 - Brief conflicts or change requests: The turn into the front view now completes as the colors converge. The requested ending preserves the product name and locked format.
 - Next step: Complete the 6K master and verify all five new scenes, the timing assembly and the publication assets.
+
+### Entry 007
+- Date: 2026-12-16
+- Agent: Codex
+- Goal: Print the approved camera move and ending at native 6K, preserve the moving type, and verify the transfer on T-003.
+- What changed: The control now has continuous beveled ends. The first three scene files are ready. The split ProRes tool verifies both the parts and the resulting movie. The existing machine-independent model data remains intact.
+- Decisions (and why): D-010 protects the approved performance. D-011 preserves the entire editing master through transfer.
+- Problems: A narrow dark line appeared in the overhead button shot. The corrected render resolves the two-pixel seam. The independent 6K readback of the title masks found at least 259 pixels of clearance from the frame edge throughout the three moving titles.
+- Checks: `python -m pytest -q src` passed 65 tests locally and on the render host. `ruff check src`, `ruff format --check src` and Python compilation passed. Blender 4.5.17 read back the descent, optical elements and five finishes at full resolution. The short master matched all five individual SHA-256 values and its whole-file checksum. A test transfer of the 176-picture ProRes optics section matched byte for byte.
+- Brief conflicts or change requests: The owner approved the edit and asked for a clean, high-resolution render. No change to the locked brief.
+- Next step: Verify the remaining tracking and front-facing shots, all deliveries and both edit timelines. Public exports carry the original score.
