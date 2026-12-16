@@ -100,9 +100,9 @@ def convolve(x: np.ndarray, seconds: float, distance: float, seed: int) -> np.nd
 
 
 class Bus:
-    def __init__(self, seed: int) -> None:
+    def __init__(self, seed: int, samples: int = COUNT) -> None:
         self.rng = np.random.default_rng(seed)
-        self.dry, self.near, self.far = [np.zeros((COUNT, 2)) for _ in range(3)]
+        self.dry, self.near, self.far = [np.zeros((samples, 2)) for _ in range(3)]
 
     def put(
         self,

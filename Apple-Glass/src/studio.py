@@ -116,7 +116,13 @@ def camera(group: object) -> object:
     return cam
 
 
-def photograph(obj: object, cam: Camera, f: float, backdrop: object | None) -> None:
+def photograph(
+    obj: object,
+    cam: Camera,
+    f: float,
+    backdrop: object | None,
+    backdrop_time: float | None = None,
+) -> None:
     lens = cam.distance * 36 / cam.width
     rot = turn(np.array(cam.aim) - cam.position, cam.roll)
     transform(obj, cam.position, rot, f)
@@ -126,11 +132,12 @@ def photograph(obj: object, cam: Camera, f: float, backdrop: object | None) -> N
     keyed(dof, "focus_distance", (cam.distance + cam.focus) * SCALE, f)
     keyed(dof, "aperture_fstop", lens / (2000 * SCALE * max(0.01, cam.pupil)), f)
     if backdrop is not None:
-        offset = 1330.0 if 287 <= f <= 410 else 920.0
+        local = f if backdrop_time is None else backdrop_time
+        offset = 1330.0 if 287 <= local <= 410 else 920.0
         point = np.array(cam.aim) - orbit(cam.az, cam.el) * offset
         scale = cam.width * (cam.distance + offset) / cam.distance / 320.0
-        tilt = -0.11 + 0.085 * math.sin(f * 0.074)
-        tilt += (0.18 - tilt) * soft(f, 66, 102)
+        tilt = -0.11 + 0.085 * math.sin(local * 0.074)
+        tilt += (0.18 - tilt) * soft(local, 66, 102)
         transform(backdrop, point, rot @ Quaternion((0, 0, 1), tilt), f)
         keyed(backdrop, "scale", (scale, scale, scale), f)
 
@@ -348,7 +355,8 @@ def dim_prisms(mats: dict, f: float) -> None:
     keyed(lens["Specular IOR Level"], "default_value", 0.5 - factor * 0.262, f)
 
 
-def sweep(cards: tuple, shot: int, f: float) -> None:
+def sweep(cards: tuple, shot: int, f: float, *, key_time: float | None = None) -> None:
+    at = f if key_time is None else key_time
     a, b = CUTS[shot : shot + 2]
     shot = STAGE[shot]
     if shot == 1:
@@ -387,7 +395,7 @@ def sweep(cards: tuple, shot: int, f: float) -> None:
         ][shot]
     )
     offs = orbit(tween(start, finish), tween(el, el2)) * 224
-    transform(cards[0], center + offs, turn(-offs, tween(roll, roll2)), f)
+    transform(cards[0], center + offs, turn(-offs, tween(roll, roll2)), at)
     a, b = [
         (-129, 53),
         (40, 149),
@@ -404,7 +412,7 @@ def sweep(cards: tuple, shot: int, f: float) -> None:
         offset = orbit(tween(a, b), -9) * 245
     elif shot == 4:
         offset = orbit(-139.0 + 97.0 * t, -6.75) * 206
-    transform(cards[1], center + offset, turn(-offset, -34 + t * 49), f)
+    transform(cards[1], center + offset, turn(-offset, -34 + t * 49), at)
 
 
 def wall(tree: object, surface_node: object) -> None:

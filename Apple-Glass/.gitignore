@@ -26,3 +26,8 @@
 
 # Portable geometry tables let a new editor open the project on other platforms.
 !/build/
+
+/extended/masters/*
+!/extended/masters/Apple-Glass-Extended-1080p.mp4
+/extended/parts/
+/extended/mix/*float.wav

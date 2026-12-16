@@ -95,17 +95,19 @@ def premix(m: np.ndarray, f: np.ndarray) -> tuple:
     summed = m + f
     x = np.abs(summed) * 1.65
     warm = np.tanh(x) / np.maximum(x, 1e-12)
-    tail = gate(clock(COUNT / RATE), 0.019, 0.303)[:, None]
-    u = clock(COUNT / RATE)
+    tail = gate(clock(len(m) / RATE), 0.019, 0.303)[:, None]
+    u = clock(len(m) / RATE)
     space = (1.0 - 0.129 * s(u, 16.43, 16.96) * s(u, 17.71, 17.40)) * (
         1.0 - 0.39 * s(u, 0.58, 0.0)
     )
+    if len(m) != COUNT:
+        space = 1.0 - 0.14 * s(u, 0.32, 0.0)
     vca = warm * tail * linked_gain(summed) * space[:, None]
     return m * vca, f * vca
 
 
-def finish(music: np.ndarray, fx: np.ndarray) -> tuple:
-    if music.shape != (COUNT, 2) or fx.shape != music.shape:
+def finish(music: np.ndarray, fx: np.ndarray, *, samples: int = COUNT) -> tuple:
+    if music.shape != (samples, 2) or fx.shape != music.shape:
         raise ValueError("Stems must have two channels and cover the full timeline")
     m, f = premix(music, fx)
     bus = m + f

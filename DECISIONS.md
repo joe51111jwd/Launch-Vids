@@ -52,3 +52,10 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: The owner requested fewer apparent cuts after seeing the 22.08-second assembly.
 - Decision: Keep the original render and an independent edit timeline. Check source frame intervals separately from the apparent velocity at each transition.
 - Why: The short assembly has 1,104 consecutive frames. The discontinuity comes from changes in viewpoint and subject scale.
+
+### D-005 • Match the marks and follow the folded temple
+- Date: 2026-12-16
+- Status: Accepted
+- Context: The outside face and inside of the processor are physically different surfaces. The speaker sits on an arm that starts folded in the next view.
+- Decision: Align both marks in projection and dissolve the lighting for 24 frames. Track the speaker around its hinge before pulling back to see the rim. Start with the whole frame in flight and make space for the finishes.
+- Why: The viewer can follow one detail through the changes of scale. Five new camera moves add 26 beats at 125 BPM. The prior negative stays intact.
