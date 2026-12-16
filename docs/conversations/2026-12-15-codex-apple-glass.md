@@ -23,3 +23,11 @@ Working record for the film team. Only the public creative direction is included
 ## Revision after lock • CR-001
 
 The owner requested “the lens basically should compress onto a cavity on the actual glasses themselves” with a small recoil. Keep the existing fan-out, calm the approach and deepen the red. “For the movement don't have them sit on something. Just have the camera move around.” This supersedes the landing. The speaker angle was described as optional. The frosted electronics photo was preferred.
+
+## Update log • 2026-12-16
+
+- “idealy we shift the vid to be on beat” led to two audio versions. The owner supplied a local MP3 of Bicep’s *Glue* as an alternative to *Emerald Rush*. Keep that listening version with the editor. The public film carries an original composition, with separate music and mechanical effects.
+- “self critique like me and a professtional/client untill its 10/10” calls for a visual pass without music, then a viewing with the mix.
+- The owner watched the 22.08-second assembly and asked “why does it cut around so much.” The shoulder of the lens, the inside electronics and the speaker-to-hinge transition are the most conspicuous changes of framing. Preserve the actual camera insertion, opening, floating fan and head-on ending in a calmer revision.
+- “You can make the video longer.” Give the detail shots room. The owner may share more inspiration. This changes the pacing and leaves the locked deliverable specifications intact.
+- For the longer version the owner supplied [the iPhone Air launch spot](https://www.youtube.com/watch?v=sKJ0_NNcJzI) as inspiration. Use the quick read of the product, restrained type, movement in the lighting and the cadence of the color lineup. Use original artwork and avoid speculative performance claims.

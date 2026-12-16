@@ -38,3 +38,17 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Why: Each shot can be relit or retimed independently. Dropping both stems into an edit at zero recovers the mix.
 - Alternatives rejected: A single flattened video would make further lighting and music changes expensive.
 - Consequences: Check frame ranges, audio length, packed assets and hashes before handoff.
+
+### D-003 • Separate the screening music and the public master
+- Date: 2026-12-16
+- Status: Accepted
+- Context: The owner supplied a track for a private audition of the edit.
+- Decision: Keep a clean public score and mechanical stem. Provide a conform tool that accepts a locally supplied music file.
+- Why: Future editors can rebuild picture and sound using only project assets. The source recording and the listening copy stay private.
+
+### D-004 • Preserve the short assembly and repair the camera continuity
+- Date: 2026-12-16
+- Status: Accepted
+- Context: The owner requested fewer apparent cuts after seeing the 22.08-second assembly.
+- Decision: Keep the original render and an independent edit timeline. Check source frame intervals separately from the apparent velocity at each transition.
+- Why: The short assembly has 1,104 consecutive frames. The discontinuity comes from changes in viewpoint and subject scale.

@@ -25,6 +25,7 @@ Kanban board. The work queue for every agent.
 
 ## Next
 
+- T-005 | P1 | unassigned | CHECKLIST.md#t-005 | Give the camera a continuous path through the hardware and finish a longer music edit (M1)
 - T-003 | P1 | unassigned | CHECKLIST.md#t-003 | Verify 6K film, smaller copies and Blender scenes (M1)
 - T-004 | P1 | unassigned | CHECKLIST.md#t-004 | Publish, verify and hand off the project (M2)
 

@@ -9,7 +9,8 @@ The [locked brief](PROJECT_BRIEF.md) defines version 2 under CR-001. Each milest
 
 ## M1 • Deliver an editable film
 
-- [ ] T-002. Commit the model, continuous lens insertion and airborne shot animation, audio synthesis and build inputs. Verify tests and lint, review the inside arm and the five finishes.
+- [x] T-002. Commit the model, continuous lens insertion and airborne shot animation, audio synthesis and build inputs. Verify tests and lint, review the inside arm and the five finishes.
+- [ ] T-005. Preserve the short assembly. Extend the edit to establish the hardware and connect the camera movements. Verify the beat cues on the revised film.
 - [ ] T-003. Render and audit 1,104 frames, verify all eleven Blender files, sound and picture masters. Retain a lightweight playback copy.
 
 ## M2 • Publish and hand off

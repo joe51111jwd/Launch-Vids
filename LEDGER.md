@@ -59,3 +59,14 @@ Append-only session log. This is the project's memory.
 - Problems: The first preview cut from the optical stack to an already assembled front.
 - Brief conflicts or change requests: CR-001 from the owner replaces the landing direction.
 - Next step: Check the actual transition through contact, then the airborne orbit.
+
+### Entry 004
+- Date: 2026-12-16
+- Agent: Codex
+- Goal: Preserve the complete editable Cycles assembly and soundtrack with the transfer receipts.
+- What changed: Imported Apple-Glass geometry tables, 11 animated scenes, lights, procedural rigs, original audio stems, small film, rendering and validation scripts. Added the shot table, review statistics and stills.
+- Decisions (and why): D-003 and D-004 separate private listening media and preserve the short edit. The new timing will be reversible.
+- Problems: The speaker-to-hinge change was too abrupt. Frame timing was intact. Source and exports matched the transferred SHA-256 values.
+- Checks: 27 passed with python -m pytest -q src in Apple-Glass. Ruff check and format check passed. The 11 scenes opened in Blender, and FFmpeg decoded all four masters.
+- Brief conflicts or change requests: The owner requested a longer edit within version 2.
+- Next step: T-005, then recheck the exports and publish the handoff.

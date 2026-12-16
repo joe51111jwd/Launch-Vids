@@ -1,3 +1,15 @@
+# Launch Vids
+
+## Apple Glass
+
+[Open the film project](Apple-Glass/README.md) · [View the short assembly](Apple-Glass/masters/Apple-Glass-1080p.mp4) · [Download the masters](https://github.com/joe51111jwd/Launch-Vids/releases)
+
+![Five frosted finishes](Apple-Glass/stills/Glass-0743.jpg)
+
+The production includes the animated Blender scenes, original soundtrack, a shot guide and the tools to rebuild the film. This is an independent concept.
+
+---
+
 # Agent framework
 
 Keystone docs and rules for AI agents working in any repo. Use this as a GitHub template when you start a new project, or install it into an existing repo with the script below.

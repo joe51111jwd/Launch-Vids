@@ -1,0 +1,261 @@
+{
+  "build/mark.json": {
+    "sha256": "5023e79d7accbd254600a256eac9205d58d8347d3625a38688e9ff3ffc31663e",
+    "bytes": 15703
+  },
+  "assets/wordmark.png": {
+    "sha256": "2e744486b91589305b8fcb9c39ba795f5344b8372b84138d166cc07ab0bd598d",
+    "bytes": 42351
+  },
+  "mix/foley_float.wav": {
+    "sha256": "333bc85df003b73741c8330112b92a8ad8cd769a44bdd6e708ed6cf526ae5442",
+    "bytes": 16957528
+  },
+  "mix/music_float.wav": {
+    "sha256": "8f683366b0d43b000deee36e8724593ab1e627d8a9e0220c7646b949c8a87b25",
+    "bytes": 16957528
+  },
+  "stills/Glass-0108.jpg": {
+    "sha256": "f4604902dab447f00e7757ceb6221169fb0e76c52f5924de2b691b0b3fe054be",
+    "bytes": 967029
+  },
+  "stills/Glass-0165.jpg": {
+    "sha256": "8d2dc4e8122f04777727dcdfcb752447eaa7c5ada1e8ca62fb7ee2f3a62043bf",
+    "bytes": 719290
+  },
+  "stills/Glass-0194.jpg": {
+    "sha256": "cfe7c50ad23e6224dd43d6e92a4cd1c59e6ed63c77aaa6d59fb7b7d0ff19ecd5",
+    "bytes": 544355
+  },
+  "stills/Glass-0298.jpg": {
+    "sha256": "ff4e7a9eba8533d9ed79674b0672c674c39afaf2ad0ae40d15230b1683590aaa",
+    "bytes": 486135
+  },
+  "stills/Glass-0345.jpg": {
+    "sha256": "48cf2e7a64ec54b62c907df6eaa0ac287ea9554e552c8fd1bdb8ab534b3e4bd8",
+    "bytes": 501855
+  },
+  "stills/Glass-0397.jpg": {
+    "sha256": "0f0e9ac98113ff5f595e6860c230d1dad998058caf1d238e896cdd4446f841fc",
+    "bytes": 1331527
+  },
+  "stills/Glass-0488.jpg": {
+    "sha256": "667f0f6c464c8a5b93dcc2d74291a3b96403b83c02acc06cad02a6ceb11a8bea",
+    "bytes": 356769
+  },
+  "stills/Glass-0615.jpg": {
+    "sha256": "c4124c4fb87deb10aa2090f125fbab9f813636569d56252ef78459314df2398f",
+    "bytes": 860197
+  },
+  "stills/Glass-0743.jpg": {
+    "sha256": "67215ba079a3c17a8bb9872fa39c067ba3c88fb5f1eb555ca07ea3b08a008d82",
+    "bytes": 693289
+  },
+  "stills/Glass-0885.jpg": {
+    "sha256": "c5c8ff2c80bb0b9b9a44cab4e3876ce149f7ddb0934721bf3b4f55548d283aa5",
+    "bytes": 369650
+  },
+  "stills/Glass-0998.jpg": {
+    "sha256": "f7761244573baa8d4d578dfb7f989f9dc5a592bbf3152a4624dd71ac118c209b",
+    "bytes": 414599
+  },
+  "masters/Apple-Glass-1080p.mp4": {
+    "sha256": "d7122444b9998f6c61ce93b15fbee5e6fc293729553244d4280df2567fae90de",
+    "bytes": 33028247,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "codec_tag_string": "avc1",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "50/1",
+        "duration": "22.080000",
+        "nb_frames": "1104"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_tag_string": "mp4a",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "22.080000",
+        "nb_frames": "1036"
+      }
+    ]
+  },
+  "masters/Apple-Glass-4K.mp4": {
+    "sha256": "2941df69c8c2358b9190c37316258733bc5f3e7ba9983a4b4723c9fddbea7c49",
+    "bytes": 45852262,
+    "streams": [
+      {
+        "codec_name": "hevc",
+        "profile": "Main 10",
+        "codec_tag_string": "hvc1",
+        "width": 3840,
+        "height": 2160,
+        "pix_fmt": "yuv420p10le",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "50/1",
+        "duration": "22.080000",
+        "nb_frames": "1104"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_tag_string": "mp4a",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "22.080000",
+        "nb_frames": "1036"
+      }
+    ]
+  },
+  "masters/Apple-Glass-6K-ProRes-4444-XQ.mov": {
+    "sha256": "25f76d24c1ea7edb46a610e8466f888e0c157a5271ffb4c751bb2084697c5dc6",
+    "bytes": 5035115917,
+    "streams": [
+      {
+        "codec_name": "prores",
+        "profile": "XQ",
+        "codec_tag_string": "ap4x",
+        "width": 6144,
+        "height": 3456,
+        "pix_fmt": "yuv444p12le",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "50/1",
+        "duration": "22.080000",
+        "nb_frames": "1104"
+      },
+      {
+        "codec_name": "pcm_s24le",
+        "codec_tag_string": "in24",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "22.080000",
+        "nb_frames": "1059840"
+      }
+    ]
+  },
+  "masters/Apple-Glass-6K.mp4": {
+    "sha256": "f9a261f955e9005b7c05c81acdd4e0fdeadf5d067ddbbb13c9f649c23d5f1691",
+    "bytes": 102774629,
+    "streams": [
+      {
+        "codec_name": "hevc",
+        "profile": "Main 10",
+        "codec_tag_string": "hvc1",
+        "width": 6144,
+        "height": 3456,
+        "pix_fmt": "yuv420p10le",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "50/1",
+        "duration": "22.080000",
+        "nb_frames": "1104"
+      },
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "codec_tag_string": "mp4a",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "duration": "22.080000",
+        "nb_frames": "1036"
+      }
+    ]
+  },
+  "scenes/01_Edge.blend": {
+    "sha256": "42b7532889135e951416c9524c77b94d4cda2290e89c72e6622064542d7f356f",
+    "bytes": 11373568
+  },
+  "scenes/02_Air.blend": {
+    "sha256": "53d02a9c361ca3b26e01667c6493c9ca7b1076feb6df1f407e0810d1ca0de4da",
+    "bytes": 60319631
+  },
+  "scenes/03_Snap.blend": {
+    "sha256": "74e98a0be965dd317c950caeca0fa3c2dd45f8e15d9d8360904308b9d109c415",
+    "bytes": 60402916
+  },
+  "scenes/04_Opal.blend": {
+    "sha256": "f45c8d8699d5db3a4c2e7db1e69ad852ae8a912b1679cc0ba9e656ab472582f1",
+    "bytes": 55414889
+  },
+  "scenes/05_Sound.blend": {
+    "sha256": "266579963afa964b9767f1ddf56e323e7267c6136515100ce5dc1f610bc36c32",
+    "bytes": 55415844
+  },
+  "scenes/06_Pivot.blend": {
+    "sha256": "bb86093598755a10e5d7d99e9bc9fcca2de775bef7d29a36203b5a87b4672f65",
+    "bytes": 55395835
+  },
+  "scenes/07_Portrait.blend": {
+    "sha256": "9ebfde995c3c840258b1d888b02bda2dc14708410a124c6184e20effcc0a6b5d",
+    "bytes": 55415785
+  },
+  "scenes/08_Finishes.blend": {
+    "sha256": "42a879fa4299c16a198802247c55ca33b85e65a684f07a3e3bd124db27c810f7",
+    "bytes": 55522116
+  },
+  "scenes/09_Fan.blend": {
+    "sha256": "12c610076a30a82a43a5960979138273f9d3bd749f02bcce7b92b48f5459bb4e",
+    "bytes": 55579796
+  },
+  "scenes/10_Orbit.blend": {
+    "sha256": "172807600e0b383a151082d61b4969ca9b6d979eaf3275a4cc7075fd7fb5c2f7",
+    "bytes": 55458080
+  },
+  "scenes/11_Glass.blend": {
+    "sha256": "b5482c03c1a81b45320d07643c7bb1a7f6a5693592c50bd494c1028cb9b59c0a",
+    "bytes": 133437
+  },
+  "mix/Music.wav": {
+    "sha256": "66ca054ca3a037c3beb8ce4f62e24eee3cf17ba8461189ee3919103ab011f142",
+    "bytes": 6359084
+  },
+  "mix/Sound Design.wav": {
+    "sha256": "fe3deff66525a3b1da1108a1afae73342f385cfebe5412488bfd50b3b9fd0f59",
+    "bytes": 6359084
+  },
+  "mix/Full Mix.wav": {
+    "sha256": "5b7d8dc6c222e9db78ce62a386656d01cd5da4023ee05ee563306d2d3b3de292",
+    "bytes": 6359084
+  },
+  "mix/levels.json": {
+    "sha256": "dfbe9475033f0fd1eb17df022c58c681ac5567f1248de3f4db33d1074361e86d",
+    "bytes": 49
+  },
+  "build/indices.bin": {
+    "sha256": "cc0e859addb11e969b110cd6bc7397b3ff85da688f886031d4bea6d9d71e9423",
+    "bytes": 27700512
+  },
+  "build/verts.bin": {
+    "sha256": "8a58ef54ce88daf6a3283bb9f9964f752fd9d6814ccdabe4cdd1a9f38472df54",
+    "bytes": 40729792
+  },
+  "build/stand.npy": {
+    "sha256": "c16e6eb3b4aeaaaaf7153298db9b9ddab066201d379930688edb140da6da4e72",
+    "bytes": 372608
+  },
+  "build/optics/indices.bin": {
+    "sha256": "1056bd34e09341c59ad53aab88268e654e3c67b5b24ed4e38ba5f245f6e8bf26",
+    "bytes": 11025264
+  },
+  "build/optics/verts.bin": {
+    "sha256": "db050f4b6c17b59b99f2636418be0c557b8a8a86c11375cf976cfa12c9857111",
+    "bytes": 15718656
+  }
+}
