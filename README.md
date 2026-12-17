@@ -10,7 +10,7 @@ A single optical stack clicks into the frame. The camera follows the electronics
 
 **34.56 seconds · 6K · 50 fps**
 
-[Open the production](Apple-Glass/README.md) · [Shot guide](Apple-Glass/EXTENDED.md) · [Earlier assembly](Apple-Glass/TREATMENT.md)
+[Open the production](Apple-Glass/README.md) · [Shot guide](Apple-Glass/EXTENDED.md) · [Editor briefing](_briefing/00_INDEX.md) · [Earlier assembly](Apple-Glass/TREATMENT.md)
 
 This film is an independent concept. The design is speculative.
 

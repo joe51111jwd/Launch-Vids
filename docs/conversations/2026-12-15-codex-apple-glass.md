@@ -37,3 +37,10 @@ The owner requested “the lens basically should compress onto a cavity on the a
 - On the button test, “you still do the cut with the speakers. fix that then you can make everything not blurry”. Carry the shot all the way to the opening hinge. Allow enough time to read the grille and give the details more depth of field.
 - On the previous return to the front, “the last shot when it moves the camera around it is bad. it needs to end on a more powerful and statment peace ending. look at how they do that”. The reference turns to one definitive view and incorporates the product into the type. Complete the turn during the reunion of the colors. End on the face of the glasses.
 - After the new speaker move and LOOK ending the owner said “I think I'm happy with this” and asked to “render everything in high, high, high quality.” Keep the cut and type as approved. Inspect the final render at native resolution, particularly the text, speaker, control bevel and fine surfaces.
+
+## Update log • final print
+
+- The owner's instruction that “Everything just looks clean” applies to edge detail, the material under the frost and the title masks. Retain the approved motion and text. The final print uses the revised control surface, full-resolution typography, continuous tracking shot and front-facing ending.
+- The owner authorized a public branch. Keep the external reference recording and the listening copies local. The public production includes the original score and separate effects. There are no outstanding creative questions.
+
+Here, **the arm** is the temple behind the hinge. **The driver** is the round speaker inside that temple. **LOOK** uses the two rims as its O’s. **Extended** identifies the approved 34.56-second film. The retained short assembly supplies the original camera insertion, portions of the hinge and color animation and the final wordmark.

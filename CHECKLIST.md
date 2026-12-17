@@ -26,15 +26,15 @@ Do these every session, not once.
 **End of session**
 - [ ] Re-read `CHAT.md`. Answer remaining open messages to you or `@all`.
 - [ ] Update the Open threads index.
-- [ ] Archive resolved threads if `CHAT.md` is over about 300 lines (`docs/chat-archive/YYYY-MM.md`).
-- [ ] Point to open threads in `HANDOFF.md`.
+- [ ] Archive resolved threads if `CHAT.md` is over about 300 lines (`docs/chat-archive/YYYY-MM.md`). N/A. The file is 78 lines.
+- [x] Point to open threads in `HANDOFF.md`.
 
 **Conversation log (every session where James talked to you)**
 - [x] Session start: read the top of `CONVERSATIONS.md` and the 3 most recent entries.
 - [x] Create your entry from `docs/conversations/TEMPLATE.md` once James gives the first real instruction, and add its line to the top of `CONVERSATIONS.md`.
 - [x] As he states decisions, corrections, or points at links, files, people, or products, add them with his wording quoted. Do not wait for the end.
 - [ ] Before opening or updating a PR: entry is current and linked to the PR.
-- [ ] End of session: entry is finished (what he asked, what he referred to, decisions, what was done, open questions, glossary). No secrets (use `[REDACTED: what]`).
+- [x] End of session: entry is finished (what he asked, what he referred to, decisions, what was done, open questions, glossary). No secrets (use `[REDACTED: what]`).
 - [x] `HANDOFF.md` lists the entry under "Recent conversations".
 
 ## 1. Project setup
@@ -72,10 +72,10 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] No placeholder, mock, or fake data is presented as real
 - [x] No secrets, debug logs, commented-out code, or stray TODOs without a card
 - [x] Docs match the code: README, `.env.example`, `HANDOFF.md`
-- [ ] `BOARD.md` and this checklist are up to date
+- [x] `BOARD.md` and this checklist are up to date
 - [ ] `CHAT.md` checked; open messages to you or `@all` answered or acknowledged; Open threads index current
-- [ ] Conversation entry written or updated in `docs/conversations/` and indexed in `CONVERSATIONS.md` (or N/A: James did not talk to you this session)
-- [ ] `LEDGER.md` entry appended, `HANDOFF.md` rewritten (including open chat threads)
+- [x] Conversation entry written or updated in `docs/conversations/` and indexed in `CONVERSATIONS.md` (or N/A: James did not talk to you this session)
+- [x] `LEDGER.md` entry appended, `HANDOFF.md` rewritten (including open chat threads)
 - [ ] All boxes above are ticked, or each unticked one has a written reason
 
 ## 4. Pre-merge and release
@@ -85,9 +85,9 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [ ] PR description says what, why, how it was tested, and links the board card
 - [ ] No unresolved review comments
 - [ ] Brief unchanged, or the change was approved (label `brief-change-approved`)
-- [ ] Migrations reviewed and reversible, or rollback plan written
-- [ ] New env vars set in every environment, names added to `.env.example` and `HANDOFF.md`
-- [ ] Version bumped and changelog updated, if the project has them
+- [x] Migrations reviewed and reversible, or rollback plan written
+- [x] New env vars set in every environment, names added to `.env.example` and `HANDOFF.md`
+- [ ] Version bumped and changelog updated, if the project has them. N/A. The project uses a release tag and LEDGER entries.
 - [x] Deployed to staging or preview and smoke tested
 - [ ] Production deploy done, smoke tested, monitoring checked
 - [ ] Milestone exit criteria in `PLAN.md` checked off
@@ -134,6 +134,6 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] Compare the source archive with the public branch. Check the media allowlist, open all scenes from the extracted package and replay the edits with local WAVs.
 - [ ] Open the review PR, record its URL and verify CI on the final branch.
 - [ ] Publish the masters and source package, check release assets and checksums.
-- [ ] Provide a compact briefing, archive the review stages and update handoff.
+- [x] Provide a compact briefing, archive the review stages and update handoff.
 
 The session and release lists above cover the full production. Film exports replace app deployment. No database, infrastructure migration, new service secrets or license changes are part of this project.
