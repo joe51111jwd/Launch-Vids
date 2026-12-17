@@ -25,13 +25,14 @@ Kanban board. The work queue for every agent.
 
 ## Next
 
-- T-004 | P1 | unassigned | CHECKLIST.md#t-004 | Publish, verify and hand off the project (M2)
-
 ## In Progress
 
-- T-003 | P1 | Codex | CHECKLIST.md#t-003 | Verify 6K film, smaller copies and Blender scenes (M1)
+- T-004 | P1 | Codex | CHECKLIST.md#t-004 | Publish, verify and hand off the project (M2)
 
 ## Blocked
+
+- T-003 | P1 | Codex | CHECKLIST.md#t-003 | Verify 6K film, smaller copies and Blender scenes (M1)
+  - The local masters and the two editing timelines passed. The last check needs GitHub’s SHA-256 values for the remaining upload parts. The release stays in draft until all match.
 
 ## Done
 

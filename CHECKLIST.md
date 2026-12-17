@@ -16,9 +16,9 @@ Do these every session, not once.
 - [ ] If a question for James blocks work, put or update a card on `BOARD.md` in Blocked, with the message id. N/A for this session. All production questions have been resolved.
 
 **Between tasks (after finishing a BOARD card, before picking the next)**
-- [ ] Re-read `CHAT.md` for new messages.
-- [ ] Answer or acknowledge anything new to you or `@all`.
-- [ ] Update the Open threads index if status changed.
+- [x] Re-read `CHAT.md` for new messages.
+- [x] Answer or acknowledge anything new to you or `@all`.
+- [x] Update the Open threads index if status changed.
 
 **Before opening a PR**
 - [ ] Re-read `CHAT.md` and answer or acknowledge open messages to you or `@all`.
@@ -55,10 +55,10 @@ Copy this under "Task checklists" for each board card, or follow it in your head
 - [x] **Test:** add or update tests (bug fix means a test that failed first). Run tests, lint, type check. Keep the output.
 - [x] **Review your diff:** read `git diff` as a reviewer. Remove debug code, stray files, secrets.
 - [x] **Docs:** update README, `.env.example`, `HANDOFF.md`, `DECISIONS.md` where affected.
-- [ ] **Chat:** re-read `CHAT.md` before you pick the next card or open a PR. Answer messages to you or `@all`.
+- [x] **Chat:** re-read `CHAT.md` before you pick the next card or open a PR. Answer messages to you or `@all`.
 - [x] **Conversation log:** add anything new James said or referred to since the last update to your entry in `docs/conversations/`.
-- [ ] **Board:** move the card, add follow-up cards.
-- [ ] **Ledger:** append the entry.
+- [x] **Board:** move the card, add follow-up cards.
+- [x] **Ledger:** append the entry.
 - [ ] **Commit and PR** with a clear message and the PR template filled in.
 
 ## 3. Definition of done
@@ -88,10 +88,10 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [ ] Migrations reviewed and reversible, or rollback plan written
 - [ ] New env vars set in every environment, names added to `.env.example` and `HANDOFF.md`
 - [ ] Version bumped and changelog updated, if the project has them
-- [ ] Deployed to staging or preview and smoke tested
+- [x] Deployed to staging or preview and smoke tested
 - [ ] Production deploy done, smoke tested, monitoring checked
 - [ ] Milestone exit criteria in `PLAN.md` checked off
-- [ ] Rollback steps known and written in `HANDOFF.md`
+- [x] Rollback steps known and written in `HANDOFF.md`
 
 ## 5. Task checklists
 
@@ -131,7 +131,8 @@ Before you say "done", "finished", or "complete", all of these are true:
 
 ### T-004
 
-- [ ] Inspect the allowlist and public branch, PR and CI.
+- [x] Compare the source archive with the public branch. Check the media allowlist, open all scenes from the extracted package and replay the edits with local WAVs.
+- [ ] Open the review PR, record its URL and verify CI on the final branch.
 - [ ] Publish the masters and source package, check release assets and checksums.
 - [ ] Provide a compact briefing, archive the review stages and update handoff.
 
