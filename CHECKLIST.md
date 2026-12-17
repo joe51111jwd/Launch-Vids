@@ -21,7 +21,7 @@ Do these every session, not once.
 - [x] Update the Open threads index if status changed.
 
 **Before opening a PR**
-- [ ] Re-read `CHAT.md` and answer or acknowledge open messages to you or `@all`.
+- [x] Re-read `CHAT.md` and answer or acknowledge open messages to you or `@all`.
 
 **End of session**
 - [ ] Re-read `CHAT.md`. Answer remaining open messages to you or `@all`.
@@ -33,7 +33,7 @@ Do these every session, not once.
 - [x] Session start: read the top of `CONVERSATIONS.md` and the 3 most recent entries.
 - [x] Create your entry from `docs/conversations/TEMPLATE.md` once James gives the first real instruction, and add its line to the top of `CONVERSATIONS.md`.
 - [x] As he states decisions, corrections, or points at links, files, people, or products, add them with his wording quoted. Do not wait for the end.
-- [ ] Before opening or updating a PR: entry is current and linked to the PR.
+- [x] Before opening or updating a PR: entry is current and linked to the PR.
 - [x] End of session: entry is finished (what he asked, what he referred to, decisions, what was done, open questions, glossary). No secrets (use `[REDACTED: what]`).
 - [x] `HANDOFF.md` lists the entry under "Recent conversations".
 
@@ -43,7 +43,7 @@ Do these every session, not once.
 - [x] Work on a review branch. No local environment, access material, caches or logs enter the film folder.
 - [x] Record environment names and production commands in HANDOFF.
 - [x] Use Blender 4.5.17, Python 3.12, Ruff, pytest and FFmpeg. The render requires NVIDIA OptiX.
-- [ ] Confirm CI when the PR exists. Repository protection, labels and licensing changes are outside this film import.
+- [x] Confirm CI when the PR exists. Repository protection, labels and licensing changes are outside this film import.
 
 ## 2. Per-task loop
 Copy this under "Task checklists" for each board card, or follow it in your head and tick the card's items.
@@ -59,7 +59,7 @@ Copy this under "Task checklists" for each board card, or follow it in your head
 - [x] **Conversation log:** add anything new James said or referred to since the last update to your entry in `docs/conversations/`.
 - [x] **Board:** move the card, add follow-up cards.
 - [x] **Ledger:** append the entry.
-- [ ] **Commit and PR** with a clear message and the PR template filled in.
+- [x] **Commit and PR** with a clear message and the PR template filled in.
 
 ## 3. Definition of done
 Before you say "done", "finished", or "complete", all of these are true:
@@ -73,18 +73,18 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] No secrets, debug logs, commented-out code, or stray TODOs without a card
 - [x] Docs match the code: README, `.env.example`, `HANDOFF.md`
 - [x] `BOARD.md` and this checklist are up to date
-- [ ] `CHAT.md` checked; open messages to you or `@all` answered or acknowledged; Open threads index current
+- [x] `CHAT.md` checked; open messages to you or `@all` answered or acknowledged; Open threads index current
 - [x] Conversation entry written or updated in `docs/conversations/` and indexed in `CONVERSATIONS.md` (or N/A: James did not talk to you this session)
 - [x] `LEDGER.md` entry appended, `HANDOFF.md` rewritten (including open chat threads)
 - [ ] All boxes above are ticked, or each unticked one has a written reason
 
 ## 4. Pre-merge and release
-- [ ] CI is green, including `agent-docs-check`
-- [ ] `CHAT.md` checked and messages to you or `@all` answered or acknowledged
-- [ ] Conversation entry is current and linked from the PR
-- [ ] PR description says what, why, how it was tested, and links the board card
-- [ ] No unresolved review comments
-- [ ] Brief unchanged, or the change was approved (label `brief-change-approved`)
+- [x] CI is green, including `agent-docs-check`
+- [x] `CHAT.md` checked and messages to you or `@all` answered or acknowledged
+- [x] Conversation entry is current and linked from the PR
+- [x] PR description says what, why, how it was tested, and links the board card
+- [x] No unresolved review comments
+- [x] Brief unchanged, or the change was approved (label `brief-change-approved`)
 - [x] Migrations reviewed and reversible, or rollback plan written
 - [x] New env vars set in every environment, names added to `.env.example` and `HANDOFF.md`
 - [ ] Version bumped and changelog updated, if the project has them. N/A. The project uses a release tag and LEDGER entries.

@@ -40,6 +40,8 @@ The owner requested “the lens basically should compress onto a cavity on the a
 
 ## Update log • final print
 
+[Production review and handoff](https://github.com/joe51111jwd/Launch-Vids/pull/2)
+
 - The owner's instruction that “Everything just looks clean” applies to edge detail, the material under the frost and the title masks. Retain the approved motion and text. The final print uses the revised control surface, full-resolution typography, continuous tracking shot and front-facing ending.
 - The owner authorized a public branch. Keep the external reference recording and the listening copies local. The public production includes the original score and separate effects. There are no outstanding creative questions.
 
