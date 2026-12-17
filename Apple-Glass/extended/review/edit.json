@@ -1,0 +1,73 @@
+{
+ "file": "Apple-Glass-Extended-6K-ProRes-4444-XQ.mov",
+ "bytes": 7724732189,
+ "sha256": "f445d2945672817004dcd9522ba1c305920f35b60525a1b7f6e19de61f8f10e1",
+ "frames": 1728,
+ "interval_ms": 20.0,
+ "streams": [
+  {
+   "codec_name": "prores",
+   "profile": "XQ",
+   "codec_tag_string": "ap4x",
+   "width": 6144,
+   "height": 3456,
+   "pix_fmt": "yuv444p12le",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "color_primaries": "bt709",
+   "r_frame_rate": "50/1",
+   "duration": "34.560000",
+   "nb_frames": "1728"
+  },
+  {
+   "codec_name": "pcm_s24le",
+   "codec_tag_string": "in24",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "duration": "34.560000",
+   "nb_frames": "1658880"
+  }
+ ],
+ "audio": {
+  "zero_lag_correlation": 1.0,
+  "LUFS": -14.0,
+  "dBTP": -1.7,
+  "LRA": 2.0
+ },
+ "copied_prores_packets": 644,
+ "continuity": {
+  "peak_frame": 439,
+  "peak_change": 25.83538,
+  "transition_changes": {
+   "65": 0.0664,
+   "214": 0.3563,
+   "252": 0.04622,
+   "400": 1.31341,
+   "576": 9.01706,
+   "600": 10.24864,
+   "635": 1.54528,
+   "720": 3.30282,
+   "780": 8.06075,
+   "792": 6.47234,
+   "936": 1.0498,
+   "960": 5.54557,
+   "1104": 0.19968,
+   "1272": 0.2249,
+   "1404": 0.09271,
+   "1440": 0.58646,
+   "1488": 0.14166,
+   "1536": 0.05439,
+   "1585": 0.0,
+   "1632": 20.73652
+  },
+  "isolated_changes_for_review": [],
+  "repeated_picture_runs_for_review": [],
+  "planned_hero_hold": [
+   1584,
+   1632
+  ],
+  "flat_title_from": 1632,
+  "max_title_change": 9e-05
+ }
+}

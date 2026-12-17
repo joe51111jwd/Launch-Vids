@@ -35,7 +35,7 @@ Do these every session, not once.
 - [x] As he states decisions, corrections, or points at links, files, people, or products, add them with his wording quoted. Do not wait for the end.
 - [ ] Before opening or updating a PR: entry is current and linked to the PR.
 - [ ] End of session: entry is finished (what he asked, what he referred to, decisions, what was done, open questions, glossary). No secrets (use `[REDACTED: what]`).
-- [ ] `HANDOFF.md` lists the entry under "Recent conversations".
+- [x] `HANDOFF.md` lists the entry under "Recent conversations".
 
 ## 1. Project setup
 
@@ -54,7 +54,7 @@ Copy this under "Task checklists" for each board card, or follow it in your head
 - [x] **Implement:** smallest change that meets the criteria. Match existing style. No unrelated edits.
 - [x] **Test:** add or update tests (bug fix means a test that failed first). Run tests, lint, type check. Keep the output.
 - [x] **Review your diff:** read `git diff` as a reviewer. Remove debug code, stray files, secrets.
-- [ ] **Docs:** update README, `.env.example`, `HANDOFF.md`, `DECISIONS.md` where affected.
+- [x] **Docs:** update README, `.env.example`, `HANDOFF.md`, `DECISIONS.md` where affected.
 - [ ] **Chat:** re-read `CHAT.md` before you pick the next card or open a PR. Answer messages to you or `@all`.
 - [x] **Conversation log:** add anything new James said or referred to since the last update to your entry in `docs/conversations/`.
 - [ ] **Board:** move the card, add follow-up cards.
@@ -71,7 +71,7 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] You ran it for real (not only unit tests) where that is possible, and saw it work
 - [x] No placeholder, mock, or fake data is presented as real
 - [x] No secrets, debug logs, commented-out code, or stray TODOs without a card
-- [ ] Docs match the code: README, `.env.example`, `HANDOFF.md`
+- [x] Docs match the code: README, `.env.example`, `HANDOFF.md`
 - [ ] `BOARD.md` and this checklist are up to date
 - [ ] `CHAT.md` checked; open messages to you or `@all` answered or acknowledged; Open threads index current
 - [ ] Conversation entry written or updated in `docs/conversations/` and indexed in `CONVERSATIONS.md` (or N/A: James did not talk to you this session)

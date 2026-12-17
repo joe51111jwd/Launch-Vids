@@ -1,12 +1,18 @@
 # Launch Vids
 
-## Apple Glass
+## Apple Glass · Look closer
 
-[Open the film project](Apple-Glass/README.md) · [View the short assembly](Apple-Glass/masters/Apple-Glass-1080p.mp4) · [Download the masters](https://github.com/joe51111jwd/Launch-Vids/releases)
+[Watch the film in 1080p](https://github.com/joe51111jwd/Launch-Vids/releases/download/apple-glass-1/Apple-Glass-Extended-1080p.mp4) · [4K](https://github.com/joe51111jwd/Launch-Vids/releases/download/apple-glass-1/Apple-Glass-Extended-4K.mp4) · [6K](https://github.com/joe51111jwd/Launch-Vids/releases/download/apple-glass-1/Apple-Glass-Extended-6K.mp4) · [Source and ProRes](https://github.com/joe51111jwd/Launch-Vids/releases/tag/apple-glass-1)
 
-![Five frosted finishes](Apple-Glass/stills/Glass-0743.jpg)
+[![The frames of the glasses form the two O’s in LOOK](Apple-Glass/extended/stills/Glass-1575.jpg)](Apple-Glass/README.md)
 
-The production includes the animated Blender scenes, original soundtrack, a shot guide and the tools to rebuild the film. This is an independent concept.
+A single optical stack clicks into the frame. The camera follows the electronics through the frosted arm. Five finishes come together in a single front view.
+
+**34.56 seconds · 6K · 50 fps**
+
+[Open the production](Apple-Glass/README.md) · [Shot guide](Apple-Glass/EXTENDED.md) · [Earlier assembly](Apple-Glass/TREATMENT.md)
+
+This film is an independent concept. The design is speculative.
 
 ---
 

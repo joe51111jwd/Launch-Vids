@@ -1,0 +1,235 @@
+{
+  "fps": 50,
+  "frame_origin": 0,
+  "pixel_space": "Rec. 709, limited range",
+  "encode_comparison": {
+    "method": "FFmpeg PSNR average in dB. The reference for each target is the source frame at the same size, 10-bit precision and chroma sampling as the encoder input. The 4K and 6K streams use HEVC 4:2:0. XQ uses 6K 4:4:4.",
+    "measurements": [
+      {
+        "frame": 25,
+        "4K": 63.82,
+        "6K": 64.05,
+        "XQ": 64.13
+      },
+      {
+        "frame": 125,
+        "4K": 62.76,
+        "6K": 63.29,
+        "XQ": 65.6
+      },
+      {
+        "frame": 234,
+        "4K": 64.0,
+        "6K": 64.35,
+        "XQ": 64.87
+      },
+      {
+        "frame": 287,
+        "4K": 61.6,
+        "6K": 62.33,
+        "XQ": 64.74
+      },
+      {
+        "frame": 397,
+        "4K": 56.66,
+        "6K": 57.3,
+        "XQ": 64.62
+      },
+      {
+        "frame": 576,
+        "4K": 61.76,
+        "6K": 62.64,
+        "XQ": 64.78
+      },
+      {
+        "frame": 643,
+        "4K": 61.47,
+        "6K": 61.37,
+        "XQ": 66.08
+      },
+      {
+        "frame": 698,
+        "4K": 59.98,
+        "6K": 60.51,
+        "XQ": 65.24
+      },
+      {
+        "frame": 719,
+        "4K": 60.78,
+        "6K": 61.58,
+        "XQ": 65.02
+      },
+      {
+        "frame": 727,
+        "4K": 61.34,
+        "6K": 61.63,
+        "XQ": 65.2
+      },
+      {
+        "frame": 750,
+        "4K": 58.99,
+        "6K": 59.44,
+        "XQ": 65.19
+      },
+      {
+        "frame": 776,
+        "4K": 52.89,
+        "6K": 54.38,
+        "XQ": 64.5
+      },
+      {
+        "frame": 780,
+        "4K": 54.87,
+        "6K": 55.99,
+        "XQ": 64.41
+      },
+      {
+        "frame": 789,
+        "4K": 52.27,
+        "6K": 51.6,
+        "XQ": 64.49
+      },
+      {
+        "frame": 852,
+        "4K": 57.74,
+        "6K": 58.64,
+        "XQ": 64.93
+      },
+      {
+        "frame": 935,
+        "4K": 61.39,
+        "6K": 62.18,
+        "XQ": 64.72
+      },
+      {
+        "frame": 1272,
+        "4K": 61.94,
+        "6K": 62.53,
+        "XQ": 65.47
+      },
+      {
+        "frame": 1331,
+        "4K": 61.51,
+        "6K": 61.43,
+        "XQ": 64.87
+      },
+      {
+        "frame": 1403,
+        "4K": 58.67,
+        "6K": 59.82,
+        "XQ": 65.5
+      }
+    ]
+  },
+  "native_still_comparison": {
+    "method": "For each of the seven 6144 x 3456 RGB 16-bit stills, compare decoded luma against 64 + 876 * (0.2126 R + 0.7152 G + 0.0722 B) with channels normalized to [0,1]. Express luma on a 10-bit scale. Divide the ProRes decoder's 12-bit result by four. PSNR uses a peak of 1023. The percentage within four codes is rounded to three decimals.",
+    "review": "At frame 789 an isolated highlight on the speaker rim differs by more than 100 codes in one HEVC pixel out of 21,233,664. Nine exceed 64 codes. The corresponding ProRes frame has a maximum error below four codes. Use the XQ master for further editing.",
+    "measurements": [
+      {
+        "frame": 125,
+        "6K HEVC": {
+          "rms_10bit": 0.693,
+          "psnr_y_db": 63.38,
+          "pct_within_4_codes": 99.63,
+          "peak_10bit": 33.517
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.277,
+          "psnr_y_db": 71.34,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.578
+        }
+      },
+      {
+        "frame": 397,
+        "6K HEVC": {
+          "rms_10bit": 1.372,
+          "psnr_y_db": 57.45,
+          "pct_within_4_codes": 97.549,
+          "peak_10bit": 49.034
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.359,
+          "psnr_y_db": 69.09,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.88
+        }
+      },
+      {
+        "frame": 643,
+        "6K HEVC": {
+          "rms_10bit": 0.931,
+          "psnr_y_db": 60.82,
+          "pct_within_4_codes": 99.007,
+          "peak_10bit": 47.717
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.336,
+          "psnr_y_db": 69.67,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.673
+        }
+      },
+      {
+        "frame": 698,
+        "6K HEVC": {
+          "rms_10bit": 1.046,
+          "psnr_y_db": 59.8,
+          "pct_within_4_codes": 99.046,
+          "peak_10bit": 78.625
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.335,
+          "psnr_y_db": 69.7,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 4.151
+        }
+      },
+      {
+        "frame": 789,
+        "6K HEVC": {
+          "rms_10bit": 3.202,
+          "psnr_y_db": 50.09,
+          "pct_within_4_codes": 87.45,
+          "peak_10bit": 104.694
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.438,
+          "psnr_y_db": 67.36,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.992
+        }
+      },
+      {
+        "frame": 1331,
+        "6K HEVC": {
+          "rms_10bit": 0.877,
+          "psnr_y_db": 61.34,
+          "pct_within_4_codes": 99.37,
+          "peak_10bit": 88.777
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.342,
+          "psnr_y_db": 69.52,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.874
+        }
+      },
+      {
+        "frame": 1575,
+        "6K HEVC": {
+          "rms_10bit": 0.697,
+          "psnr_y_db": 63.33,
+          "pct_within_4_codes": 99.676,
+          "peak_10bit": 46.299
+        },
+        "6K ProRes": {
+          "rms_10bit": 0.329,
+          "psnr_y_db": 69.85,
+          "pct_within_4_codes": 100.0,
+          "peak_10bit": 3.896
+        }
+      }
+    ]
+  }
+}
