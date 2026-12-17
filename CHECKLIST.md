@@ -121,10 +121,11 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] Review the square-on finish and its two beats at 30.72 and 32.64 seconds.
 - [x] Check the control at 100% and repair the two-pixel cap seam in `src/button.py`. Verify the 6K type and apex geometry.
 - [ ] Test `src/reassemble.py` against SHA-256 records for both ProRes downloads. Check for missing and corrupt segments and preserve any existing master.
-- [ ] Inspect the 1,728-frame master, 934 new Cycles exposures, five new scenes and all edit points.
-- [ ] Open an editable timing assembly with the film on one track and original music and sound design on separate tracks. Verify its relative links and cue markers.
-- [ ] Verify direct pass-through of the 644 untouched ProRes frames and both stem sums.
-- [ ] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
+- [x] Inspect the 1,728-frame master, 934 new Cycles exposures, five new scenes and all edit points.
+- [x] Open an editable timing assembly with the film on one track and original music and sound design on separate tracks. Verify its relative links and cue markers.
+- [x] Verify direct pass-through of the 644 untouched ProRes frames and both stem sums.
+- [x] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
+- [x] Prevent FFmpeg from reading past an isolated section. Reproduce the missing-hold failure and verify the final code with a real ProRes encode.
 - [ ] Stage large masters privately on the draft release and compare part sizes and SHA-256 to local files before publishing.
 
 ### T-004

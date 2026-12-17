@@ -97,3 +97,9 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: Each ProRes master exceeds the size limit for a single release asset.
 - Decision: Store consecutive byte ranges and SHA-256 checksums for each range and the complete movie. Provide a standard-library Python tool that verifies each part before it publishes the movie to a new file.
 - Why: A second video encoding would change the image. The original file can be recovered exactly on any editing workstation with enough free space.
+
+### D-012 • Bound the image sequence to the shot
+- Status: Accepted
+- Context: At the end of the LOOK move, FFmpeg probed an unbuilt hold frame beyond the 85 requested pictures. An older file later in the directory made the directory look like a longer sequence.
+- Decision: Build the 47 hold frames before printing the last two sections. For future edits, give each encode a temporary directory containing hard links only to the requested PNGs. Remove the links on success or failure. Keep the original files untouched. Give timeline reports a unique name so a case-insensitive volume can also retain the ProRes report.
+- Why: The renderer can now finish a single section in isolation. Each output frame has a defined source and the closing beat remains on frame 1632.

@@ -207,7 +207,7 @@ def main() -> None:
     if not args.check:
         build(path, name, width)
     data = verify(path, width)
-    report = ROOT / "review" / f"{path.stem}.json"
+    report = ROOT / "review" / ("timeline_6K.json" if args.edit else "timeline.json")
     report.parent.mkdir(exist_ok=True, parents=True)
     report.write_text(json.dumps(data, indent=2) + "\n")
     print("Verified", path.name, width, len(data["cuts"]), len(data["cues"]))

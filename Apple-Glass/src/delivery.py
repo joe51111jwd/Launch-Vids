@@ -6,6 +6,7 @@ import subprocess
 import time
 from dataclasses import dataclass
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from motion import CUTS, FPS, SHOTS
 
@@ -195,10 +196,22 @@ def part_path(root: Path, t: Target, shot: int) -> Path:
 
 
 def encode_span(dest: Path, source: Path, t: Target, start: int, count: int) -> None:
-    for k in range(start, start + count):
-        path = source / f"AG_{k:04}.png"
-        if not path.is_file():
-            raise FileNotFoundError(path)
+    if count <= 0 or start < 0:
+        raise ValueError("Invalid image range")
+    # image2 probes past -frames:v when it sees later files across a gap.
+    with TemporaryDirectory(dir=source, prefix=".span-") as folder:
+        view = Path(folder)
+        for k in range(start, start + count):
+            path = source / f"AG_{k:04}.png"
+            if not path.is_file():
+                raise FileNotFoundError(path)
+            (view / path.name).hardlink_to(path)
+        encode_sequence(dest, view, t, start, count)
+
+
+def encode_sequence(
+    dest: Path, source: Path, t: Target, start: int, count: int
+) -> None:
     dest.parent.mkdir(parents=True, exist_ok=True)
     tmp = dest.with_stem(f"{dest.stem}.partial")
     execute(
