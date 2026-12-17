@@ -103,3 +103,9 @@ A decision may never contradict the locked `PROJECT_BRIEF.md`. If it needs to, r
 - Context: At the end of the LOOK move, FFmpeg probed an unbuilt hold frame beyond the 85 requested pictures. An older file later in the directory made the directory look like a longer sequence.
 - Decision: Build the 47 hold frames before printing the last two sections. For future edits, give each encode a temporary directory containing hard links only to the requested PNGs. Remove the links on success or failure. Keep the original files untouched. Give timeline reports a unique name so a case-insensitive volume can also retain the ProRes report.
 - Why: The renderer can now finish a single section in isolation. Each output frame has a defined source and the closing beat remains on frame 1632.
+
+### D-013 • Check the edit on a second machine
+- Status: Accepted
+- Context: Opening the edit on a Mac confirmed that the soundtrack resolved. Blender's missing-file check also found two extra absolute paths in the sound strips left by the Linux importer.
+- Decision: Resolve both audio data blocks and strip paths relative to the saved project. Check Blender's full list of external references and reopen the result after moving it.
+- Why: Editors should be able to move an entire folder and play the movie with both audio stems without relinking media.

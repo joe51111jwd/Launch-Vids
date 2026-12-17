@@ -7,6 +7,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 import bpy
 
@@ -83,7 +84,7 @@ def add_cut(editor: object, name: str, index: int) -> None:
     start, label, tag = REELS[index]
     stop = REELS[index + 1][0] if index + 1 < len(REELS) else END
     clip = editor.strips.new_movie(
-        f"{index + 1:02}  {label}", str(ROOT / "masters" / name), 3, 1
+        f"{index + 1:02}  {label}", f"//masters/{name}", 3, 1
     )
     if clip.frame_duration != END or clip.fps != FPS:
         raise ValueError(
@@ -92,18 +93,16 @@ def add_cut(editor: object, name: str, index: int) -> None:
     clip.frame_offset_start = start
     clip.frame_offset_end = END - stop
     clip.color_tag = f"COLOR_{tag:02}"
-    clip.filepath = f"//masters/{name}"
     clip.select = False
 
 
 def add_sounds(editor: object) -> None:
     for i, name in enumerate(SOUND, 1):
-        stem = editor.strips.new_sound(name, str(ROOT / "mix" / f"{name}.wav"), i, 1)
+        stem = editor.strips.new_sound(name, f"//mix/{name}.wav", i, 1)
         if stem.frame_duration != END:
             raise ValueError(f"Incorrect duration for {name}")
         stem.color_tag = f"COLOR_{7 if i == 1 else 4:02}"
         stem.show_waveform = True
-        stem.sound.filepath = f"//mix/{name}.wav"
         stem.volume = 1.0
         stem.select = False
         editor.channels[i].name = name
@@ -128,6 +127,11 @@ def layout(scene: object, name: str) -> None:
     scene.frame_set(153)
     for area in bpy.context.screen.areas:
         if area.type == "FILE_BROWSER":
+            browser = area.spaces.active
+            if browser.params:
+                # Blender stores the entire file browser buffer, even after its NUL.
+                browser.params.directory = b"/" * 1089
+                browser.params.directory = b"//masters/"
             area.type = "TEXT_EDITOR"
             view = area.spaces.active
             view.text = note
@@ -141,13 +145,19 @@ def build(path: Path, name: str, width: int) -> None:
     if not (ROOT / "masters" / name).is_file():
         raise FileNotFoundError(ROOT / "masters" / name)
     scene = setup(width)
-    editor = scene.sequence_editor_create()
-    add_sounds(editor)
-    for i in range(len(REELS)):
-        add_cut(editor, name, i)
-    layout(scene, name)
     bpy.context.preferences.filepaths.save_version = 0
-    bpy.ops.wm.save_as_mainfile(filepath=str(path), compress=True, relative_remap=False)
+    # Set the project directory before the importer caches the sound-strip paths.
+    with NamedTemporaryFile(dir=path.parent, suffix=".blend") as base:
+        bpy.ops.wm.save_as_mainfile(filepath=base.name, compress=True)
+        editor = scene.sequence_editor_create()
+        add_sounds(editor)
+        for i in range(len(REELS)):
+            add_cut(editor, name, i)
+        layout(scene, name)
+        bpy.ops.file.make_paths_relative()
+        bpy.ops.wm.save_as_mainfile(
+            filepath=str(path), compress=True, relative_remap=False
+        )
 
 
 def verify(path: Path, width: int) -> dict:
@@ -164,6 +174,12 @@ def verify(path: Path, width: int) -> dict:
     assert (scene.frame_start, scene.frame_end, scene.render.fps) == (1, END, FPS)
     assert scene.render.resolution_x == width
     assert len(movie) == len(REELS) and len(audio) == 2
+    sources = set(bpy.utils.blend_paths(absolute=False, packed=False))
+    expected = {f"//mix/{stem}.wav" for stem in SOUND}
+    expected.add(f"//masters/{MOVIE if width == 6144 else REVIEW}")
+    assert sources == expected, (
+        f"Unexpected media paths in {path.name}: {sources ^ expected}"
+    )
     assert sorted((m.frame - 1, m.name) for m in scene.timeline_markers) == list(CUES)
     edges = []
     for clip in movie:

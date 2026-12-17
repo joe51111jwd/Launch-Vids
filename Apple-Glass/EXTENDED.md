@@ -25,7 +25,7 @@ This version runs 34.56 seconds. Its 1,728 frames at 50 fps cover 72 beats at 12
 
 ## Download the editing master
 
-Open the [release files](https://github.com/joe51111jwd/Launch-Vids/releases/tag/apple-glass-1). The three MP4s play individually. For the large master, save all numbered parts of `Apple-Glass-Extended-6K-ProRes-4444-XQ.mov`, `SHA256SUMS.txt` and `reassemble.py` in one folder. Open a terminal in that folder. Allow space for both the parts and the assembled movie. Run Python 3.10 or later.
+Open the [release files](https://github.com/joe51111jwd/Launch-Vids/releases/tag/apple-glass-1). Use the files with `Extended` in their names for the 34.56-second cut. The three MP4s play individually. For the 7.72 GB editing master, save all eight numbered parts of `Apple-Glass-Extended-6K-ProRes-4444-XQ.mov`, `SHA256SUMS.txt` and `reassemble.py` in one folder. Open a terminal in that folder. Allow space for both the parts and the assembled movie. Run Python 3.10 or later.
 
 ```bash
 python3 reassemble.py
@@ -37,7 +37,13 @@ To rebuild the extended film from the original optics and hinge footage, also do
 
 ## Where to edit
 
-Open `extended/Edit.blend` in Blender 4.5.17 LTS. Use Home in the sequencer to fit the timeline. Picture is on track 3. Sound design and music are on tracks 2 and 1. Keep `extended/masters/` and `extended/mix/` alongside the file. The relative paths make the project portable. This timeline uses the 1080p print to keep edits light. Regenerate the 6K version after installing the XQ master in the same masters folder.
+Open `extended/Edit.blend` in Blender 4.5.17 LTS. Use Home in the sequencer to fit the timeline. Picture is on track 3. Sound design and music are on tracks 2 and 1. Keep `extended/masters/` and `extended/mix/` alongside the file. The relative paths make the project portable. This timeline uses the 1080p print to keep edits light. For a full-resolution edit, place the XQ master in `extended/masters/` and open `extended/Edit-6K.blend`.
+
+The supplied WAVs each contain 1,658,880 stereo sample frames. To keep a revised soundtrack aligned, use the stems directly. Blender 4.5.17 can append one audio buffer to a standalone WAV mixdown. For an edit that still runs 34.56 seconds at 48 kHz, trim that buffer with the following command.
+
+```bash
+ffmpeg -i Revision.wav -af atrim=end_sample=1658880 -c:a pcm_s24le Trimmed.wav
+```
 
 | Cycles scene | Blender frames | Where the motion lives |
 | --- | --- | --- |
@@ -57,7 +63,7 @@ The end of the fan supplies the final turn. The camera moves along its axis for 
 
 Start in `Apple-Glass/` using the environment in [README.md](README.md). Set `BLENDER` to the Blender 4.5.17 LTS executable. Install the earlier 6K ProRes master in `masters/`. A lower-resolution motion proof can use the included earlier 1080p movie alone.
 
-Use a separate working copy for changes. The builder can overwrite scene files. It resumes existing frames, so move any affected PNGs and encoded sections aside first.
+Use a separate working copy for changes. Keep the frame sequence on a writable file system that supports hard links. The encoder creates temporary links to just the frames in each section and removes the links at the end of that section. The builder can overwrite scene files. It resumes existing frames, so move any affected PNGs and encoded sections aside first.
 
 ```bash
 python src/long_sound.py

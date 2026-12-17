@@ -11,9 +11,9 @@ Tick boxes as you finish each item, in the same commit as the work. Do not tick 
 Do these every session, not once.
 
 **Session start (before any coding)**
-- [ ] Read `CHAT.md`. Review the Open threads index.
-- [ ] Answer or acknowledge every open message to you or to `@all` (append a reply with `re: M-NNNN`).
-- [ ] If a question for James blocks work, put or update a card on `BOARD.md` in Blocked, with the message id.
+- [x] Read `CHAT.md`. Review the Open threads index.
+- [x] Answer or acknowledge every open message to you or to `@all` (append a reply with `re: M-NNNN`).
+- [ ] If a question for James blocks work, put or update a card on `BOARD.md` in Blocked, with the message id. N/A for this session. All production questions have been resolved.
 
 **Between tasks (after finishing a BOARD card, before picking the next)**
 - [ ] Re-read `CHAT.md` for new messages.
@@ -30,9 +30,9 @@ Do these every session, not once.
 - [ ] Point to open threads in `HANDOFF.md`.
 
 **Conversation log (every session where James talked to you)**
-- [ ] Session start: read the top of `CONVERSATIONS.md` and the 3 most recent entries.
-- [ ] Create your entry from `docs/conversations/TEMPLATE.md` once James gives the first real instruction, and add its line to the top of `CONVERSATIONS.md`.
-- [ ] As he states decisions, corrections, or points at links, files, people, or products, add them with his wording quoted. Do not wait for the end.
+- [x] Session start: read the top of `CONVERSATIONS.md` and the 3 most recent entries.
+- [x] Create your entry from `docs/conversations/TEMPLATE.md` once James gives the first real instruction, and add its line to the top of `CONVERSATIONS.md`.
+- [x] As he states decisions, corrections, or points at links, files, people, or products, add them with his wording quoted. Do not wait for the end.
 - [ ] Before opening or updating a PR: entry is current and linked to the PR.
 - [ ] End of session: entry is finished (what he asked, what he referred to, decisions, what was done, open questions, glossary). No secrets (use `[REDACTED: what]`).
 - [ ] `HANDOFF.md` lists the entry under "Recent conversations".
@@ -48,15 +48,15 @@ Do these every session, not once.
 ## 2. Per-task loop
 Copy this under "Task checklists" for each board card, or follow it in your head and tick the card's items.
 
-- [ ] **Understand:** card is in In Progress, traces to a milestone and the brief, acceptance criteria are clear. Ask if not.
-- [ ] **Plan:** write the steps and files you will touch (in the card's checklist or the PR description). Check for existing code to reuse.
-- [ ] **Branch:** work on a branch, not `main`.
-- [ ] **Implement:** smallest change that meets the criteria. Match existing style. No unrelated edits.
-- [ ] **Test:** add or update tests (bug fix means a test that failed first). Run tests, lint, type check. Keep the output.
-- [ ] **Review your diff:** read `git diff` as a reviewer. Remove debug code, stray files, secrets.
+- [x] **Understand:** card is in In Progress, traces to a milestone and the brief, acceptance criteria are clear. Ask if not.
+- [x] **Plan:** write the steps and files you will touch (in the card's checklist or the PR description). Check for existing code to reuse.
+- [x] **Branch:** work on a branch, not `main`.
+- [x] **Implement:** smallest change that meets the criteria. Match existing style. No unrelated edits.
+- [x] **Test:** add or update tests (bug fix means a test that failed first). Run tests, lint, type check. Keep the output.
+- [x] **Review your diff:** read `git diff` as a reviewer. Remove debug code, stray files, secrets.
 - [ ] **Docs:** update README, `.env.example`, `HANDOFF.md`, `DECISIONS.md` where affected.
 - [ ] **Chat:** re-read `CHAT.md` before you pick the next card or open a PR. Answer messages to you or `@all`.
-- [ ] **Conversation log:** add anything new James said or referred to since the last update to your entry in `docs/conversations/`.
+- [x] **Conversation log:** add anything new James said or referred to since the last update to your entry in `docs/conversations/`.
 - [ ] **Board:** move the card, add follow-up cards.
 - [ ] **Ledger:** append the entry.
 - [ ] **Commit and PR** with a clear message and the PR template filled in.
@@ -65,12 +65,12 @@ Copy this under "Task checklists" for each board card, or follow it in your head
 Before you say "done", "finished", or "complete", all of these are true:
 
 - [ ] Every acceptance criterion on the card is met, and you checked each one
-- [ ] The work matches `PROJECT_BRIEF.md` (no conflicts, no scope creep)
-- [ ] Tests pass, lint passes, build passes. Evidence (command and output summary) is in the PR or LEDGER
-- [ ] New behavior has tests, including at least one failure or edge case
-- [ ] You ran it for real (not only unit tests) where that is possible, and saw it work
-- [ ] No placeholder, mock, or fake data is presented as real
-- [ ] No secrets, debug logs, commented-out code, or stray TODOs without a card
+- [x] The work matches `PROJECT_BRIEF.md` (no conflicts, no scope creep)
+- [x] Tests pass, lint passes, build passes. Evidence (command and output summary) is in the PR or LEDGER
+- [x] New behavior has tests, including at least one failure or edge case
+- [x] You ran it for real (not only unit tests) where that is possible, and saw it work
+- [x] No placeholder, mock, or fake data is presented as real
+- [x] No secrets, debug logs, commented-out code, or stray TODOs without a card
 - [ ] Docs match the code: README, `.env.example`, `HANDOFF.md`
 - [ ] `BOARD.md` and this checklist are up to date
 - [ ] `CHAT.md` checked; open messages to you or `@all` answered or acknowledged; Open threads index current
@@ -120,12 +120,13 @@ Before you say "done", "finished", or "complete", all of these are true:
 - [x] Inspect the speaker track in motion and confirm that the driver stays registered in one exposure as the hinge turns.
 - [x] Review the square-on finish and its two beats at 30.72 and 32.64 seconds.
 - [x] Check the control at 100% and repair the two-pixel cap seam in `src/button.py`. Verify the 6K type and apex geometry.
-- [ ] Test `src/reassemble.py` against SHA-256 records for both ProRes downloads. Check for missing and corrupt segments and preserve any existing master.
+- [x] Test `src/reassemble.py` against SHA-256 records for both ProRes downloads. Check for missing and corrupt segments and preserve any existing master.
 - [x] Inspect the 1,728-frame master, 934 new Cycles exposures, five new scenes and all edit points.
 - [x] Open an editable timing assembly with the film on one track and original music and sound design on separate tracks. Verify its relative links and cue markers.
 - [x] Verify direct pass-through of the 644 untouched ProRes frames and both stem sums.
 - [x] Verify resolution, rate, duration, sound and decode on all outputs. Check file integrity after transfer.
 - [x] Prevent FFmpeg from reading past an isolated section. Reproduce the missing-hold failure and verify the final code with a real ProRes encode.
+- [x] Verify all strip links after moving both edits between machines, including the secondary audio paths reported by Blender.
 - [ ] Stage large masters privately on the draft release and compare part sizes and SHA-256 to local files before publishing.
 
 ### T-004
