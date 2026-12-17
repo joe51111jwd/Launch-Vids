@@ -22,24 +22,21 @@ Kanban board. The work queue for every agent.
 7. Never delete cards. Done cards stay, so the history survives. Archive to `LEDGER.md` if the list gets long.
 
 ## Backlog
-<!-- Ideas and later work. Not yet committed. -->
-- T-005 | P3 | unassigned | CHECKLIST.md#t-005 | Example backlog card, delete when real cards exist (M2)
 
 ## Next
-<!-- Ready to start, ordered. Top card is picked first. -->
-- T-001 | P1 | unassigned | CHECKLIST.md#t-001 | Complete project setup checklist (M0)
-- T-002 | P1 | unassigned | CHECKLIST.md#t-002 | <!-- FILL: first feature card --> (M1)
 
 ## In Progress
-<!-- One card per agent. -->
+
+- T-004 | P1 | Codex | CHECKLIST.md#t-004 | Publish, verify and hand off the project (M2)
 
 ## Blocked
-<!-- Format:
-- T-0NN | P1 | owner | ref | title (M1)
-  - Blocked by: reason. Unblocks when: condition.
--->
+
+- T-003 | P1 | Codex | CHECKLIST.md#t-003 | Verify 6K film, smaller copies and Blender scenes (M1)
+  - The local masters and the two editing timelines passed. The last check needs GitHub’s SHA-256 values for the remaining upload parts. The release stays in draft until all match.
 
 ## Done
-<!-- Format:
-- T-0NN | P1 | owner | ref | title (M1) | PR #12 or commit abc1234, YYYY-MM-DD
--->
+
+- T-005 | P1 | Codex | CHECKLIST.md#t-005 | Give the camera a continuous path through the hardware and finish a longer music edit (M1) | b1f8105, 2026-12-16
+
+- T-002 | P1 | Codex | CHECKLIST.md#t-002 | Build the continuous snap and floating orbit, package editable film and sound under CR-001 (M1) | cdee857, 2026-12-16
+- T-001 | P1 | Codex | CHECKLIST.md#t-001 | Document the approved concept and the production folder (M0) | 3c971a6, 2026-12-15

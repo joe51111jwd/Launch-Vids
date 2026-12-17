@@ -1,0 +1,107 @@
+[
+  {
+    "scene": "01_Descent.blend",
+    "frames": [
+      66,
+      214
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 229,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES",
+    "noise_threshold": 0.007,
+    "motion_blur": true,
+    "shutter": 0.5018,
+    "profile": "Khronos PBR Neutral",
+    "persistent_data": true
+  },
+  {
+    "scene": "02_Elements.blend",
+    "frames": [
+      253,
+      400
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 114,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES",
+    "noise_threshold": 0.007,
+    "motion_blur": true,
+    "shutter": 0.4301,
+    "profile": "Khronos PBR Neutral",
+    "persistent_data": true
+  },
+  {
+    "scene": "03_Tracking.blend",
+    "frames": [
+      577,
+      936
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 248,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES",
+    "noise_threshold": 0.007,
+    "motion_blur": true,
+    "shutter": 0.1894,
+    "profile": "Khronos PBR Neutral",
+    "persistent_data": true
+  },
+  {
+    "scene": "04_Palette.blend",
+    "frames": [
+      1273,
+      1404
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 1093,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES",
+    "noise_threshold": 0.007,
+    "motion_blur": true,
+    "shutter": 0.4337,
+    "profile": "Khronos PBR Neutral",
+    "persistent_data": false
+  },
+  {
+    "scene": "05_Look.blend",
+    "frames": [
+      1441,
+      1585
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 234,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES",
+    "noise_threshold": 0.007,
+    "motion_blur": true,
+    "shutter": 0.5018,
+    "profile": "Khronos PBR Neutral",
+    "persistent_data": true
+  }
+]

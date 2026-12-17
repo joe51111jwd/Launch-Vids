@@ -1,0 +1,178 @@
+[
+  {
+    "scene": "01_Edge.blend",
+    "frames": [
+      1,
+      72
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 98,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "02_Air.blend",
+    "frames": [
+      73,
+      120
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 317,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "03_Snap.blend",
+    "frames": [
+      121,
+      264
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 317,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "04_Opal.blend",
+    "frames": [
+      265,
+      336
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 232,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "05_Sound.blend",
+    "frames": [
+      337,
+      408
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 234,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "06_Pivot.blend",
+    "frames": [
+      409,
+      480
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 229,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "07_Portrait.blend",
+    "frames": [
+      481,
+      576
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 229,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "08_Finishes.blend",
+    "frames": [
+      577,
+      672
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 1093,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "09_Fan.blend",
+    "frames": [
+      673,
+      816
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 1093,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "10_Orbit.blend",
+    "frames": [
+      817,
+      1008
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 229,
+    "camera": "Camera",
+    "samples_max": 384,
+    "engine": "CYCLES"
+  },
+  {
+    "scene": "11_Glass.blend",
+    "frames": [
+      1009,
+      1104
+    ],
+    "resolution": [
+      6144,
+      3456
+    ],
+    "fps": 50,
+    "objects": 2,
+    "camera": "Camera",
+    "samples_max": 24,
+    "engine": "CYCLES"
+  }
+]

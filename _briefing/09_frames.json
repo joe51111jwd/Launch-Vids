@@ -1,0 +1,8408 @@
+[
+ {
+  "frame": 65,
+  "rate": 50,
+  "seconds": 8.261,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7757178
+ },
+ {
+  "frame": 66,
+  "rate": 50,
+  "seconds": 4.067,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7761030
+ },
+ {
+  "frame": 67,
+  "rate": 50,
+  "seconds": 3.687,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7754370
+ },
+ {
+  "frame": 68,
+  "rate": 50,
+  "seconds": 3.632,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7767295
+ },
+ {
+  "frame": 69,
+  "rate": 50,
+  "seconds": 3.319,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7748413
+ },
+ {
+  "frame": 70,
+  "rate": 50,
+  "seconds": 3.141,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7759689
+ },
+ {
+  "frame": 71,
+  "rate": 50,
+  "seconds": 3.461,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 8532613
+ },
+ {
+  "frame": 72,
+  "rate": 50,
+  "seconds": 3.752,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 8820997
+ },
+ {
+  "frame": 73,
+  "rate": 50,
+  "seconds": 4.293,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 8794009
+ },
+ {
+  "frame": 74,
+  "rate": 50,
+  "seconds": 4.792,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 9468648
+ },
+ {
+  "frame": 75,
+  "rate": 50,
+  "seconds": 5.37,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 10667905
+ },
+ {
+  "frame": 76,
+  "rate": 50,
+  "seconds": 6.197,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 11427313
+ },
+ {
+  "frame": 77,
+  "rate": 50,
+  "seconds": 11.309,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 12210421
+ },
+ {
+  "frame": 78,
+  "rate": 50,
+  "seconds": 12.392,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 12919867
+ },
+ {
+  "frame": 79,
+  "rate": 50,
+  "seconds": 14.164,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 14126390
+ },
+ {
+  "frame": 80,
+  "rate": 50,
+  "seconds": 14.95,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 15680223
+ },
+ {
+  "frame": 81,
+  "rate": 50,
+  "seconds": 15.101,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 16230347
+ },
+ {
+  "frame": 82,
+  "rate": 50,
+  "seconds": 15.391,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 16892087
+ },
+ {
+  "frame": 83,
+  "rate": 50,
+  "seconds": 15.279,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 16782773
+ },
+ {
+  "frame": 84,
+  "rate": 50,
+  "seconds": 15.275,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 17716133
+ },
+ {
+  "frame": 85,
+  "rate": 50,
+  "seconds": 14.972,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 18439528
+ },
+ {
+  "frame": 86,
+  "rate": 50,
+  "seconds": 14.803,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 18199713
+ },
+ {
+  "frame": 87,
+  "rate": 50,
+  "seconds": 14.925,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 18504579
+ },
+ {
+  "frame": 88,
+  "rate": 50,
+  "seconds": 15.673,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 19509615
+ },
+ {
+  "frame": 89,
+  "rate": 50,
+  "seconds": 15.725,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 19651017
+ },
+ {
+  "frame": 90,
+  "rate": 50,
+  "seconds": 15.298,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 19970895
+ },
+ {
+  "frame": 91,
+  "rate": 50,
+  "seconds": 15.347,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20014741
+ },
+ {
+  "frame": 92,
+  "rate": 50,
+  "seconds": 14.93,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20247466
+ },
+ {
+  "frame": 93,
+  "rate": 50,
+  "seconds": 15.29,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20404882
+ },
+ {
+  "frame": 94,
+  "rate": 50,
+  "seconds": 15.141,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21258241
+ },
+ {
+  "frame": 95,
+  "rate": 50,
+  "seconds": 15.129,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21274992
+ },
+ {
+  "frame": 96,
+  "rate": 50,
+  "seconds": 15.17,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20294244
+ },
+ {
+  "frame": 97,
+  "rate": 50,
+  "seconds": 15.298,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20108711
+ },
+ {
+  "frame": 98,
+  "rate": 50,
+  "seconds": 13.909,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21307390
+ },
+ {
+  "frame": 99,
+  "rate": 50,
+  "seconds": 14.907,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21269975
+ },
+ {
+  "frame": 100,
+  "rate": 50,
+  "seconds": 14.85,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21229909
+ },
+ {
+  "frame": 101,
+  "rate": 50,
+  "seconds": 14.928,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20176825
+ },
+ {
+  "frame": 102,
+  "rate": 50,
+  "seconds": 15.056,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20287130
+ },
+ {
+  "frame": 103,
+  "rate": 50,
+  "seconds": 15.19,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21811321
+ },
+ {
+  "frame": 104,
+  "rate": 50,
+  "seconds": 15.481,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21775483
+ },
+ {
+  "frame": 105,
+  "rate": 50,
+  "seconds": 13.971,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20988072
+ },
+ {
+  "frame": 106,
+  "rate": 50,
+  "seconds": 15.505,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20980939
+ },
+ {
+  "frame": 107,
+  "rate": 50,
+  "seconds": 15.558,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21991956
+ },
+ {
+  "frame": 108,
+  "rate": 50,
+  "seconds": 15.844,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22108882
+ },
+ {
+  "frame": 109,
+  "rate": 50,
+  "seconds": 15.707,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21379808
+ },
+ {
+  "frame": 110,
+  "rate": 50,
+  "seconds": 15.911,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21373356
+ },
+ {
+  "frame": 111,
+  "rate": 50,
+  "seconds": 16.175,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21213961
+ },
+ {
+  "frame": 112,
+  "rate": 50,
+  "seconds": 16.105,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22184431
+ },
+ {
+  "frame": 113,
+  "rate": 50,
+  "seconds": 15.027,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22191232
+ },
+ {
+  "frame": 114,
+  "rate": 50,
+  "seconds": 16.554,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21802405
+ },
+ {
+  "frame": 115,
+  "rate": 50,
+  "seconds": 16.81,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21860325
+ },
+ {
+  "frame": 116,
+  "rate": 50,
+  "seconds": 17.133,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22537206
+ },
+ {
+  "frame": 117,
+  "rate": 50,
+  "seconds": 17.902,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22451197
+ },
+ {
+  "frame": 118,
+  "rate": 50,
+  "seconds": 14.577,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22066563
+ },
+ {
+  "frame": 119,
+  "rate": 50,
+  "seconds": 11.558,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22092932
+ },
+ {
+  "frame": 120,
+  "rate": 50,
+  "seconds": 11.609,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21993590
+ },
+ {
+  "frame": 121,
+  "rate": 50,
+  "seconds": 11.676,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22281961
+ },
+ {
+  "frame": 122,
+  "rate": 50,
+  "seconds": 11.765,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22372326
+ },
+ {
+  "frame": 123,
+  "rate": 50,
+  "seconds": 11.866,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21701754
+ },
+ {
+  "frame": 124,
+  "rate": 50,
+  "seconds": 11.999,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21838227
+ },
+ {
+  "frame": 125,
+  "rate": 50,
+  "seconds": 12.125,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22521429
+ },
+ {
+  "frame": 126,
+  "rate": 50,
+  "seconds": 12.163,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22563256
+ },
+ {
+  "frame": 127,
+  "rate": 50,
+  "seconds": 12.193,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22518327
+ },
+ {
+  "frame": 128,
+  "rate": 50,
+  "seconds": 12.28,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22307384
+ },
+ {
+  "frame": 129,
+  "rate": 50,
+  "seconds": 12.326,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22439124
+ },
+ {
+  "frame": 130,
+  "rate": 50,
+  "seconds": 12.502,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22975906
+ },
+ {
+  "frame": 131,
+  "rate": 50,
+  "seconds": 12.569,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23138466
+ },
+ {
+  "frame": 132,
+  "rate": 50,
+  "seconds": 12.701,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23100286
+ },
+ {
+  "frame": 133,
+  "rate": 50,
+  "seconds": 12.719,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22639253
+ },
+ {
+  "frame": 134,
+  "rate": 50,
+  "seconds": 12.811,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22601257
+ },
+ {
+  "frame": 135,
+  "rate": 50,
+  "seconds": 12.973,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23542133
+ },
+ {
+  "frame": 136,
+  "rate": 50,
+  "seconds": 13.09,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23634718
+ },
+ {
+  "frame": 137,
+  "rate": 50,
+  "seconds": 19.981,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23661961
+ },
+ {
+  "frame": 138,
+  "rate": 50,
+  "seconds": 14.446,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22482854
+ },
+ {
+  "frame": 139,
+  "rate": 50,
+  "seconds": 13.245,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22561797
+ },
+ {
+  "frame": 140,
+  "rate": 50,
+  "seconds": 13.269,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23316858
+ },
+ {
+  "frame": 141,
+  "rate": 50,
+  "seconds": 13.356,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23211764
+ },
+ {
+  "frame": 142,
+  "rate": 50,
+  "seconds": 13.408,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23223227
+ },
+ {
+  "frame": 143,
+  "rate": 50,
+  "seconds": 19.372,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23160044
+ },
+ {
+  "frame": 144,
+  "rate": 50,
+  "seconds": 13.601,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22896205
+ },
+ {
+  "frame": 145,
+  "rate": 50,
+  "seconds": 16.142,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22836813
+ },
+ {
+  "frame": 146,
+  "rate": 50,
+  "seconds": 16.556,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22810987
+ },
+ {
+  "frame": 147,
+  "rate": 50,
+  "seconds": 16.73,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22736097
+ },
+ {
+  "frame": 148,
+  "rate": 50,
+  "seconds": 18.793,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23944804
+ },
+ {
+  "frame": 149,
+  "rate": 50,
+  "seconds": 16.585,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23914666
+ },
+ {
+  "frame": 150,
+  "rate": 50,
+  "seconds": 13.779,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23942941
+ },
+ {
+  "frame": 151,
+  "rate": 50,
+  "seconds": 14.797,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23973863
+ },
+ {
+  "frame": 152,
+  "rate": 50,
+  "seconds": 14.197,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23950689
+ },
+ {
+  "frame": 153,
+  "rate": 50,
+  "seconds": 17.566,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22820986
+ },
+ {
+  "frame": 154,
+  "rate": 50,
+  "seconds": 15.218,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22807527
+ },
+ {
+  "frame": 155,
+  "rate": 50,
+  "seconds": 14.256,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22782536
+ },
+ {
+  "frame": 156,
+  "rate": 50,
+  "seconds": 14.479,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22783430
+ },
+ {
+  "frame": 157,
+  "rate": 50,
+  "seconds": 14.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22773049
+ },
+ {
+  "frame": 158,
+  "rate": 50,
+  "seconds": 14.049,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23600480
+ },
+ {
+  "frame": 159,
+  "rate": 50,
+  "seconds": 14.095,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23520717
+ },
+ {
+  "frame": 160,
+  "rate": 50,
+  "seconds": 14.208,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23556921
+ },
+ {
+  "frame": 161,
+  "rate": 50,
+  "seconds": 18.521,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23712737
+ },
+ {
+  "frame": 162,
+  "rate": 50,
+  "seconds": 14.766,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23629292
+ },
+ {
+  "frame": 163,
+  "rate": 50,
+  "seconds": 21.331,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23653480
+ },
+ {
+  "frame": 164,
+  "rate": 50,
+  "seconds": 22.542,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23682333
+ },
+ {
+  "frame": 165,
+  "rate": 50,
+  "seconds": 21.843,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23745256
+ },
+ {
+  "frame": 166,
+  "rate": 50,
+  "seconds": 21.65,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23789194
+ },
+ {
+  "frame": 167,
+  "rate": 50,
+  "seconds": 19.94,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23745369
+ },
+ {
+  "frame": 168,
+  "rate": 50,
+  "seconds": 17.878,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23771765
+ },
+ {
+  "frame": 169,
+  "rate": 50,
+  "seconds": 17.654,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22876568
+ },
+ {
+  "frame": 170,
+  "rate": 50,
+  "seconds": 15.701,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22867889
+ },
+ {
+  "frame": 171,
+  "rate": 50,
+  "seconds": 17.09,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22925341
+ },
+ {
+  "frame": 172,
+  "rate": 50,
+  "seconds": 17.249,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22963373
+ },
+ {
+  "frame": 173,
+  "rate": 50,
+  "seconds": 15.912,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22986622
+ },
+ {
+  "frame": 174,
+  "rate": 50,
+  "seconds": 15.815,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23014462
+ },
+ {
+  "frame": 175,
+  "rate": 50,
+  "seconds": 14.886,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23080630
+ },
+ {
+  "frame": 176,
+  "rate": 50,
+  "seconds": 15.853,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23170938
+ },
+ {
+  "frame": 177,
+  "rate": 50,
+  "seconds": 14.929,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23142745
+ },
+ {
+  "frame": 178,
+  "rate": 50,
+  "seconds": 15.677,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23111721
+ },
+ {
+  "frame": 179,
+  "rate": 50,
+  "seconds": 16.055,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23178266
+ },
+ {
+  "frame": 180,
+  "rate": 50,
+  "seconds": 16.213,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24112618
+ },
+ {
+  "frame": 181,
+  "rate": 50,
+  "seconds": 15.963,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24243453
+ },
+ {
+  "frame": 182,
+  "rate": 50,
+  "seconds": 15.886,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24306092
+ },
+ {
+  "frame": 183,
+  "rate": 50,
+  "seconds": 15.653,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24386364
+ },
+ {
+  "frame": 184,
+  "rate": 50,
+  "seconds": 21.16,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24579236
+ },
+ {
+  "frame": 185,
+  "rate": 50,
+  "seconds": 23.996,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24646367
+ },
+ {
+  "frame": 186,
+  "rate": 50,
+  "seconds": 14.954,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24804892
+ },
+ {
+  "frame": 187,
+  "rate": 50,
+  "seconds": 15.947,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 23948417
+ },
+ {
+  "frame": 188,
+  "rate": 50,
+  "seconds": 16.178,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24088095
+ },
+ {
+  "frame": 189,
+  "rate": 50,
+  "seconds": 15.962,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24178627
+ },
+ {
+  "frame": 190,
+  "rate": 50,
+  "seconds": 16.026,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25412374
+ },
+ {
+  "frame": 191,
+  "rate": 50,
+  "seconds": 18.013,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25620693
+ },
+ {
+  "frame": 192,
+  "rate": 50,
+  "seconds": 20.478,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25733158
+ },
+ {
+  "frame": 193,
+  "rate": 50,
+  "seconds": 17.024,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24415753
+ },
+ {
+  "frame": 194,
+  "rate": 50,
+  "seconds": 16.974,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24595312
+ },
+ {
+  "frame": 195,
+  "rate": 50,
+  "seconds": 17.353,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24595320
+ },
+ {
+  "frame": 196,
+  "rate": 50,
+  "seconds": 17.385,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25234982
+ },
+ {
+  "frame": 197,
+  "rate": 50,
+  "seconds": 17.835,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25192210
+ },
+ {
+  "frame": 198,
+  "rate": 50,
+  "seconds": 15.294,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24430806
+ },
+ {
+  "frame": 199,
+  "rate": 50,
+  "seconds": 16.045,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 24093191
+ },
+ {
+  "frame": 200,
+  "rate": 50,
+  "seconds": 20.103,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 25129367
+ },
+ {
+  "frame": 201,
+  "rate": 50,
+  "seconds": 18.426,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 22956683
+ },
+ {
+  "frame": 202,
+  "rate": 50,
+  "seconds": 14.374,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 21763247
+ },
+ {
+  "frame": 203,
+  "rate": 50,
+  "seconds": 14.131,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 20046753
+ },
+ {
+  "frame": 204,
+  "rate": 50,
+  "seconds": 20.4,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 19055864
+ },
+ {
+  "frame": 205,
+  "rate": 50,
+  "seconds": 18.225,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 17329062
+ },
+ {
+  "frame": 206,
+  "rate": 50,
+  "seconds": 14.988,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 15711846
+ },
+ {
+  "frame": 207,
+  "rate": 50,
+  "seconds": 12.071,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 12317236
+ },
+ {
+  "frame": 208,
+  "rate": 50,
+  "seconds": 7.258,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 9721907
+ },
+ {
+  "frame": 209,
+  "rate": 50,
+  "seconds": 4.577,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 8281790
+ },
+ {
+  "frame": 210,
+  "rate": 50,
+  "seconds": 4.195,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7731010
+ },
+ {
+  "frame": 211,
+  "rate": 50,
+  "seconds": 3.997,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7710656
+ },
+ {
+  "frame": 212,
+  "rate": 50,
+  "seconds": 4.021,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7714128
+ },
+ {
+  "frame": 213,
+  "rate": 50,
+  "seconds": 3.432,
+  "width": 6144,
+  "samples": 384,
+  "stage": "01_Descent",
+  "bytes": 7710900
+ },
+ {
+  "frame": 252,
+  "rate": 50,
+  "seconds": 4.951,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19702407
+ },
+ {
+  "frame": 253,
+  "rate": 50,
+  "seconds": 4.231,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19548635
+ },
+ {
+  "frame": 254,
+  "rate": 50,
+  "seconds": 4.47,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19596539
+ },
+ {
+  "frame": 255,
+  "rate": 50,
+  "seconds": 4.409,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19632868
+ },
+ {
+  "frame": 256,
+  "rate": 50,
+  "seconds": 3.46,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19604254
+ },
+ {
+  "frame": 257,
+  "rate": 50,
+  "seconds": 3.999,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19413551
+ },
+ {
+  "frame": 258,
+  "rate": 50,
+  "seconds": 4.422,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19332009
+ },
+ {
+  "frame": 259,
+  "rate": 50,
+  "seconds": 4.212,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19341565
+ },
+ {
+  "frame": 260,
+  "rate": 50,
+  "seconds": 4.045,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19352948
+ },
+ {
+  "frame": 261,
+  "rate": 50,
+  "seconds": 4.207,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 19737855
+ },
+ {
+  "frame": 262,
+  "rate": 50,
+  "seconds": 4.602,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 20125435
+ },
+ {
+  "frame": 263,
+  "rate": 50,
+  "seconds": 8.009,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22369176
+ },
+ {
+  "frame": 264,
+  "rate": 50,
+  "seconds": 11.361,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 23030471
+ },
+ {
+  "frame": 265,
+  "rate": 50,
+  "seconds": 11.19,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 23084647
+ },
+ {
+  "frame": 266,
+  "rate": 50,
+  "seconds": 10.994,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22703640
+ },
+ {
+  "frame": 267,
+  "rate": 50,
+  "seconds": 10.799,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22212021
+ },
+ {
+  "frame": 268,
+  "rate": 50,
+  "seconds": 11.792,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22607662
+ },
+ {
+  "frame": 269,
+  "rate": 50,
+  "seconds": 13.023,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22359349
+ },
+ {
+  "frame": 270,
+  "rate": 50,
+  "seconds": 11.5,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22514450
+ },
+ {
+  "frame": 271,
+  "rate": 50,
+  "seconds": 10.586,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22557951
+ },
+ {
+  "frame": 272,
+  "rate": 50,
+  "seconds": 10.576,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22148972
+ },
+ {
+  "frame": 273,
+  "rate": 50,
+  "seconds": 10.417,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22329536
+ },
+ {
+  "frame": 274,
+  "rate": 50,
+  "seconds": 10.365,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21861232
+ },
+ {
+  "frame": 275,
+  "rate": 50,
+  "seconds": 10.365,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21871369
+ },
+ {
+  "frame": 276,
+  "rate": 50,
+  "seconds": 10.091,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22107093
+ },
+ {
+  "frame": 277,
+  "rate": 50,
+  "seconds": 10.316,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21867658
+ },
+ {
+  "frame": 278,
+  "rate": 50,
+  "seconds": 10.254,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21809577
+ },
+ {
+  "frame": 279,
+  "rate": 50,
+  "seconds": 10.27,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21867871
+ },
+ {
+  "frame": 280,
+  "rate": 50,
+  "seconds": 10.313,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21387697
+ },
+ {
+  "frame": 281,
+  "rate": 50,
+  "seconds": 10.069,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21461256
+ },
+ {
+  "frame": 282,
+  "rate": 50,
+  "seconds": 10.254,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21404345
+ },
+ {
+  "frame": 283,
+  "rate": 50,
+  "seconds": 10.383,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21385345
+ },
+ {
+  "frame": 284,
+  "rate": 50,
+  "seconds": 10.423,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21597091
+ },
+ {
+  "frame": 285,
+  "rate": 50,
+  "seconds": 10.639,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21731973
+ },
+ {
+  "frame": 286,
+  "rate": 50,
+  "seconds": 12.733,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21816966
+ },
+ {
+  "frame": 287,
+  "rate": 50,
+  "seconds": 11.442,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21883239
+ },
+ {
+  "frame": 288,
+  "rate": 50,
+  "seconds": 11.858,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21825759
+ },
+ {
+  "frame": 289,
+  "rate": 50,
+  "seconds": 12.115,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21795074
+ },
+ {
+  "frame": 290,
+  "rate": 50,
+  "seconds": 13.265,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 21895501
+ },
+ {
+  "frame": 291,
+  "rate": 50,
+  "seconds": 16.376,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22104092
+ },
+ {
+  "frame": 292,
+  "rate": 50,
+  "seconds": 17.532,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22347071
+ },
+ {
+  "frame": 293,
+  "rate": 50,
+  "seconds": 15.955,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22667386
+ },
+ {
+  "frame": 294,
+  "rate": 50,
+  "seconds": 14.594,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22725271
+ },
+ {
+  "frame": 295,
+  "rate": 50,
+  "seconds": 16.086,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22943252
+ },
+ {
+  "frame": 296,
+  "rate": 50,
+  "seconds": 14.799,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 22884257
+ },
+ {
+  "frame": 297,
+  "rate": 50,
+  "seconds": 15.956,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 23194217
+ },
+ {
+  "frame": 298,
+  "rate": 50,
+  "seconds": 15.65,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 23555522
+ },
+ {
+  "frame": 299,
+  "rate": 50,
+  "seconds": 14.004,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 23948860
+ },
+ {
+  "frame": 300,
+  "rate": 50,
+  "seconds": 14.133,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24220308
+ },
+ {
+  "frame": 301,
+  "rate": 50,
+  "seconds": 17.554,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24663064
+ },
+ {
+  "frame": 302,
+  "rate": 50,
+  "seconds": 19.769,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24841301
+ },
+ {
+  "frame": 303,
+  "rate": 50,
+  "seconds": 19.761,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25103967
+ },
+ {
+  "frame": 304,
+  "rate": 50,
+  "seconds": 19.01,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25386857
+ },
+ {
+  "frame": 305,
+  "rate": 50,
+  "seconds": 16.986,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25702453
+ },
+ {
+  "frame": 306,
+  "rate": 50,
+  "seconds": 15.961,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25909608
+ },
+ {
+  "frame": 307,
+  "rate": 50,
+  "seconds": 15.344,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26203912
+ },
+ {
+  "frame": 308,
+  "rate": 50,
+  "seconds": 16.599,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26451123
+ },
+ {
+  "frame": 309,
+  "rate": 50,
+  "seconds": 17.449,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27142707
+ },
+ {
+  "frame": 310,
+  "rate": 50,
+  "seconds": 16.838,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27214685
+ },
+ {
+  "frame": 311,
+  "rate": 50,
+  "seconds": 17.87,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27083196
+ },
+ {
+  "frame": 312,
+  "rate": 50,
+  "seconds": 17.5,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27510722
+ },
+ {
+  "frame": 313,
+  "rate": 50,
+  "seconds": 17.749,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27574024
+ },
+ {
+  "frame": 314,
+  "rate": 50,
+  "seconds": 17.717,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27299572
+ },
+ {
+  "frame": 315,
+  "rate": 50,
+  "seconds": 17.895,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27608092
+ },
+ {
+  "frame": 316,
+  "rate": 50,
+  "seconds": 16.028,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 27282152
+ },
+ {
+  "frame": 317,
+  "rate": 50,
+  "seconds": 15.606,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26868839
+ },
+ {
+  "frame": 318,
+  "rate": 50,
+  "seconds": 15.361,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26645184
+ },
+ {
+  "frame": 319,
+  "rate": 50,
+  "seconds": 15.158,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26344171
+ },
+ {
+  "frame": 320,
+  "rate": 50,
+  "seconds": 14.89,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26268565
+ },
+ {
+  "frame": 321,
+  "rate": 50,
+  "seconds": 14.656,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 26332330
+ },
+ {
+  "frame": 322,
+  "rate": 50,
+  "seconds": 14.495,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25756395
+ },
+ {
+  "frame": 323,
+  "rate": 50,
+  "seconds": 14.312,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25457192
+ },
+ {
+  "frame": 324,
+  "rate": 50,
+  "seconds": 14.12,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25144597
+ },
+ {
+  "frame": 325,
+  "rate": 50,
+  "seconds": 13.965,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25196313
+ },
+ {
+  "frame": 326,
+  "rate": 50,
+  "seconds": 13.736,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24684654
+ },
+ {
+  "frame": 327,
+  "rate": 50,
+  "seconds": 13.458,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24210403
+ },
+ {
+  "frame": 328,
+  "rate": 50,
+  "seconds": 13.307,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24659440
+ },
+ {
+  "frame": 329,
+  "rate": 50,
+  "seconds": 13.392,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24376150
+ },
+ {
+  "frame": 330,
+  "rate": 50,
+  "seconds": 19.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24078330
+ },
+ {
+  "frame": 331,
+  "rate": 50,
+  "seconds": 14.955,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24453309
+ },
+ {
+  "frame": 332,
+  "rate": 50,
+  "seconds": 12.417,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24482855
+ },
+ {
+  "frame": 333,
+  "rate": 50,
+  "seconds": 12.267,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24463068
+ },
+ {
+  "frame": 334,
+  "rate": 50,
+  "seconds": 15.604,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24314786
+ },
+ {
+  "frame": 335,
+  "rate": 50,
+  "seconds": 19.036,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 24049688
+ },
+ {
+  "frame": 336,
+  "rate": 50,
+  "seconds": 19.302,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 25286200
+ },
+ {
+  "frame": 337,
+  "rate": 50,
+  "seconds": 19.885,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 29394550
+ },
+ {
+  "frame": 338,
+  "rate": 50,
+  "seconds": 20.766,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 32569251
+ },
+ {
+  "frame": 339,
+  "rate": 50,
+  "seconds": 22.489,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 34889840
+ },
+ {
+  "frame": 340,
+  "rate": 50,
+  "seconds": 21.92,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 34717996
+ },
+ {
+  "frame": 341,
+  "rate": 50,
+  "seconds": 19.663,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 35847376
+ },
+ {
+  "frame": 342,
+  "rate": 50,
+  "seconds": 18.103,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 36816901
+ },
+ {
+  "frame": 343,
+  "rate": 50,
+  "seconds": 21.178,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 37840697
+ },
+ {
+  "frame": 344,
+  "rate": 50,
+  "seconds": 20.747,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 37777648
+ },
+ {
+  "frame": 345,
+  "rate": 50,
+  "seconds": 21.381,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38270026
+ },
+ {
+  "frame": 346,
+  "rate": 50,
+  "seconds": 23.414,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38556184
+ },
+ {
+  "frame": 347,
+  "rate": 50,
+  "seconds": 25.345,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39190640
+ },
+ {
+  "frame": 348,
+  "rate": 50,
+  "seconds": 24.671,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38605936
+ },
+ {
+  "frame": 349,
+  "rate": 50,
+  "seconds": 24.279,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38355499
+ },
+ {
+  "frame": 350,
+  "rate": 50,
+  "seconds": 24.002,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38826571
+ },
+ {
+  "frame": 351,
+  "rate": 50,
+  "seconds": 23.511,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39095581
+ },
+ {
+  "frame": 352,
+  "rate": 50,
+  "seconds": 23.196,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 38958342
+ },
+ {
+  "frame": 353,
+  "rate": 50,
+  "seconds": 23.084,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39000442
+ },
+ {
+  "frame": 354,
+  "rate": 50,
+  "seconds": 22.985,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39314583
+ },
+ {
+  "frame": 355,
+  "rate": 50,
+  "seconds": 23.02,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40195298
+ },
+ {
+  "frame": 356,
+  "rate": 50,
+  "seconds": 22.639,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40204496
+ },
+ {
+  "frame": 357,
+  "rate": 50,
+  "seconds": 22.568,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39780288
+ },
+ {
+  "frame": 358,
+  "rate": 50,
+  "seconds": 23.537,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40517654
+ },
+ {
+  "frame": 359,
+  "rate": 50,
+  "seconds": 25.438,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40290753
+ },
+ {
+  "frame": 360,
+  "rate": 50,
+  "seconds": 25.312,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39934940
+ },
+ {
+  "frame": 361,
+  "rate": 50,
+  "seconds": 24.975,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39652157
+ },
+ {
+  "frame": 362,
+  "rate": 50,
+  "seconds": 24.763,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40530626
+ },
+ {
+  "frame": 363,
+  "rate": 50,
+  "seconds": 26.109,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40679011
+ },
+ {
+  "frame": 364,
+  "rate": 50,
+  "seconds": 35.353,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40576008
+ },
+ {
+  "frame": 365,
+  "rate": 50,
+  "seconds": 24.296,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40654694
+ },
+ {
+  "frame": 366,
+  "rate": 50,
+  "seconds": 23.943,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39736292
+ },
+ {
+  "frame": 367,
+  "rate": 50,
+  "seconds": 29.965,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40413889
+ },
+ {
+  "frame": 368,
+  "rate": 50,
+  "seconds": 30.953,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41125440
+ },
+ {
+  "frame": 369,
+  "rate": 50,
+  "seconds": 36.919,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41797626
+ },
+ {
+  "frame": 370,
+  "rate": 50,
+  "seconds": 40.128,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41446016
+ },
+ {
+  "frame": 371,
+  "rate": 50,
+  "seconds": 38.137,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41411695
+ },
+ {
+  "frame": 372,
+  "rate": 50,
+  "seconds": 43.524,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41690194
+ },
+ {
+  "frame": 373,
+  "rate": 50,
+  "seconds": 42.598,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41506841
+ },
+ {
+  "frame": 374,
+  "rate": 50,
+  "seconds": 39.612,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41677102
+ },
+ {
+  "frame": 375,
+  "rate": 50,
+  "seconds": 47.95,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41703508
+ },
+ {
+  "frame": 376,
+  "rate": 50,
+  "seconds": 48.696,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41459656
+ },
+ {
+  "frame": 377,
+  "rate": 50,
+  "seconds": 44.416,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41517722
+ },
+ {
+  "frame": 378,
+  "rate": 50,
+  "seconds": 42.831,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 42329234
+ },
+ {
+  "frame": 379,
+  "rate": 50,
+  "seconds": 42.691,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 42408063
+ },
+ {
+  "frame": 380,
+  "rate": 50,
+  "seconds": 42.961,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 42366031
+ },
+ {
+  "frame": 381,
+  "rate": 50,
+  "seconds": 40.465,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 42394872
+ },
+ {
+  "frame": 382,
+  "rate": 50,
+  "seconds": 39.736,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 42061767
+ },
+ {
+  "frame": 383,
+  "rate": 50,
+  "seconds": 30.571,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41896946
+ },
+ {
+  "frame": 384,
+  "rate": 50,
+  "seconds": 28.515,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41586060
+ },
+ {
+  "frame": 385,
+  "rate": 50,
+  "seconds": 34.76,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 41091282
+ },
+ {
+  "frame": 386,
+  "rate": 50,
+  "seconds": 33.203,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40795850
+ },
+ {
+  "frame": 387,
+  "rate": 50,
+  "seconds": 34.631,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40797890
+ },
+ {
+  "frame": 388,
+  "rate": 50,
+  "seconds": 28.875,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40748207
+ },
+ {
+  "frame": 389,
+  "rate": 50,
+  "seconds": 27.507,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40129527
+ },
+ {
+  "frame": 390,
+  "rate": 50,
+  "seconds": 28.483,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39694606
+ },
+ {
+  "frame": 391,
+  "rate": 50,
+  "seconds": 26.57,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40115526
+ },
+ {
+  "frame": 392,
+  "rate": 50,
+  "seconds": 26.005,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40154397
+ },
+ {
+  "frame": 393,
+  "rate": 50,
+  "seconds": 25.933,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40119881
+ },
+ {
+  "frame": 394,
+  "rate": 50,
+  "seconds": 25.761,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 40101148
+ },
+ {
+  "frame": 395,
+  "rate": 50,
+  "seconds": 25.778,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39576227
+ },
+ {
+  "frame": 396,
+  "rate": 50,
+  "seconds": 25.613,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39461807
+ },
+ {
+  "frame": 397,
+  "rate": 50,
+  "seconds": 25.597,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39365970
+ },
+ {
+  "frame": 398,
+  "rate": 50,
+  "seconds": 25.695,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39561677
+ },
+ {
+  "frame": 399,
+  "rate": 50,
+  "seconds": 25.71,
+  "width": 6144,
+  "samples": 384,
+  "stage": "02_Elements",
+  "bytes": 39783626
+ },
+ {
+  "frame": 576,
+  "rate": 50,
+  "seconds": 46.725,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41254636
+ },
+ {
+  "frame": 577,
+  "rate": 50,
+  "seconds": 46.463,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41199118
+ },
+ {
+  "frame": 578,
+  "rate": 50,
+  "seconds": 46.957,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41817196
+ },
+ {
+  "frame": 579,
+  "rate": 50,
+  "seconds": 55.004,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41610152
+ },
+ {
+  "frame": 580,
+  "rate": 50,
+  "seconds": 51.578,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42315122
+ },
+ {
+  "frame": 581,
+  "rate": 50,
+  "seconds": 48.379,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42423313
+ },
+ {
+  "frame": 582,
+  "rate": 50,
+  "seconds": 48.392,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42840635
+ },
+ {
+  "frame": 583,
+  "rate": 50,
+  "seconds": 48.419,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 43643233
+ },
+ {
+  "frame": 584,
+  "rate": 50,
+  "seconds": 48.897,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44748384
+ },
+ {
+  "frame": 585,
+  "rate": 50,
+  "seconds": 49.059,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44890706
+ },
+ {
+  "frame": 586,
+  "rate": 50,
+  "seconds": 49.224,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44599494
+ },
+ {
+  "frame": 587,
+  "rate": 50,
+  "seconds": 49.22,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44319102
+ },
+ {
+  "frame": 588,
+  "rate": 50,
+  "seconds": 49.042,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 43622821
+ },
+ {
+  "frame": 589,
+  "rate": 50,
+  "seconds": 48.67,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 43487682
+ },
+ {
+  "frame": 590,
+  "rate": 50,
+  "seconds": 48.231,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42096505
+ },
+ {
+  "frame": 591,
+  "rate": 50,
+  "seconds": 48.06,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 40832560
+ },
+ {
+  "frame": 592,
+  "rate": 50,
+  "seconds": 48.084,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 40938453
+ },
+ {
+  "frame": 593,
+  "rate": 50,
+  "seconds": 48.17,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39531189
+ },
+ {
+  "frame": 594,
+  "rate": 50,
+  "seconds": 48.157,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 38134031
+ },
+ {
+  "frame": 595,
+  "rate": 50,
+  "seconds": 48.067,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35902104
+ },
+ {
+  "frame": 596,
+  "rate": 50,
+  "seconds": 47.797,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35458352
+ },
+ {
+  "frame": 597,
+  "rate": 50,
+  "seconds": 47.501,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35439770
+ },
+ {
+  "frame": 598,
+  "rate": 50,
+  "seconds": 47.203,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34542034
+ },
+ {
+  "frame": 599,
+  "rate": 50,
+  "seconds": 46.909,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34007051
+ },
+ {
+  "frame": 600,
+  "rate": 50,
+  "seconds": 46.678,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33725183
+ },
+ {
+  "frame": 601,
+  "rate": 50,
+  "seconds": 45.828,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33549431
+ },
+ {
+  "frame": 602,
+  "rate": 50,
+  "seconds": 43.756,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31940142
+ },
+ {
+  "frame": 603,
+  "rate": 50,
+  "seconds": 41.447,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30397815
+ },
+ {
+  "frame": 604,
+  "rate": 50,
+  "seconds": 40.405,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28508354
+ },
+ {
+  "frame": 605,
+  "rate": 50,
+  "seconds": 40.655,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28456023
+ },
+ {
+  "frame": 606,
+  "rate": 50,
+  "seconds": 40.034,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27777473
+ },
+ {
+  "frame": 607,
+  "rate": 50,
+  "seconds": 39.591,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28018204
+ },
+ {
+  "frame": 608,
+  "rate": 50,
+  "seconds": 39.128,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28179443
+ },
+ {
+  "frame": 609,
+  "rate": 50,
+  "seconds": 38.749,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29299784
+ },
+ {
+  "frame": 610,
+  "rate": 50,
+  "seconds": 37.567,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30097592
+ },
+ {
+  "frame": 611,
+  "rate": 50,
+  "seconds": 35.853,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31243210
+ },
+ {
+  "frame": 612,
+  "rate": 50,
+  "seconds": 33.931,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31466586
+ },
+ {
+  "frame": 613,
+  "rate": 50,
+  "seconds": 32.166,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31317637
+ },
+ {
+  "frame": 614,
+  "rate": 50,
+  "seconds": 30.313,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31805910
+ },
+ {
+  "frame": 615,
+  "rate": 50,
+  "seconds": 28.659,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31909212
+ },
+ {
+  "frame": 616,
+  "rate": 50,
+  "seconds": 26.34,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31363092
+ },
+ {
+  "frame": 617,
+  "rate": 50,
+  "seconds": 24.121,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29723950
+ },
+ {
+  "frame": 618,
+  "rate": 50,
+  "seconds": 21.806,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28429164
+ },
+ {
+  "frame": 619,
+  "rate": 50,
+  "seconds": 19.823,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27922864
+ },
+ {
+  "frame": 620,
+  "rate": 50,
+  "seconds": 18.214,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 26651731
+ },
+ {
+  "frame": 621,
+  "rate": 50,
+  "seconds": 16.89,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 25083145
+ },
+ {
+  "frame": 622,
+  "rate": 50,
+  "seconds": 15.884,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 24617584
+ },
+ {
+  "frame": 623,
+  "rate": 50,
+  "seconds": 15.101,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 24318666
+ },
+ {
+  "frame": 624,
+  "rate": 50,
+  "seconds": 14.509,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22895203
+ },
+ {
+  "frame": 625,
+  "rate": 50,
+  "seconds": 14.048,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22611639
+ },
+ {
+  "frame": 626,
+  "rate": 50,
+  "seconds": 13.626,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 23019855
+ },
+ {
+  "frame": 627,
+  "rate": 50,
+  "seconds": 13.37,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22737489
+ },
+ {
+  "frame": 628,
+  "rate": 50,
+  "seconds": 13.141,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22344071
+ },
+ {
+  "frame": 629,
+  "rate": 50,
+  "seconds": 13.021,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22173159
+ },
+ {
+  "frame": 630,
+  "rate": 50,
+  "seconds": 12.921,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22021278
+ },
+ {
+  "frame": 631,
+  "rate": 50,
+  "seconds": 12.85,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21914078
+ },
+ {
+  "frame": 632,
+  "rate": 50,
+  "seconds": 12.799,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21196654
+ },
+ {
+  "frame": 633,
+  "rate": 50,
+  "seconds": 12.71,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21836764
+ },
+ {
+  "frame": 634,
+  "rate": 50,
+  "seconds": 12.741,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21784685
+ },
+ {
+  "frame": 635,
+  "rate": 50,
+  "seconds": 12.651,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21450658
+ },
+ {
+  "frame": 636,
+  "rate": 50,
+  "seconds": 12.78,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21383418
+ },
+ {
+  "frame": 637,
+  "rate": 50,
+  "seconds": 12.711,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21376715
+ },
+ {
+  "frame": 638,
+  "rate": 50,
+  "seconds": 12.731,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22008065
+ },
+ {
+  "frame": 639,
+  "rate": 50,
+  "seconds": 12.769,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21977271
+ },
+ {
+  "frame": 640,
+  "rate": 50,
+  "seconds": 12.734,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22039486
+ },
+ {
+  "frame": 641,
+  "rate": 50,
+  "seconds": 12.705,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22040468
+ },
+ {
+  "frame": 642,
+  "rate": 50,
+  "seconds": 12.739,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22017181
+ },
+ {
+  "frame": 643,
+  "rate": 50,
+  "seconds": 25.737,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22006254
+ },
+ {
+  "frame": 644,
+  "rate": 50,
+  "seconds": 12.81,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21320149
+ },
+ {
+  "frame": 645,
+  "rate": 50,
+  "seconds": 12.802,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22004245
+ },
+ {
+  "frame": 646,
+  "rate": 50,
+  "seconds": 12.877,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21985798
+ },
+ {
+  "frame": 647,
+  "rate": 50,
+  "seconds": 12.898,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21364184
+ },
+ {
+  "frame": 648,
+  "rate": 50,
+  "seconds": 12.832,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21284600
+ },
+ {
+  "frame": 649,
+  "rate": 50,
+  "seconds": 12.793,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21321411
+ },
+ {
+  "frame": 650,
+  "rate": 50,
+  "seconds": 12.778,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21218567
+ },
+ {
+  "frame": 651,
+  "rate": 50,
+  "seconds": 12.774,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21306353
+ },
+ {
+  "frame": 652,
+  "rate": 50,
+  "seconds": 12.829,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21195288
+ },
+ {
+  "frame": 653,
+  "rate": 50,
+  "seconds": 12.772,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21700818
+ },
+ {
+  "frame": 654,
+  "rate": 50,
+  "seconds": 12.761,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 20921206
+ },
+ {
+  "frame": 655,
+  "rate": 50,
+  "seconds": 12.784,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 20723923
+ },
+ {
+  "frame": 656,
+  "rate": 50,
+  "seconds": 12.805,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21206587
+ },
+ {
+  "frame": 657,
+  "rate": 50,
+  "seconds": 12.835,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 20947169
+ },
+ {
+  "frame": 658,
+  "rate": 50,
+  "seconds": 12.835,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 20681326
+ },
+ {
+  "frame": 659,
+  "rate": 50,
+  "seconds": 12.867,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21459592
+ },
+ {
+  "frame": 660,
+  "rate": 50,
+  "seconds": 12.899,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21742602
+ },
+ {
+  "frame": 661,
+  "rate": 50,
+  "seconds": 13.027,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22058592
+ },
+ {
+  "frame": 662,
+  "rate": 50,
+  "seconds": 13.035,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 21234613
+ },
+ {
+  "frame": 663,
+  "rate": 50,
+  "seconds": 13.141,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22053032
+ },
+ {
+  "frame": 664,
+  "rate": 50,
+  "seconds": 13.691,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 22070226
+ },
+ {
+  "frame": 665,
+  "rate": 50,
+  "seconds": 14.897,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 23208561
+ },
+ {
+  "frame": 666,
+  "rate": 50,
+  "seconds": 16.58,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 24611258
+ },
+ {
+  "frame": 667,
+  "rate": 50,
+  "seconds": 17.958,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 26003226
+ },
+ {
+  "frame": 668,
+  "rate": 50,
+  "seconds": 19.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 26717694
+ },
+ {
+  "frame": 669,
+  "rate": 50,
+  "seconds": 20.556,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 26972319
+ },
+ {
+  "frame": 670,
+  "rate": 50,
+  "seconds": 22.094,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29086476
+ },
+ {
+  "frame": 671,
+  "rate": 50,
+  "seconds": 23.791,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29527162
+ },
+ {
+  "frame": 672,
+  "rate": 50,
+  "seconds": 25.426,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29831761
+ },
+ {
+  "frame": 673,
+  "rate": 50,
+  "seconds": 26.895,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30612791
+ },
+ {
+  "frame": 674,
+  "rate": 50,
+  "seconds": 28.41,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32444243
+ },
+ {
+  "frame": 675,
+  "rate": 50,
+  "seconds": 29.889,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31072691
+ },
+ {
+  "frame": 676,
+  "rate": 50,
+  "seconds": 30.619,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31653427
+ },
+ {
+  "frame": 677,
+  "rate": 50,
+  "seconds": 31.823,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32725562
+ },
+ {
+  "frame": 678,
+  "rate": 50,
+  "seconds": 33.431,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32967815
+ },
+ {
+  "frame": 679,
+  "rate": 50,
+  "seconds": 34.652,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33503185
+ },
+ {
+  "frame": 680,
+  "rate": 50,
+  "seconds": 35.95,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34443036
+ },
+ {
+  "frame": 681,
+  "rate": 50,
+  "seconds": 37.178,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35403380
+ },
+ {
+  "frame": 682,
+  "rate": 50,
+  "seconds": 38.134,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35984568
+ },
+ {
+  "frame": 683,
+  "rate": 50,
+  "seconds": 38.729,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36465163
+ },
+ {
+  "frame": 684,
+  "rate": 50,
+  "seconds": 39.116,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36328585
+ },
+ {
+  "frame": 685,
+  "rate": 50,
+  "seconds": 39.363,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36447753
+ },
+ {
+  "frame": 686,
+  "rate": 50,
+  "seconds": 39.746,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36639645
+ },
+ {
+  "frame": 687,
+  "rate": 50,
+  "seconds": 39.834,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36424967
+ },
+ {
+  "frame": 688,
+  "rate": 50,
+  "seconds": 40.061,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36484574
+ },
+ {
+  "frame": 689,
+  "rate": 50,
+  "seconds": 40.236,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36373754
+ },
+ {
+  "frame": 690,
+  "rate": 50,
+  "seconds": 40.416,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36163518
+ },
+ {
+  "frame": 691,
+  "rate": 50,
+  "seconds": 40.674,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36140844
+ },
+ {
+  "frame": 692,
+  "rate": 50,
+  "seconds": 40.712,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36174997
+ },
+ {
+  "frame": 693,
+  "rate": 50,
+  "seconds": 40.93,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36410471
+ },
+ {
+  "frame": 694,
+  "rate": 50,
+  "seconds": 40.871,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36379874
+ },
+ {
+  "frame": 695,
+  "rate": 50,
+  "seconds": 41.07,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36115403
+ },
+ {
+  "frame": 696,
+  "rate": 50,
+  "seconds": 40.966,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36129992
+ },
+ {
+  "frame": 697,
+  "rate": 50,
+  "seconds": 41.323,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36246869
+ },
+ {
+  "frame": 698,
+  "rate": 50,
+  "seconds": 67.084,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36425586
+ },
+ {
+  "frame": 699,
+  "rate": 50,
+  "seconds": 42.149,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36614211
+ },
+ {
+  "frame": 700,
+  "rate": 50,
+  "seconds": 42.414,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36671087
+ },
+ {
+  "frame": 701,
+  "rate": 50,
+  "seconds": 42.433,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36418233
+ },
+ {
+  "frame": 702,
+  "rate": 50,
+  "seconds": 42.209,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36538119
+ },
+ {
+  "frame": 703,
+  "rate": 50,
+  "seconds": 41.971,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36125976
+ },
+ {
+  "frame": 704,
+  "rate": 50,
+  "seconds": 41.914,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35697166
+ },
+ {
+  "frame": 705,
+  "rate": 50,
+  "seconds": 41.864,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35913682
+ },
+ {
+  "frame": 706,
+  "rate": 50,
+  "seconds": 41.699,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35157664
+ },
+ {
+  "frame": 707,
+  "rate": 50,
+  "seconds": 41.556,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35003546
+ },
+ {
+  "frame": 708,
+  "rate": 50,
+  "seconds": 41.435,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34729777
+ },
+ {
+  "frame": 709,
+  "rate": 50,
+  "seconds": 41.2,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34349468
+ },
+ {
+  "frame": 710,
+  "rate": 50,
+  "seconds": 40.941,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34011032
+ },
+ {
+  "frame": 711,
+  "rate": 50,
+  "seconds": 40.734,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34009841
+ },
+ {
+  "frame": 712,
+  "rate": 50,
+  "seconds": 40.459,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33950358
+ },
+ {
+  "frame": 713,
+  "rate": 50,
+  "seconds": 40.243,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33833499
+ },
+ {
+  "frame": 714,
+  "rate": 50,
+  "seconds": 40.018,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33668280
+ },
+ {
+  "frame": 715,
+  "rate": 50,
+  "seconds": 39.948,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33170897
+ },
+ {
+  "frame": 716,
+  "rate": 50,
+  "seconds": 39.592,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33208822
+ },
+ {
+  "frame": 717,
+  "rate": 50,
+  "seconds": 39.523,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33093791
+ },
+ {
+  "frame": 718,
+  "rate": 50,
+  "seconds": 39.426,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33134259
+ },
+ {
+  "frame": 719,
+  "rate": 50,
+  "seconds": 39.085,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33343671
+ },
+ {
+  "frame": 720,
+  "rate": 50,
+  "seconds": 39.627,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32573724
+ },
+ {
+  "frame": 721,
+  "rate": 50,
+  "seconds": 45.697,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32703985
+ },
+ {
+  "frame": 722,
+  "rate": 50,
+  "seconds": 46.329,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32904654
+ },
+ {
+  "frame": 723,
+  "rate": 50,
+  "seconds": 41.392,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32563912
+ },
+ {
+  "frame": 724,
+  "rate": 50,
+  "seconds": 41.012,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32539667
+ },
+ {
+  "frame": 725,
+  "rate": 50,
+  "seconds": 39.774,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32852411
+ },
+ {
+  "frame": 726,
+  "rate": 50,
+  "seconds": 39.169,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32374211
+ },
+ {
+  "frame": 727,
+  "rate": 50,
+  "seconds": 38.479,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32390323
+ },
+ {
+  "frame": 728,
+  "rate": 50,
+  "seconds": 37.981,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32625383
+ },
+ {
+  "frame": 729,
+  "rate": 50,
+  "seconds": 37.77,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32674947
+ },
+ {
+  "frame": 730,
+  "rate": 50,
+  "seconds": 37.668,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32455380
+ },
+ {
+  "frame": 731,
+  "rate": 50,
+  "seconds": 37.53,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32639353
+ },
+ {
+  "frame": 732,
+  "rate": 50,
+  "seconds": 37.441,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32677321
+ },
+ {
+  "frame": 733,
+  "rate": 50,
+  "seconds": 37.323,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32258282
+ },
+ {
+  "frame": 734,
+  "rate": 50,
+  "seconds": 37.452,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31853934
+ },
+ {
+  "frame": 735,
+  "rate": 50,
+  "seconds": 37.38,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32380089
+ },
+ {
+  "frame": 736,
+  "rate": 50,
+  "seconds": 37.229,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32804166
+ },
+ {
+  "frame": 737,
+  "rate": 50,
+  "seconds": 37.079,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33543360
+ },
+ {
+  "frame": 738,
+  "rate": 50,
+  "seconds": 36.996,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33931172
+ },
+ {
+  "frame": 739,
+  "rate": 50,
+  "seconds": 36.583,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34506761
+ },
+ {
+  "frame": 740,
+  "rate": 50,
+  "seconds": 36.457,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35026420
+ },
+ {
+  "frame": 741,
+  "rate": 50,
+  "seconds": 36.27,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35543937
+ },
+ {
+  "frame": 742,
+  "rate": 50,
+  "seconds": 36.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36164295
+ },
+ {
+  "frame": 743,
+  "rate": 50,
+  "seconds": 36.068,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36698774
+ },
+ {
+  "frame": 744,
+  "rate": 50,
+  "seconds": 36.113,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37068373
+ },
+ {
+  "frame": 745,
+  "rate": 50,
+  "seconds": 36.081,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37265337
+ },
+ {
+  "frame": 746,
+  "rate": 50,
+  "seconds": 36.38,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37237586
+ },
+ {
+  "frame": 747,
+  "rate": 50,
+  "seconds": 36.459,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37430118
+ },
+ {
+  "frame": 748,
+  "rate": 50,
+  "seconds": 36.746,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37199748
+ },
+ {
+  "frame": 749,
+  "rate": 50,
+  "seconds": 37.106,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37350435
+ },
+ {
+  "frame": 750,
+  "rate": 50,
+  "seconds": 38.007,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37653871
+ },
+ {
+  "frame": 751,
+  "rate": 50,
+  "seconds": 40.028,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 38591072
+ },
+ {
+  "frame": 752,
+  "rate": 50,
+  "seconds": 40.361,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39036205
+ },
+ {
+  "frame": 753,
+  "rate": 50,
+  "seconds": 40.716,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39494544
+ },
+ {
+  "frame": 754,
+  "rate": 50,
+  "seconds": 41.189,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 40340861
+ },
+ {
+  "frame": 755,
+  "rate": 50,
+  "seconds": 41.662,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 40557128
+ },
+ {
+  "frame": 756,
+  "rate": 50,
+  "seconds": 42.291,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41121203
+ },
+ {
+  "frame": 757,
+  "rate": 50,
+  "seconds": 42.94,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41499277
+ },
+ {
+  "frame": 758,
+  "rate": 50,
+  "seconds": 43.54,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42271424
+ },
+ {
+  "frame": 759,
+  "rate": 50,
+  "seconds": 44.163,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 43197901
+ },
+ {
+  "frame": 760,
+  "rate": 50,
+  "seconds": 44.677,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 43602234
+ },
+ {
+  "frame": 761,
+  "rate": 50,
+  "seconds": 45.299,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44587404
+ },
+ {
+  "frame": 762,
+  "rate": 50,
+  "seconds": 46.089,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 45566218
+ },
+ {
+  "frame": 763,
+  "rate": 50,
+  "seconds": 46.854,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 46695768
+ },
+ {
+  "frame": 764,
+  "rate": 50,
+  "seconds": 47.829,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 47104322
+ },
+ {
+  "frame": 765,
+  "rate": 50,
+  "seconds": 48.943,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 48031126
+ },
+ {
+  "frame": 766,
+  "rate": 50,
+  "seconds": 50.479,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 48964679
+ },
+ {
+  "frame": 767,
+  "rate": 50,
+  "seconds": 52.774,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 49628865
+ },
+ {
+  "frame": 768,
+  "rate": 50,
+  "seconds": 55.178,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 50032451
+ },
+ {
+  "frame": 769,
+  "rate": 50,
+  "seconds": 57.233,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 50426122
+ },
+ {
+  "frame": 770,
+  "rate": 50,
+  "seconds": 57.835,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 51012054
+ },
+ {
+  "frame": 771,
+  "rate": 50,
+  "seconds": 58.6,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 51601908
+ },
+ {
+  "frame": 772,
+  "rate": 50,
+  "seconds": 59.58,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 52757803
+ },
+ {
+  "frame": 773,
+  "rate": 50,
+  "seconds": 61.548,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 53587892
+ },
+ {
+  "frame": 774,
+  "rate": 50,
+  "seconds": 64.526,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 54304318
+ },
+ {
+  "frame": 775,
+  "rate": 50,
+  "seconds": 67.58,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 55519827
+ },
+ {
+  "frame": 776,
+  "rate": 50,
+  "seconds": 69.186,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 56962495
+ },
+ {
+  "frame": 777,
+  "rate": 50,
+  "seconds": 70.647,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 58129248
+ },
+ {
+  "frame": 778,
+  "rate": 50,
+  "seconds": 70.993,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 59120779
+ },
+ {
+  "frame": 779,
+  "rate": 50,
+  "seconds": 71.34,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 60075057
+ },
+ {
+  "frame": 780,
+  "rate": 50,
+  "seconds": 75.883,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 60941061
+ },
+ {
+  "frame": 781,
+  "rate": 50,
+  "seconds": 70.333,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 60975507
+ },
+ {
+  "frame": 782,
+  "rate": 50,
+  "seconds": 70.18,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 62247240
+ },
+ {
+  "frame": 783,
+  "rate": 50,
+  "seconds": 70.77,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 62722812
+ },
+ {
+  "frame": 784,
+  "rate": 50,
+  "seconds": 71.516,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 61670988
+ },
+ {
+  "frame": 785,
+  "rate": 50,
+  "seconds": 73.156,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64013076
+ },
+ {
+  "frame": 786,
+  "rate": 50,
+  "seconds": 73.996,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 63783272
+ },
+ {
+  "frame": 787,
+  "rate": 50,
+  "seconds": 78.71,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64288757
+ },
+ {
+  "frame": 788,
+  "rate": 50,
+  "seconds": 79.296,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64487988
+ },
+ {
+  "frame": 789,
+  "rate": 50,
+  "seconds": 118.862,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64759716
+ },
+ {
+  "frame": 790,
+  "rate": 50,
+  "seconds": 80.38,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65330825
+ },
+ {
+  "frame": 791,
+  "rate": 50,
+  "seconds": 81.125,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65360120
+ },
+ {
+  "frame": 792,
+  "rate": 50,
+  "seconds": 81.785,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65656912
+ },
+ {
+  "frame": 793,
+  "rate": 50,
+  "seconds": 82.686,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65972181
+ },
+ {
+  "frame": 794,
+  "rate": 50,
+  "seconds": 82.588,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 66159914
+ },
+ {
+  "frame": 795,
+  "rate": 50,
+  "seconds": 81.991,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 66054123
+ },
+ {
+  "frame": 796,
+  "rate": 50,
+  "seconds": 82.806,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65920575
+ },
+ {
+  "frame": 797,
+  "rate": 50,
+  "seconds": 82.351,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 66088245
+ },
+ {
+  "frame": 798,
+  "rate": 50,
+  "seconds": 82.697,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65098461
+ },
+ {
+  "frame": 799,
+  "rate": 50,
+  "seconds": 82.652,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64893003
+ },
+ {
+  "frame": 800,
+  "rate": 50,
+  "seconds": 82.475,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65005320
+ },
+ {
+  "frame": 801,
+  "rate": 50,
+  "seconds": 82.968,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65396111
+ },
+ {
+  "frame": 802,
+  "rate": 50,
+  "seconds": 83.08,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 65237933
+ },
+ {
+  "frame": 803,
+  "rate": 50,
+  "seconds": 83.095,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 64660000
+ },
+ {
+  "frame": 804,
+  "rate": 50,
+  "seconds": 83.022,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 63929313
+ },
+ {
+  "frame": 805,
+  "rate": 50,
+  "seconds": 82.834,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 63505686
+ },
+ {
+  "frame": 806,
+  "rate": 50,
+  "seconds": 81.557,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 62002854
+ },
+ {
+  "frame": 807,
+  "rate": 50,
+  "seconds": 80.751,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 61212546
+ },
+ {
+  "frame": 808,
+  "rate": 50,
+  "seconds": 80.338,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 60413788
+ },
+ {
+  "frame": 809,
+  "rate": 50,
+  "seconds": 79.999,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 59722869
+ },
+ {
+  "frame": 810,
+  "rate": 50,
+  "seconds": 79.384,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 59160366
+ },
+ {
+  "frame": 811,
+  "rate": 50,
+  "seconds": 78.83,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 58595681
+ },
+ {
+  "frame": 812,
+  "rate": 50,
+  "seconds": 77.761,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 57980132
+ },
+ {
+  "frame": 813,
+  "rate": 50,
+  "seconds": 77.197,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 57214246
+ },
+ {
+  "frame": 814,
+  "rate": 50,
+  "seconds": 76.465,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 55722474
+ },
+ {
+  "frame": 815,
+  "rate": 50,
+  "seconds": 75.907,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 54964504
+ },
+ {
+  "frame": 816,
+  "rate": 50,
+  "seconds": 74.714,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 54099659
+ },
+ {
+  "frame": 817,
+  "rate": 50,
+  "seconds": 74.192,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 52766735
+ },
+ {
+  "frame": 818,
+  "rate": 50,
+  "seconds": 72.555,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 51431735
+ },
+ {
+  "frame": 819,
+  "rate": 50,
+  "seconds": 71.67,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 50396263
+ },
+ {
+  "frame": 820,
+  "rate": 50,
+  "seconds": 71.828,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 49768102
+ },
+ {
+  "frame": 821,
+  "rate": 50,
+  "seconds": 70.23,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 48313580
+ },
+ {
+  "frame": 822,
+  "rate": 50,
+  "seconds": 69.073,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 47161710
+ },
+ {
+  "frame": 823,
+  "rate": 50,
+  "seconds": 68.084,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 46854581
+ },
+ {
+  "frame": 824,
+  "rate": 50,
+  "seconds": 67.153,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 45682577
+ },
+ {
+  "frame": 825,
+  "rate": 50,
+  "seconds": 67.458,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44801596
+ },
+ {
+  "frame": 826,
+  "rate": 50,
+  "seconds": 66.246,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 44040515
+ },
+ {
+  "frame": 827,
+  "rate": 50,
+  "seconds": 65.1,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 42738409
+ },
+ {
+  "frame": 828,
+  "rate": 50,
+  "seconds": 63.604,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41929445
+ },
+ {
+  "frame": 829,
+  "rate": 50,
+  "seconds": 62.513,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 41458280
+ },
+ {
+  "frame": 830,
+  "rate": 50,
+  "seconds": 61.255,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 40504477
+ },
+ {
+  "frame": 831,
+  "rate": 50,
+  "seconds": 60.214,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39762947
+ },
+ {
+  "frame": 832,
+  "rate": 50,
+  "seconds": 59.075,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39575492
+ },
+ {
+  "frame": 833,
+  "rate": 50,
+  "seconds": 57.939,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 39120524
+ },
+ {
+  "frame": 834,
+  "rate": 50,
+  "seconds": 57.111,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 38463381
+ },
+ {
+  "frame": 835,
+  "rate": 50,
+  "seconds": 56.573,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 38113277
+ },
+ {
+  "frame": 836,
+  "rate": 50,
+  "seconds": 55.743,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37792930
+ },
+ {
+  "frame": 837,
+  "rate": 50,
+  "seconds": 54.825,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37737605
+ },
+ {
+  "frame": 838,
+  "rate": 50,
+  "seconds": 53.963,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37638626
+ },
+ {
+  "frame": 839,
+  "rate": 50,
+  "seconds": 52.892,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37056560
+ },
+ {
+  "frame": 840,
+  "rate": 50,
+  "seconds": 51.851,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36681303
+ },
+ {
+  "frame": 841,
+  "rate": 50,
+  "seconds": 50.73,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36519769
+ },
+ {
+  "frame": 842,
+  "rate": 50,
+  "seconds": 49.276,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36084483
+ },
+ {
+  "frame": 843,
+  "rate": 50,
+  "seconds": 48.349,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35663996
+ },
+ {
+  "frame": 844,
+  "rate": 50,
+  "seconds": 47.221,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37159936
+ },
+ {
+  "frame": 845,
+  "rate": 50,
+  "seconds": 46.174,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 37137353
+ },
+ {
+  "frame": 846,
+  "rate": 50,
+  "seconds": 45.032,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36026213
+ },
+ {
+  "frame": 847,
+  "rate": 50,
+  "seconds": 44.201,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 36182432
+ },
+ {
+  "frame": 848,
+  "rate": 50,
+  "seconds": 43.24,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34790436
+ },
+ {
+  "frame": 849,
+  "rate": 50,
+  "seconds": 42.319,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34423714
+ },
+ {
+  "frame": 850,
+  "rate": 50,
+  "seconds": 41.443,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33545129
+ },
+ {
+  "frame": 851,
+  "rate": 50,
+  "seconds": 40.452,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33310500
+ },
+ {
+  "frame": 852,
+  "rate": 50,
+  "seconds": 39.947,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32886357
+ },
+ {
+  "frame": 853,
+  "rate": 50,
+  "seconds": 39.325,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32774943
+ },
+ {
+  "frame": 854,
+  "rate": 50,
+  "seconds": 38.922,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31824370
+ },
+ {
+  "frame": 855,
+  "rate": 50,
+  "seconds": 38.702,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32286655
+ },
+ {
+  "frame": 856,
+  "rate": 50,
+  "seconds": 38.506,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31760417
+ },
+ {
+  "frame": 857,
+  "rate": 50,
+  "seconds": 38.428,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31095240
+ },
+ {
+  "frame": 858,
+  "rate": 50,
+  "seconds": 38.37,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30196036
+ },
+ {
+  "frame": 859,
+  "rate": 50,
+  "seconds": 38.506,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29375346
+ },
+ {
+  "frame": 860,
+  "rate": 50,
+  "seconds": 38.606,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29078259
+ },
+ {
+  "frame": 861,
+  "rate": 50,
+  "seconds": 38.555,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29039815
+ },
+ {
+  "frame": 862,
+  "rate": 50,
+  "seconds": 38.479,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28160697
+ },
+ {
+  "frame": 863,
+  "rate": 50,
+  "seconds": 38.535,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28753056
+ },
+ {
+  "frame": 864,
+  "rate": 50,
+  "seconds": 38.529,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28682259
+ },
+ {
+  "frame": 865,
+  "rate": 50,
+  "seconds": 38.429,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28301668
+ },
+ {
+  "frame": 866,
+  "rate": 50,
+  "seconds": 38.429,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27193823
+ },
+ {
+  "frame": 867,
+  "rate": 50,
+  "seconds": 36.265,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27285857
+ },
+ {
+  "frame": 868,
+  "rate": 50,
+  "seconds": 35.988,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27178965
+ },
+ {
+  "frame": 869,
+  "rate": 50,
+  "seconds": 35.901,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27768436
+ },
+ {
+  "frame": 870,
+  "rate": 50,
+  "seconds": 35.84,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27845366
+ },
+ {
+  "frame": 871,
+  "rate": 50,
+  "seconds": 32.276,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 27834067
+ },
+ {
+  "frame": 872,
+  "rate": 50,
+  "seconds": 31.962,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28713282
+ },
+ {
+  "frame": 873,
+  "rate": 50,
+  "seconds": 31.835,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28860317
+ },
+ {
+  "frame": 874,
+  "rate": 50,
+  "seconds": 31.668,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28599151
+ },
+ {
+  "frame": 875,
+  "rate": 50,
+  "seconds": 34.018,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 28811177
+ },
+ {
+  "frame": 876,
+  "rate": 50,
+  "seconds": 33.274,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29027525
+ },
+ {
+  "frame": 877,
+  "rate": 50,
+  "seconds": 32.969,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 29415344
+ },
+ {
+  "frame": 878,
+  "rate": 50,
+  "seconds": 33.418,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30236598
+ },
+ {
+  "frame": 879,
+  "rate": 50,
+  "seconds": 33.195,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30612997
+ },
+ {
+  "frame": 880,
+  "rate": 50,
+  "seconds": 33.425,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 30837328
+ },
+ {
+  "frame": 881,
+  "rate": 50,
+  "seconds": 33.628,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31166661
+ },
+ {
+  "frame": 882,
+  "rate": 50,
+  "seconds": 33.506,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31250667
+ },
+ {
+  "frame": 883,
+  "rate": 50,
+  "seconds": 33.765,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31769589
+ },
+ {
+  "frame": 884,
+  "rate": 50,
+  "seconds": 33.912,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32162920
+ },
+ {
+  "frame": 885,
+  "rate": 50,
+  "seconds": 34.278,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33633072
+ },
+ {
+  "frame": 886,
+  "rate": 50,
+  "seconds": 34.285,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34175912
+ },
+ {
+  "frame": 887,
+  "rate": 50,
+  "seconds": 33.775,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33762852
+ },
+ {
+  "frame": 888,
+  "rate": 50,
+  "seconds": 32.963,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34982569
+ },
+ {
+  "frame": 889,
+  "rate": 50,
+  "seconds": 32.619,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34478446
+ },
+ {
+  "frame": 890,
+  "rate": 50,
+  "seconds": 31.785,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34636894
+ },
+ {
+  "frame": 891,
+  "rate": 50,
+  "seconds": 31.336,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35402853
+ },
+ {
+  "frame": 892,
+  "rate": 50,
+  "seconds": 30.76,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35041343
+ },
+ {
+  "frame": 893,
+  "rate": 50,
+  "seconds": 30.179,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34999569
+ },
+ {
+  "frame": 894,
+  "rate": 50,
+  "seconds": 29.651,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 35476482
+ },
+ {
+  "frame": 895,
+  "rate": 50,
+  "seconds": 28.965,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34904841
+ },
+ {
+  "frame": 896,
+  "rate": 50,
+  "seconds": 28.48,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34082556
+ },
+ {
+  "frame": 897,
+  "rate": 50,
+  "seconds": 28.271,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34930881
+ },
+ {
+  "frame": 898,
+  "rate": 50,
+  "seconds": 27.691,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34963933
+ },
+ {
+  "frame": 899,
+  "rate": 50,
+  "seconds": 27.308,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34496615
+ },
+ {
+  "frame": 900,
+  "rate": 50,
+  "seconds": 26.957,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34740931
+ },
+ {
+  "frame": 901,
+  "rate": 50,
+  "seconds": 26.659,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34424489
+ },
+ {
+  "frame": 902,
+  "rate": 50,
+  "seconds": 26.284,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34180961
+ },
+ {
+  "frame": 903,
+  "rate": 50,
+  "seconds": 26.233,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 34378736
+ },
+ {
+  "frame": 904,
+  "rate": 50,
+  "seconds": 25.818,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33586549
+ },
+ {
+  "frame": 905,
+  "rate": 50,
+  "seconds": 25.65,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33798562
+ },
+ {
+  "frame": 906,
+  "rate": 50,
+  "seconds": 25.362,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33987341
+ },
+ {
+  "frame": 907,
+  "rate": 50,
+  "seconds": 25.136,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33436153
+ },
+ {
+  "frame": 908,
+  "rate": 50,
+  "seconds": 25.016,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33452359
+ },
+ {
+  "frame": 909,
+  "rate": 50,
+  "seconds": 24.786,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33146554
+ },
+ {
+  "frame": 910,
+  "rate": 50,
+  "seconds": 24.661,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33614303
+ },
+ {
+  "frame": 911,
+  "rate": 50,
+  "seconds": 24.673,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33462148
+ },
+ {
+  "frame": 912,
+  "rate": 50,
+  "seconds": 24.295,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32833121
+ },
+ {
+  "frame": 913,
+  "rate": 50,
+  "seconds": 24.327,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33508353
+ },
+ {
+  "frame": 914,
+  "rate": 50,
+  "seconds": 24.12,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33073055
+ },
+ {
+  "frame": 915,
+  "rate": 50,
+  "seconds": 23.975,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32679854
+ },
+ {
+  "frame": 916,
+  "rate": 50,
+  "seconds": 23.921,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33072231
+ },
+ {
+  "frame": 917,
+  "rate": 50,
+  "seconds": 23.838,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 33123882
+ },
+ {
+  "frame": 918,
+  "rate": 50,
+  "seconds": 23.764,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32265506
+ },
+ {
+  "frame": 919,
+  "rate": 50,
+  "seconds": 23.642,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32262227
+ },
+ {
+  "frame": 920,
+  "rate": 50,
+  "seconds": 23.739,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32095827
+ },
+ {
+  "frame": 921,
+  "rate": 50,
+  "seconds": 23.653,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32180570
+ },
+ {
+  "frame": 922,
+  "rate": 50,
+  "seconds": 23.607,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32721442
+ },
+ {
+  "frame": 923,
+  "rate": 50,
+  "seconds": 23.573,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32747310
+ },
+ {
+  "frame": 924,
+  "rate": 50,
+  "seconds": 23.595,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32626262
+ },
+ {
+  "frame": 925,
+  "rate": 50,
+  "seconds": 23.55,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32541808
+ },
+ {
+  "frame": 926,
+  "rate": 50,
+  "seconds": 23.505,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32723388
+ },
+ {
+  "frame": 927,
+  "rate": 50,
+  "seconds": 23.528,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32699766
+ },
+ {
+  "frame": 928,
+  "rate": 50,
+  "seconds": 23.475,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32628513
+ },
+ {
+  "frame": 929,
+  "rate": 50,
+  "seconds": 23.649,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32587258
+ },
+ {
+  "frame": 930,
+  "rate": 50,
+  "seconds": 23.684,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32802340
+ },
+ {
+  "frame": 931,
+  "rate": 50,
+  "seconds": 23.58,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32657141
+ },
+ {
+  "frame": 932,
+  "rate": 50,
+  "seconds": 23.575,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32135174
+ },
+ {
+  "frame": 933,
+  "rate": 50,
+  "seconds": 23.679,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32183563
+ },
+ {
+  "frame": 934,
+  "rate": 50,
+  "seconds": 23.471,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 31964387
+ },
+ {
+  "frame": 935,
+  "rate": 50,
+  "seconds": 23.492,
+  "width": 6144,
+  "samples": 384,
+  "stage": "03_Tracking",
+  "bytes": 32521411
+ },
+ {
+  "frame": 1272,
+  "rate": 50,
+  "seconds": 14.52,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31306764
+ },
+ {
+  "frame": 1273,
+  "rate": 50,
+  "seconds": 14.236,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31448737
+ },
+ {
+  "frame": 1274,
+  "rate": 50,
+  "seconds": 14.352,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31509617
+ },
+ {
+  "frame": 1275,
+  "rate": 50,
+  "seconds": 14.352,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31321067
+ },
+ {
+  "frame": 1276,
+  "rate": 50,
+  "seconds": 15.964,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31391929
+ },
+ {
+  "frame": 1277,
+  "rate": 50,
+  "seconds": 23.893,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 33576466
+ },
+ {
+  "frame": 1278,
+  "rate": 50,
+  "seconds": 50.213,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 33322412
+ },
+ {
+  "frame": 1279,
+  "rate": 50,
+  "seconds": 29.224,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 32830161
+ },
+ {
+  "frame": 1280,
+  "rate": 50,
+  "seconds": 41.94,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 32788011
+ },
+ {
+  "frame": 1281,
+  "rate": 50,
+  "seconds": 42.905,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30766407
+ },
+ {
+  "frame": 1282,
+  "rate": 50,
+  "seconds": 42.574,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30420820
+ },
+ {
+  "frame": 1283,
+  "rate": 50,
+  "seconds": 40.154,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30390118
+ },
+ {
+  "frame": 1284,
+  "rate": 50,
+  "seconds": 48.758,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30517599
+ },
+ {
+  "frame": 1285,
+  "rate": 50,
+  "seconds": 48.164,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29395507
+ },
+ {
+  "frame": 1286,
+  "rate": 50,
+  "seconds": 40.54,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29065226
+ },
+ {
+  "frame": 1287,
+  "rate": 50,
+  "seconds": 45.766,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29691027
+ },
+ {
+  "frame": 1288,
+  "rate": 50,
+  "seconds": 38.714,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29178921
+ },
+ {
+  "frame": 1289,
+  "rate": 50,
+  "seconds": 28.402,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27755580
+ },
+ {
+  "frame": 1290,
+  "rate": 50,
+  "seconds": 30.192,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 28521823
+ },
+ {
+  "frame": 1291,
+  "rate": 50,
+  "seconds": 22.362,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 28281798
+ },
+ {
+  "frame": 1292,
+  "rate": 50,
+  "seconds": 24.061,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27461218
+ },
+ {
+  "frame": 1293,
+  "rate": 50,
+  "seconds": 14.077,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27570839
+ },
+ {
+  "frame": 1294,
+  "rate": 50,
+  "seconds": 13.789,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27398542
+ },
+ {
+  "frame": 1295,
+  "rate": 50,
+  "seconds": 15.329,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 26056282
+ },
+ {
+  "frame": 1296,
+  "rate": 50,
+  "seconds": 15.197,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 26682205
+ },
+ {
+  "frame": 1297,
+  "rate": 50,
+  "seconds": 13.271,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 26347170
+ },
+ {
+  "frame": 1298,
+  "rate": 50,
+  "seconds": 13.184,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25091017
+ },
+ {
+  "frame": 1299,
+  "rate": 50,
+  "seconds": 13.005,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24872693
+ },
+ {
+  "frame": 1300,
+  "rate": 50,
+  "seconds": 14.738,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24700669
+ },
+ {
+  "frame": 1301,
+  "rate": 50,
+  "seconds": 12.764,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25892927
+ },
+ {
+  "frame": 1302,
+  "rate": 50,
+  "seconds": 12.721,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25658894
+ },
+ {
+  "frame": 1303,
+  "rate": 50,
+  "seconds": 12.568,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25626169
+ },
+ {
+  "frame": 1304,
+  "rate": 50,
+  "seconds": 12.519,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23813670
+ },
+ {
+  "frame": 1305,
+  "rate": 50,
+  "seconds": 12.431,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23772198
+ },
+ {
+  "frame": 1306,
+  "rate": 50,
+  "seconds": 12.333,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23802235
+ },
+ {
+  "frame": 1307,
+  "rate": 50,
+  "seconds": 15.589,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23806050
+ },
+ {
+  "frame": 1308,
+  "rate": 50,
+  "seconds": 12.257,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23912179
+ },
+ {
+  "frame": 1309,
+  "rate": 50,
+  "seconds": 12.315,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23855909
+ },
+ {
+  "frame": 1310,
+  "rate": 50,
+  "seconds": 12.264,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23987233
+ },
+ {
+  "frame": 1311,
+  "rate": 50,
+  "seconds": 15.59,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23944720
+ },
+ {
+  "frame": 1312,
+  "rate": 50,
+  "seconds": 12.284,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23803104
+ },
+ {
+  "frame": 1313,
+  "rate": 50,
+  "seconds": 12.271,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23971703
+ },
+ {
+  "frame": 1314,
+  "rate": 50,
+  "seconds": 12.194,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23906893
+ },
+ {
+  "frame": 1315,
+  "rate": 50,
+  "seconds": 12.184,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23992911
+ },
+ {
+  "frame": 1316,
+  "rate": 50,
+  "seconds": 13.288,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23865976
+ },
+ {
+  "frame": 1317,
+  "rate": 50,
+  "seconds": 13.146,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23907630
+ },
+ {
+  "frame": 1318,
+  "rate": 50,
+  "seconds": 17.933,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23920458
+ },
+ {
+  "frame": 1319,
+  "rate": 50,
+  "seconds": 26.904,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23937093
+ },
+ {
+  "frame": 1320,
+  "rate": 50,
+  "seconds": 35.968,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23830395
+ },
+ {
+  "frame": 1321,
+  "rate": 50,
+  "seconds": 31.657,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23912840
+ },
+ {
+  "frame": 1322,
+  "rate": 50,
+  "seconds": 42.494,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23952899
+ },
+ {
+  "frame": 1323,
+  "rate": 50,
+  "seconds": 42.086,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23908395
+ },
+ {
+  "frame": 1324,
+  "rate": 50,
+  "seconds": 25.029,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23812419
+ },
+ {
+  "frame": 1325,
+  "rate": 50,
+  "seconds": 12.227,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23875284
+ },
+ {
+  "frame": 1326,
+  "rate": 50,
+  "seconds": 12.264,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23813790
+ },
+ {
+  "frame": 1327,
+  "rate": 50,
+  "seconds": 12.203,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23945628
+ },
+ {
+  "frame": 1328,
+  "rate": 50,
+  "seconds": 12.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23939039
+ },
+ {
+  "frame": 1329,
+  "rate": 50,
+  "seconds": 12.178,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23971566
+ },
+ {
+  "frame": 1330,
+  "rate": 50,
+  "seconds": 12.168,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24096415
+ },
+ {
+  "frame": 1331,
+  "rate": 50,
+  "seconds": 12.189,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23947897
+ },
+ {
+  "frame": 1332,
+  "rate": 50,
+  "seconds": 12.156,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23991974
+ },
+ {
+  "frame": 1333,
+  "rate": 50,
+  "seconds": 12.27,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23993889
+ },
+ {
+  "frame": 1334,
+  "rate": 50,
+  "seconds": 12.12,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23949344
+ },
+ {
+  "frame": 1335,
+  "rate": 50,
+  "seconds": 12.207,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23935355
+ },
+ {
+  "frame": 1336,
+  "rate": 50,
+  "seconds": 12.166,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23913420
+ },
+ {
+  "frame": 1337,
+  "rate": 50,
+  "seconds": 12.145,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23826911
+ },
+ {
+  "frame": 1338,
+  "rate": 50,
+  "seconds": 12.154,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23942988
+ },
+ {
+  "frame": 1339,
+  "rate": 50,
+  "seconds": 12.138,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23988461
+ },
+ {
+  "frame": 1340,
+  "rate": 50,
+  "seconds": 12.182,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23943059
+ },
+ {
+  "frame": 1341,
+  "rate": 50,
+  "seconds": 12.168,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23927541
+ },
+ {
+  "frame": 1342,
+  "rate": 50,
+  "seconds": 12.157,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23874552
+ },
+ {
+  "frame": 1343,
+  "rate": 50,
+  "seconds": 12.095,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23910162
+ },
+ {
+  "frame": 1344,
+  "rate": 50,
+  "seconds": 12.139,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23998322
+ },
+ {
+  "frame": 1345,
+  "rate": 50,
+  "seconds": 12.106,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23987403
+ },
+ {
+  "frame": 1346,
+  "rate": 50,
+  "seconds": 12.138,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23960553
+ },
+ {
+  "frame": 1347,
+  "rate": 50,
+  "seconds": 12.062,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23902901
+ },
+ {
+  "frame": 1348,
+  "rate": 50,
+  "seconds": 12.118,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23828037
+ },
+ {
+  "frame": 1349,
+  "rate": 50,
+  "seconds": 12.119,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23904161
+ },
+ {
+  "frame": 1350,
+  "rate": 50,
+  "seconds": 12.145,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23761074
+ },
+ {
+  "frame": 1351,
+  "rate": 50,
+  "seconds": 12.154,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23832387
+ },
+ {
+  "frame": 1352,
+  "rate": 50,
+  "seconds": 12.088,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23832529
+ },
+ {
+  "frame": 1353,
+  "rate": 50,
+  "seconds": 12.189,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23916202
+ },
+ {
+  "frame": 1354,
+  "rate": 50,
+  "seconds": 12.064,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23912298
+ },
+ {
+  "frame": 1355,
+  "rate": 50,
+  "seconds": 12.092,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23758755
+ },
+ {
+  "frame": 1356,
+  "rate": 50,
+  "seconds": 12.119,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23836074
+ },
+ {
+  "frame": 1357,
+  "rate": 50,
+  "seconds": 12.063,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23787451
+ },
+ {
+  "frame": 1358,
+  "rate": 50,
+  "seconds": 12.157,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23843785
+ },
+ {
+  "frame": 1359,
+  "rate": 50,
+  "seconds": 12.15,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23925789
+ },
+ {
+  "frame": 1360,
+  "rate": 50,
+  "seconds": 12.111,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23788905
+ },
+ {
+  "frame": 1361,
+  "rate": 50,
+  "seconds": 12.047,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23818343
+ },
+ {
+  "frame": 1362,
+  "rate": 50,
+  "seconds": 12.109,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23832307
+ },
+ {
+  "frame": 1363,
+  "rate": 50,
+  "seconds": 12.127,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23874451
+ },
+ {
+  "frame": 1364,
+  "rate": 50,
+  "seconds": 12.112,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23905187
+ },
+ {
+  "frame": 1365,
+  "rate": 50,
+  "seconds": 14.352,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23915982
+ },
+ {
+  "frame": 1366,
+  "rate": 50,
+  "seconds": 12.868,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23812725
+ },
+ {
+  "frame": 1367,
+  "rate": 50,
+  "seconds": 12.926,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23818969
+ },
+ {
+  "frame": 1368,
+  "rate": 50,
+  "seconds": 12.933,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 23835976
+ },
+ {
+  "frame": 1369,
+  "rate": 50,
+  "seconds": 12.4,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25289175
+ },
+ {
+  "frame": 1370,
+  "rate": 50,
+  "seconds": 12.323,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25372528
+ },
+ {
+  "frame": 1371,
+  "rate": 50,
+  "seconds": 12.433,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25369423
+ },
+ {
+  "frame": 1372,
+  "rate": 50,
+  "seconds": 12.386,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25459383
+ },
+ {
+  "frame": 1373,
+  "rate": 50,
+  "seconds": 12.461,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25487172
+ },
+ {
+  "frame": 1374,
+  "rate": 50,
+  "seconds": 12.502,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25715788
+ },
+ {
+  "frame": 1375,
+  "rate": 50,
+  "seconds": 12.727,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24407900
+ },
+ {
+  "frame": 1376,
+  "rate": 50,
+  "seconds": 12.59,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24605828
+ },
+ {
+  "frame": 1377,
+  "rate": 50,
+  "seconds": 12.708,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 24789844
+ },
+ {
+  "frame": 1378,
+  "rate": 50,
+  "seconds": 12.805,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25897780
+ },
+ {
+  "frame": 1379,
+  "rate": 50,
+  "seconds": 13.043,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 26312865
+ },
+ {
+  "frame": 1380,
+  "rate": 50,
+  "seconds": 13.131,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 25664706
+ },
+ {
+  "frame": 1381,
+  "rate": 50,
+  "seconds": 13.376,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27036426
+ },
+ {
+  "frame": 1382,
+  "rate": 50,
+  "seconds": 13.428,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27295251
+ },
+ {
+  "frame": 1383,
+  "rate": 50,
+  "seconds": 13.641,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27158891
+ },
+ {
+  "frame": 1384,
+  "rate": 50,
+  "seconds": 13.914,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27653446
+ },
+ {
+  "frame": 1385,
+  "rate": 50,
+  "seconds": 14.249,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 28240091
+ },
+ {
+  "frame": 1386,
+  "rate": 50,
+  "seconds": 14.353,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 27005641
+ },
+ {
+  "frame": 1387,
+  "rate": 50,
+  "seconds": 14.625,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 28803546
+ },
+ {
+  "frame": 1388,
+  "rate": 50,
+  "seconds": 14.759,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 28574347
+ },
+ {
+  "frame": 1389,
+  "rate": 50,
+  "seconds": 15.001,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29908167
+ },
+ {
+  "frame": 1390,
+  "rate": 50,
+  "seconds": 15.315,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29645975
+ },
+ {
+  "frame": 1391,
+  "rate": 50,
+  "seconds": 15.346,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 29741664
+ },
+ {
+  "frame": 1392,
+  "rate": 50,
+  "seconds": 15.609,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31896064
+ },
+ {
+  "frame": 1393,
+  "rate": 50,
+  "seconds": 15.799,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30039824
+ },
+ {
+  "frame": 1394,
+  "rate": 50,
+  "seconds": 15.945,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31253894
+ },
+ {
+  "frame": 1395,
+  "rate": 50,
+  "seconds": 16.123,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31252691
+ },
+ {
+  "frame": 1396,
+  "rate": 50,
+  "seconds": 16.209,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30817226
+ },
+ {
+  "frame": 1397,
+  "rate": 50,
+  "seconds": 16.321,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 30764218
+ },
+ {
+  "frame": 1398,
+  "rate": 50,
+  "seconds": 16.376,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 33286881
+ },
+ {
+  "frame": 1399,
+  "rate": 50,
+  "seconds": 16.294,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 33308606
+ },
+ {
+  "frame": 1400,
+  "rate": 50,
+  "seconds": 16.256,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31327772
+ },
+ {
+  "frame": 1401,
+  "rate": 50,
+  "seconds": 16.209,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31486256
+ },
+ {
+  "frame": 1402,
+  "rate": 50,
+  "seconds": 16.185,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31509287
+ },
+ {
+  "frame": 1403,
+  "rate": 50,
+  "seconds": 16.117,
+  "width": 6144,
+  "samples": 384,
+  "stage": "04_Palette",
+  "bytes": 31651955
+ },
+ {
+  "frame": 1440,
+  "rate": 50,
+  "seconds": 20.133,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25064614
+ },
+ {
+  "frame": 1441,
+  "rate": 50,
+  "seconds": 18.282,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25093655
+ },
+ {
+  "frame": 1442,
+  "rate": 50,
+  "seconds": 21.161,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24972570
+ },
+ {
+  "frame": 1443,
+  "rate": 50,
+  "seconds": 20.04,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24972165
+ },
+ {
+  "frame": 1444,
+  "rate": 50,
+  "seconds": 19.338,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25088758
+ },
+ {
+  "frame": 1445,
+  "rate": 50,
+  "seconds": 20.238,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24790346
+ },
+ {
+  "frame": 1446,
+  "rate": 50,
+  "seconds": 18.432,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23784515
+ },
+ {
+  "frame": 1447,
+  "rate": 50,
+  "seconds": 20.586,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24129477
+ },
+ {
+  "frame": 1448,
+  "rate": 50,
+  "seconds": 18.082,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23910881
+ },
+ {
+  "frame": 1449,
+  "rate": 50,
+  "seconds": 25.321,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23739189
+ },
+ {
+  "frame": 1450,
+  "rate": 50,
+  "seconds": 16.509,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25246688
+ },
+ {
+  "frame": 1451,
+  "rate": 50,
+  "seconds": 20.752,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25140485
+ },
+ {
+  "frame": 1452,
+  "rate": 50,
+  "seconds": 16.033,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24893569
+ },
+ {
+  "frame": 1453,
+  "rate": 50,
+  "seconds": 14.383,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23756992
+ },
+ {
+  "frame": 1454,
+  "rate": 50,
+  "seconds": 14.288,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23829267
+ },
+ {
+  "frame": 1455,
+  "rate": 50,
+  "seconds": 14.531,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23888305
+ },
+ {
+  "frame": 1456,
+  "rate": 50,
+  "seconds": 14.15,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24972616
+ },
+ {
+  "frame": 1457,
+  "rate": 50,
+  "seconds": 13.894,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25381217
+ },
+ {
+  "frame": 1458,
+  "rate": 50,
+  "seconds": 14.07,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25091170
+ },
+ {
+  "frame": 1459,
+  "rate": 50,
+  "seconds": 14.091,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25426557
+ },
+ {
+  "frame": 1460,
+  "rate": 50,
+  "seconds": 14.147,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25192310
+ },
+ {
+  "frame": 1461,
+  "rate": 50,
+  "seconds": 14.157,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25539931
+ },
+ {
+  "frame": 1462,
+  "rate": 50,
+  "seconds": 14.163,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25450723
+ },
+ {
+  "frame": 1463,
+  "rate": 50,
+  "seconds": 14.039,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25470381
+ },
+ {
+  "frame": 1464,
+  "rate": 50,
+  "seconds": 13.907,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25639259
+ },
+ {
+  "frame": 1465,
+  "rate": 50,
+  "seconds": 13.898,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25570847
+ },
+ {
+  "frame": 1466,
+  "rate": 50,
+  "seconds": 13.849,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25961207
+ },
+ {
+  "frame": 1467,
+  "rate": 50,
+  "seconds": 14.228,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25938905
+ },
+ {
+  "frame": 1468,
+  "rate": 50,
+  "seconds": 13.903,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25881246
+ },
+ {
+  "frame": 1469,
+  "rate": 50,
+  "seconds": 13.928,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25976744
+ },
+ {
+  "frame": 1470,
+  "rate": 50,
+  "seconds": 13.906,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25832726
+ },
+ {
+  "frame": 1471,
+  "rate": 50,
+  "seconds": 14.075,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26009310
+ },
+ {
+  "frame": 1472,
+  "rate": 50,
+  "seconds": 14.25,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26094350
+ },
+ {
+  "frame": 1473,
+  "rate": 50,
+  "seconds": 14.072,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25992297
+ },
+ {
+  "frame": 1474,
+  "rate": 50,
+  "seconds": 13.963,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26124383
+ },
+ {
+  "frame": 1475,
+  "rate": 50,
+  "seconds": 14.197,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26009641
+ },
+ {
+  "frame": 1476,
+  "rate": 50,
+  "seconds": 14.116,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26234994
+ },
+ {
+  "frame": 1477,
+  "rate": 50,
+  "seconds": 14.104,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26101968
+ },
+ {
+  "frame": 1478,
+  "rate": 50,
+  "seconds": 14.087,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26050737
+ },
+ {
+  "frame": 1479,
+  "rate": 50,
+  "seconds": 14.112,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26295608
+ },
+ {
+  "frame": 1480,
+  "rate": 50,
+  "seconds": 14.16,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26367398
+ },
+ {
+  "frame": 1481,
+  "rate": 50,
+  "seconds": 14.108,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26253041
+ },
+ {
+  "frame": 1482,
+  "rate": 50,
+  "seconds": 14.211,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26165236
+ },
+ {
+  "frame": 1483,
+  "rate": 50,
+  "seconds": 14.242,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26330837
+ },
+ {
+  "frame": 1484,
+  "rate": 50,
+  "seconds": 14.171,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26474768
+ },
+ {
+  "frame": 1485,
+  "rate": 50,
+  "seconds": 14.075,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26241982
+ },
+ {
+  "frame": 1486,
+  "rate": 50,
+  "seconds": 14.211,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 26064821
+ },
+ {
+  "frame": 1487,
+  "rate": 50,
+  "seconds": 14.023,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24848493
+ },
+ {
+  "frame": 1488,
+  "rate": 50,
+  "seconds": 14.024,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25032545
+ },
+ {
+  "frame": 1489,
+  "rate": 50,
+  "seconds": 14.162,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24808485
+ },
+ {
+  "frame": 1490,
+  "rate": 50,
+  "seconds": 13.945,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24761449
+ },
+ {
+  "frame": 1491,
+  "rate": 50,
+  "seconds": 13.853,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24331943
+ },
+ {
+  "frame": 1492,
+  "rate": 50,
+  "seconds": 13.854,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24331368
+ },
+ {
+  "frame": 1493,
+  "rate": 50,
+  "seconds": 13.618,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25652264
+ },
+ {
+  "frame": 1494,
+  "rate": 50,
+  "seconds": 13.499,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25591910
+ },
+ {
+  "frame": 1495,
+  "rate": 50,
+  "seconds": 13.293,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 25301875
+ },
+ {
+  "frame": 1496,
+  "rate": 50,
+  "seconds": 13.056,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24918979
+ },
+ {
+  "frame": 1497,
+  "rate": 50,
+  "seconds": 12.842,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24936735
+ },
+ {
+  "frame": 1498,
+  "rate": 50,
+  "seconds": 12.676,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 24386745
+ },
+ {
+  "frame": 1499,
+  "rate": 50,
+  "seconds": 12.436,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23808401
+ },
+ {
+  "frame": 1500,
+  "rate": 50,
+  "seconds": 13.993,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23481938
+ },
+ {
+  "frame": 1501,
+  "rate": 50,
+  "seconds": 13.86,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 23122991
+ },
+ {
+  "frame": 1502,
+  "rate": 50,
+  "seconds": 15.677,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 22786855
+ },
+ {
+  "frame": 1503,
+  "rate": 50,
+  "seconds": 14.521,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 22302313
+ },
+ {
+  "frame": 1504,
+  "rate": 50,
+  "seconds": 11.414,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 20880839
+ },
+ {
+  "frame": 1505,
+  "rate": 50,
+  "seconds": 11.329,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21980245
+ },
+ {
+  "frame": 1506,
+  "rate": 50,
+  "seconds": 11.072,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21502249
+ },
+ {
+  "frame": 1507,
+  "rate": 50,
+  "seconds": 10.642,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21356398
+ },
+ {
+  "frame": 1508,
+  "rate": 50,
+  "seconds": 10.581,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21067905
+ },
+ {
+  "frame": 1509,
+  "rate": 50,
+  "seconds": 10.311,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 20788934
+ },
+ {
+  "frame": 1510,
+  "rate": 50,
+  "seconds": 10.042,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 20176827
+ },
+ {
+  "frame": 1511,
+  "rate": 50,
+  "seconds": 9.942,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 20705956
+ },
+ {
+  "frame": 1512,
+  "rate": 50,
+  "seconds": 9.775,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 20063498
+ },
+ {
+  "frame": 1513,
+  "rate": 50,
+  "seconds": 9.678,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19963320
+ },
+ {
+  "frame": 1514,
+  "rate": 50,
+  "seconds": 9.653,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21073767
+ },
+ {
+  "frame": 1515,
+  "rate": 50,
+  "seconds": 9.589,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 21096547
+ },
+ {
+  "frame": 1516,
+  "rate": 50,
+  "seconds": 9.286,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19524971
+ },
+ {
+  "frame": 1517,
+  "rate": 50,
+  "seconds": 8.91,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19345172
+ },
+ {
+  "frame": 1518,
+  "rate": 50,
+  "seconds": 8.848,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19562440
+ },
+ {
+  "frame": 1519,
+  "rate": 50,
+  "seconds": 8.771,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19414102
+ },
+ {
+  "frame": 1520,
+  "rate": 50,
+  "seconds": 8.471,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19097583
+ },
+ {
+  "frame": 1521,
+  "rate": 50,
+  "seconds": 8.52,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18958435
+ },
+ {
+  "frame": 1522,
+  "rate": 50,
+  "seconds": 8.158,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18367047
+ },
+ {
+  "frame": 1523,
+  "rate": 50,
+  "seconds": 8.305,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18210105
+ },
+ {
+  "frame": 1524,
+  "rate": 50,
+  "seconds": 7.999,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18120464
+ },
+ {
+  "frame": 1525,
+  "rate": 50,
+  "seconds": 8.019,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17951363
+ },
+ {
+  "frame": 1526,
+  "rate": 50,
+  "seconds": 7.881,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17768689
+ },
+ {
+  "frame": 1527,
+  "rate": 50,
+  "seconds": 7.926,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17878948
+ },
+ {
+  "frame": 1528,
+  "rate": 50,
+  "seconds": 7.681,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18386171
+ },
+ {
+  "frame": 1529,
+  "rate": 50,
+  "seconds": 7.837,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18350820
+ },
+ {
+  "frame": 1530,
+  "rate": 50,
+  "seconds": 7.739,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18262083
+ },
+ {
+  "frame": 1531,
+  "rate": 50,
+  "seconds": 7.628,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17797298
+ },
+ {
+  "frame": 1532,
+  "rate": 50,
+  "seconds": 7.766,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17756584
+ },
+ {
+  "frame": 1533,
+  "rate": 50,
+  "seconds": 7.732,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17753832
+ },
+ {
+  "frame": 1534,
+  "rate": 50,
+  "seconds": 7.851,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17725842
+ },
+ {
+  "frame": 1535,
+  "rate": 50,
+  "seconds": 7.743,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17766788
+ },
+ {
+  "frame": 1536,
+  "rate": 50,
+  "seconds": 15.874,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18980985
+ },
+ {
+  "frame": 1537,
+  "rate": 50,
+  "seconds": 7.843,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19076366
+ },
+ {
+  "frame": 1538,
+  "rate": 50,
+  "seconds": 7.881,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19048601
+ },
+ {
+  "frame": 1539,
+  "rate": 50,
+  "seconds": 7.549,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19074078
+ },
+ {
+  "frame": 1540,
+  "rate": 50,
+  "seconds": 7.709,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19097531
+ },
+ {
+  "frame": 1541,
+  "rate": 50,
+  "seconds": 7.565,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19030254
+ },
+ {
+  "frame": 1542,
+  "rate": 50,
+  "seconds": 7.522,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18999756
+ },
+ {
+  "frame": 1543,
+  "rate": 50,
+  "seconds": 7.69,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19019841
+ },
+ {
+  "frame": 1544,
+  "rate": 50,
+  "seconds": 7.6,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17660108
+ },
+ {
+  "frame": 1545,
+  "rate": 50,
+  "seconds": 7.393,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17567100
+ },
+ {
+  "frame": 1546,
+  "rate": 50,
+  "seconds": 7.577,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19010484
+ },
+ {
+  "frame": 1547,
+  "rate": 50,
+  "seconds": 7.533,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19058414
+ },
+ {
+  "frame": 1548,
+  "rate": 50,
+  "seconds": 7.396,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19081240
+ },
+ {
+  "frame": 1549,
+  "rate": 50,
+  "seconds": 7.467,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19008988
+ },
+ {
+  "frame": 1550,
+  "rate": 50,
+  "seconds": 7.454,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18936351
+ },
+ {
+  "frame": 1551,
+  "rate": 50,
+  "seconds": 7.472,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18958390
+ },
+ {
+  "frame": 1552,
+  "rate": 50,
+  "seconds": 7.54,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18934425
+ },
+ {
+  "frame": 1553,
+  "rate": 50,
+  "seconds": 7.404,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18965080
+ },
+ {
+  "frame": 1554,
+  "rate": 50,
+  "seconds": 7.588,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18956867
+ },
+ {
+  "frame": 1555,
+  "rate": 50,
+  "seconds": 7.57,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19037005
+ },
+ {
+  "frame": 1556,
+  "rate": 50,
+  "seconds": 7.487,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19014769
+ },
+ {
+  "frame": 1557,
+  "rate": 50,
+  "seconds": 7.437,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 19009945
+ },
+ {
+  "frame": 1558,
+  "rate": 50,
+  "seconds": 7.482,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18984760
+ },
+ {
+  "frame": 1559,
+  "rate": 50,
+  "seconds": 7.503,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18936342
+ },
+ {
+  "frame": 1560,
+  "rate": 50,
+  "seconds": 7.506,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18996207
+ },
+ {
+  "frame": 1561,
+  "rate": 50,
+  "seconds": 7.678,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18985082
+ },
+ {
+  "frame": 1562,
+  "rate": 50,
+  "seconds": 7.505,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18989558
+ },
+ {
+  "frame": 1563,
+  "rate": 50,
+  "seconds": 7.469,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18958091
+ },
+ {
+  "frame": 1564,
+  "rate": 50,
+  "seconds": 7.41,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 18938611
+ },
+ {
+  "frame": 1565,
+  "rate": 50,
+  "seconds": 7.377,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17530376
+ },
+ {
+  "frame": 1566,
+  "rate": 50,
+  "seconds": 7.325,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17526452
+ },
+ {
+  "frame": 1567,
+  "rate": 50,
+  "seconds": 7.375,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17544812
+ },
+ {
+  "frame": 1568,
+  "rate": 50,
+  "seconds": 7.257,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17478883
+ },
+ {
+  "frame": 1569,
+  "rate": 50,
+  "seconds": 7.361,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17594178
+ },
+ {
+  "frame": 1570,
+  "rate": 50,
+  "seconds": 7.374,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17569008
+ },
+ {
+  "frame": 1571,
+  "rate": 50,
+  "seconds": 7.415,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17557817
+ },
+ {
+  "frame": 1572,
+  "rate": 50,
+  "seconds": 7.378,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17573365
+ },
+ {
+  "frame": 1573,
+  "rate": 50,
+  "seconds": 7.358,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17567669
+ },
+ {
+  "frame": 1574,
+  "rate": 50,
+  "seconds": 7.331,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17471167
+ },
+ {
+  "frame": 1575,
+  "rate": 50,
+  "seconds": 16.437,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17437385
+ },
+ {
+  "frame": 1576,
+  "rate": 50,
+  "seconds": 7.309,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17452176
+ },
+ {
+  "frame": 1577,
+  "rate": 50,
+  "seconds": 7.469,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17466235
+ },
+ {
+  "frame": 1578,
+  "rate": 50,
+  "seconds": 7.3,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17462173
+ },
+ {
+  "frame": 1579,
+  "rate": 50,
+  "seconds": 7.313,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17552884
+ },
+ {
+  "frame": 1580,
+  "rate": 50,
+  "seconds": 7.373,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17581539
+ },
+ {
+  "frame": 1581,
+  "rate": 50,
+  "seconds": 7.43,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17604699
+ },
+ {
+  "frame": 1582,
+  "rate": 50,
+  "seconds": 7.483,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17589262
+ },
+ {
+  "frame": 1583,
+  "rate": 50,
+  "seconds": 7.332,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17568878
+ },
+ {
+  "frame": 1584,
+  "rate": 50,
+  "seconds": 7.33,
+  "width": 6144,
+  "samples": 384,
+  "stage": "05_Look",
+  "bytes": 17569620
+ }
+]

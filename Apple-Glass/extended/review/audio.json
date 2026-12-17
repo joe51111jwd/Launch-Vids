@@ -1,0 +1,9 @@
+{
+ "rate": 48000,
+ "channels": 2,
+ "samples": 1658880,
+ "max_stem_error_lsb": 1,
+ "LUFS": -14.0,
+ "dBTP": -1.7,
+ "LRA": 2.0
+}

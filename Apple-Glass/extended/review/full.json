@@ -1,0 +1,73 @@
+{
+ "file": "Apple-Glass-Extended-6K.mp4",
+ "bytes": 162099139,
+ "sha256": "fe526b7ed25426fc1b6a828af2a8d186dd1483d30fd876e00680d3f2460cb9ef",
+ "frames": 1728,
+ "interval_ms": 20.0,
+ "streams": [
+  {
+   "codec_name": "hevc",
+   "profile": "Main 10",
+   "codec_tag_string": "hvc1",
+   "width": 6144,
+   "height": 3456,
+   "pix_fmt": "yuv420p10le",
+   "color_space": "bt709",
+   "color_transfer": "bt709",
+   "color_primaries": "bt709",
+   "r_frame_rate": "50/1",
+   "duration": "34.560000",
+   "nb_frames": "1728"
+  },
+  {
+   "codec_name": "aac",
+   "profile": "LC",
+   "codec_tag_string": "mp4a",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "duration": "34.560000",
+   "nb_frames": "1621"
+  }
+ ],
+ "audio": {
+  "zero_lag_correlation": 0.9996471,
+  "LUFS": -14.0,
+  "dBTP": -1.7,
+  "LRA": 2.0
+ },
+ "continuity": {
+  "peak_frame": 439,
+  "peak_change": 25.86487,
+  "transition_changes": {
+   "65": 0.06912,
+   "214": 0.36254,
+   "252": 0.15191,
+   "400": 1.4596,
+   "576": 9.07957,
+   "600": 10.3347,
+   "635": 1.56713,
+   "720": 3.39187,
+   "780": 8.11305,
+   "792": 6.48696,
+   "936": 1.09024,
+   "960": 5.68741,
+   "1104": 0.2864,
+   "1272": 0.28672,
+   "1404": 0.21062,
+   "1440": 0.66264,
+   "1488": 0.15274,
+   "1536": 0.06365,
+   "1585": 0.03952,
+   "1632": 21.13035
+  },
+  "isolated_changes_for_review": [],
+  "repeated_picture_runs_for_review": [],
+  "planned_hero_hold": [
+   1584,
+   1632
+  ],
+  "flat_title_from": 1632,
+  "max_title_change": 0.00037
+ }
+}

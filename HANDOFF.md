@@ -1,63 +1,46 @@
-# HANDOFF
+# Apple Glass handoff
 
-Read this when you come back. Rewrite it fully at the end of every session. Keep it under one screen where possible. Facts only, no history (history lives in `LEDGER.md`).
+Open the [19-file briefing](_briefing/00_INDEX.md) for an overview. The approved film is **Look closer**, 34.56 seconds at 6144 × 3456 and 50 fps. The [production](Apple-Glass/README.md) at `0a42f3b` includes the approved edit and its earlier 22.08-second assembly. The [brief](PROJECT_BRIEF.md) is locked at version 2 under [CR-001](BRIEF_CHANGES.md). There are no open [chat threads](CHAT.md).
 
-## Current status
-<!-- FILL: one paragraph. What works, what is half done, what is broken. Name the active milestone from PLAN.md and the card in progress from BOARD.md. -->
+## Release status
 
-## What's next (ordered)
-<!-- FILL: numbered list, most important first. Reference board card IDs. -->
-1. <!-- FILL -->
+The public production files are on `codex/apple-glass`. The [release](https://github.com/joe51111jwd/Launch-Vids/releases/tag/apple-glass-1) remains in draft while the last large files transfer. T-003 needs the remaining GitHub SHA-256 values. T-004 covers publication, the review PR and final download checks. The render machine is stopped. No compute instance is needed to watch, inspect or edit the film.
 
-## Key facts
+## Resume in two minutes
 
-**Brief status:** <!-- FILL: DRAFT or LOCKED, version -->
+1. Play [the included cut](Apple-Glass/extended/masters/Apple-Glass-Extended-1080p.mp4). Open `Apple-Glass/extended/Edit.blend` in Blender 4.5.17 LTS. The picture and two stems use paths relative to the edit. Keep `masters/` and `mix/` together.
+2. For 6K, follow [the download instructions](Apple-Glass/EXTENDED.md#download-the-editing-master). Use the eight **Extended** parts and `SHA256SUMS.txt`. Install the assembled movie in `extended/masters/`. Open `Edit-6K.blend`. The five short-cut parts are needed only to rebuild footage that came from the earlier assembly.
+3. For camera or material changes, open one of the [five new shots](Apple-Glass/extended/scenes/) or [eleven original shots](Apple-Glass/scenes/). Work in a separate copy. The [shot guide](Apple-Glass/EXTENDED.md) maps scene ranges, beats and commands. Count from zero in the source and one in Blender.
+4. Keep the speaker in one camera move from frames 576 through 935. Complete the turn during the color merge. The camera stays square to the product through LOOK at 1536. The Glass wordmark arrives at 1632. Keep music and effects at unity on separate tracks.
 
-**Stack:** <!-- FILL: languages, frameworks, hosting, database -->
+## Build and verify
 
-**Commands**
-| Task | Command |
-| --- | --- |
-| Install | <!-- FILL --> |
-| Run locally | <!-- FILL --> |
-| Test | <!-- FILL --> |
-| Lint / format | <!-- FILL --> |
-| Build | <!-- FILL --> |
-| Deploy | <!-- FILL --> |
+Use Python 3.12, Blender 4.5.17 LTS and FFmpeg with zscale, x264, x265 and ProRes support. Full rendering uses Cycles and OptiX. Follow [setup](Apple-Glass/README.md#rebuild-the-short-assembly) in a fresh Linux working directory. Run the following from `Apple-Glass/` in the project environment.
 
-**Environment variables (names only, never values)**
-| Name | Purpose | Where it is set |
-| --- | --- | --- |
-| <!-- FILL --> | | |
+```bash
+python -m pytest -q src
+ruff check src
+ruff format --check src
+python -m compileall -q src
+"$BLENDER" -b --factory-startup --app-template Video_Editing \
+    --python-exit-code 1 -P src/edit_timeline.py -- --check
+```
 
-**URLs**
-| What | URL |
-| --- | --- |
-| Repo | <!-- FILL --> |
-| Production | <!-- FILL --> |
-| Staging / preview | <!-- FILL --> |
-| Dashboard / docs | <!-- FILL --> |
+For a full timeline check, add `--edit` after installing its XQ movie. Render the extended cut with `src/long_direct.py`, assemble with `src/long_print.py` and verify with `src/verify_extended.py`. The original short cut uses `render.sh` and `finish.sh`. Use a fresh negative folder when changing a shot. The render tools skip existing frames.
 
-## Open chat threads
-Point the next agent at anything still open in `CHAT.md`. Keep this list short and current. If there are no open threads, write `none`.
+The extracted production passed 69 tests, Ruff and compilation. Both edit files and all 16 shots reopened in Blender. [Delivery checks](Apple-Glass/extended/review/delivery.json) include output hashes, cadence and audio readings. [Picture checks](Apple-Glass/extended/review/quality.json) compare encoded pictures to the render at full size.
 
-- Open threads: see the Open threads index in `CHAT.md` (or `none`)
-- <!-- FILL: M-NNNN to @agent: one-line summary. Delete this line if none. -->
+## Environment variables
+
+- `BLENDER` points to the Blender executable.
+- `PASS_NAME` names the original negative folder. It defaults to `negative`.
+
+No service credentials are required. The public version includes the original music and sound design. Keep supplied recordings, private listening prints and machine details outside the public tree.
+
+## Rollback
+
+Retain the original masters and release checksums. To recover the approved source, extract the source ZIP or check out the production at `0a42f3b` in a separate directory. Verify the relevant release files before changing a timeline. For an approved revision, use another branch and a new output name. Preserve the prior release and avoid overwriting an editor's working file.
 
 ## Recent conversations
-Point the next agent at the latest chats with James. Keep to the 3 most recent. The full index is `CONVERSATIONS.md`. If James has not talked to an agent in this repo yet, write `none`.
 
-- <!-- FILL: YYYY-MM-DD, agent: topic, link to docs/conversations/ file. Delete this line if none. -->
-
-## Open questions
-<!-- FILL: things only the human can answer. Each with who needs to answer and what is blocked on it. Also list any unresolved conflict with the brief. -->
-- [ ] <!-- FILL -->
-
-## Gotchas and landmines
-<!-- FILL: things that bit you or will bite the next agent. Flaky tests, odd build steps, files not to touch, data that must not be deleted. -->
-- <!-- FILL -->
-
-## Last updated
-- By: <!-- FILL: agent name and tool -->
-- Date: <!-- FILL: YYYY-MM-DD HH:MM timezone -->
-- Last commit: <!-- FILL: short SHA -->
+The [creative review](docs/conversations/2026-12-15-codex-apple-glass.md) includes the latest approval and the [decision log](DECISIONS.md) records the technical choices. D-007 and D-008 supersede the inlay trial. D-009 defines the final head-on shot. D-012 and D-013 cover reproducible exports and portable audio links.
